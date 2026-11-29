@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-29T13:32:00+00:00",
+ "generated_at": "2026-11-29T22:46:13+00:00",
  "videos": [
-  {
-   "file": "videos/2026-11-29/KarenBench.mp4",
-   "latest_file": "videos/latest/KarenBench.mp4",
-   "symbol": "KarenBench",
-   "chg_h24": 1274.197
-  },
   {
    "file": "videos/2026-11-29/Fortnite2.mp4",
    "latest_file": "videos/latest/Fortnite2.mp4",
    "symbol": "Fortnite2",
-   "chg_h24": 794.815
+   "chg_h24": 1244.124
+  },
+  {
+   "file": "videos/2026-11-29/KarenBench.mp4",
+   "latest_file": "videos/latest/KarenBench.mp4",
+   "symbol": "KarenBench",
+   "chg_h24": 652.401
   },
   {
    "file": "videos/2026-11-29/STEADY.mp4",
    "latest_file": "videos/latest/STEADY.mp4",
    "symbol": "STEADY",
-   "chg_h24": 681.461
+   "chg_h24": 144.508
   }
  ]
 }

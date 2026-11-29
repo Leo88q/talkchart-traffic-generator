@@ -1,10 +1,10 @@
 Solana · история дня · 2026-11-29
-1. KarenBench +1274.2% — KarenBench разрывает: +1274.2% за 24ч. ликвидность тонкая ($178.6K) — движения будут резкими
-2. Fortnite2 +794.8% — Fortnite2 разрывает: +794.8% за 24ч. ускорение в последнем часе
-3. STEADY +681.5% — STEADY разрывает: +681.5% за 24ч. ускорение в последнем часе
-4. Artcoin +583.6% — Artcoin разрывает: +583.6% за 24ч. ускорение в последнем часе
-5. CEO +284.1% — CEO разрывает: +284.1% за 24ч. объём $951.3K больше капы в 2.4× — бумага в огне
+1. Fortnite2 +1244.1% — Fortnite2 разрывает: +1244.1% за 24ч. ускорение в последнем часе
+2. KarenBench +652.4% — KarenBench разрывает: +652.4% за 24ч. покупатели доминируют (64% сделок за час)
+3. STEADY +144.5% — STEADY разрывает: +144.5% за 24ч. покупатели доминируют (67% сделок за час)
+4. nelson -89.5% — nelson в обвале: -89.5% за 24ч. объём $868.2K больше капы в 27.7× — бумага в огне
+5. WOJAK +62.9% — WOJAK разрывает: +62.9% за 24ч. ускорение в последнем часе
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

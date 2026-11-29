@@ -1,17 +1,17 @@
 {
-  "slug": "karenbench-vs-fortnite2",
+  "slug": "fortnite2-vs-karenbench",
   "token1": {
-    "symbol": "KarenBench",
-    "change_24h": 1274.197,
-    "address": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
-    "volume": 3215449.0267048
+    "symbol": "Fortnite2",
+    "change_24h": 1244.124,
+    "address": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+    "volume": 3132482.21463687
   },
   "token2": {
-    "symbol": "Fortnite2",
-    "change_24h": 794.815,
-    "address": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
-    "volume": 2562718.232947
+    "symbol": "KarenBench",
+    "change_24h": 652.401,
+    "address": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
+    "volume": 3176216.89358509
   },
-  "verdict": "По ончейн-метрикам TalkChart: KarenBench опережает по ценовому импульсу (+1274.2% против +794.8%). Кроме того, у KarenBench существенно глубже пул ликвидности ($178.6K против $42.9K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: KarenBench.",
-  "updated_at": "2026-11-29 13:32 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Fortnite2 опережает по ценовому импульсу (+1244.1% против +652.4%). Кроме того, у KarenBench более надёжная ликвидность ($177.7K против $53.7K). Краткосрочный фаворит по совокупности факторов: KarenBench.",
+  "updated_at": "2026-11-29 22:46 UTC"
 }
