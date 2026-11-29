@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-11-28T16:59:05+00:00",
+ "generated_at": "2026-11-29T01:24:02+00:00",
  "cards": [
   {
-   "file": "cards/2026-11-28/Zhaki_+1585.png",
-   "symbol": "Zhaki",
-   "chg_h24": 1585.586,
-   "address": "3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv.html",
-   "latest_file": "cards/latest/Zhaki_+1585.png"
+   "file": "cards/2026-11-29/nelson_+425.png",
+   "symbol": "nelson",
+   "chg_h24": 425.047,
+   "address": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2.html",
+   "latest_file": "cards/latest/nelson_+425.png"
   },
   {
-   "file": "cards/2026-11-28/Split_+374.png",
-   "symbol": "Split",
-   "chg_h24": 374.159,
-   "address": "7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD.html",
-   "latest_file": "cards/latest/Split_+374.png"
+   "file": "cards/2026-11-29/Artcoin_+264.png",
+   "symbol": "Artcoin",
+   "chg_h24": 264.344,
+   "address": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv.html",
+   "latest_file": "cards/latest/Artcoin_+264.png"
   },
   {
-   "file": "cards/2026-11-28/MoonBoy_+352.png",
+   "file": "cards/2026-11-29/BITCOINU_+249.png",
+   "symbol": "BITCOINU",
+   "chg_h24": 249.227,
+   "address": "G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7.html",
+   "latest_file": "cards/latest/BITCOINU_+249.png"
+  },
+  {
+   "file": "cards/2026-11-29/BRUH_+158.png",
+   "symbol": "BRUH",
+   "chg_h24": 158.602,
+   "address": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv.html"
+  },
+  {
+   "file": "cards/2026-11-29/MoonBoy_+90.png",
    "symbol": "MoonBoy",
-   "chg_h24": 352.227,
+   "chg_h24": 90.277,
    "address": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1.html",
-   "latest_file": "cards/latest/MoonBoy_+352.png"
+   "pool_url": "https://leo88q.github.io/content-/site/pools/DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1.html"
   },
   {
-   "file": "cards/2026-11-28/Vicewire_+182.png",
-   "symbol": "Vicewire",
-   "chg_h24": 182.41,
-   "address": "88T4NHVEEieMQ4LFxa2Juew2VcnBkzyDueFgsfrR2VLG",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/88T4NHVEEieMQ4LFxa2Juew2VcnBkzyDueFgsfrR2VLG.html"
+   "file": "cards/2026-11-29/Zhaki_-89.png",
+   "symbol": "Zhaki",
+   "chg_h24": -89.048,
+   "address": "3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv.html"
   },
   {
-   "file": "cards/2026-11-28/WINSTON_-92.png",
-   "symbol": "WINSTON",
-   "chg_h24": -92.335,
-   "address": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS.html"
-  },
-  {
-   "file": "cards/2026-11-28/Snowball_-71.png",
-   "symbol": "Snowball",
-   "chg_h24": -71.033,
-   "address": "AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2.html"
-  },
-  {
-   "file": "cards/2026-11-28/RICE_-66.png",
+   "file": "cards/2026-11-29/RICE_-82.png",
    "symbol": "RICE",
-   "chg_h24": -66.325,
+   "chg_h24": -82.363,
    "address": "382jzMN7ijo5CsjmLZ8cvk3dWfQQhcTiyLp6ULaiVgh8",
    "pool_url": "https://leo88q.github.io/content-/site/pools/382jzMN7ijo5CsjmLZ8cvk3dWfQQhcTiyLp6ULaiVgh8.html"
   },
   {
-   "file": "cards/2026-11-28/Kibo_-61.png",
-   "symbol": "Kibo",
-   "chg_h24": -61.16,
-   "address": "HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu.html"
+   "file": "cards/2026-11-29/MANDY_+66.png",
+   "symbol": "MANDY",
+   "chg_h24": 66.62,
+   "address": "AAj4HAUdP5nVRVVDBfABpT36ej3CJmTWzCivzsD34PBd",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/AAj4HAUdP5nVRVVDBfABpT36ej3CJmTWzCivzsD34PBd.html"
   }
  ]
 }

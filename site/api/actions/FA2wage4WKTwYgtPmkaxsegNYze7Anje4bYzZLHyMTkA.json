@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/STEADY_-15.png",
+  "title": "TalkChart: STEADY (-14.9%) — Solana On-Chain Radar",
+  "description": "STEADY теряет -14.9% за сутки. объём $960.2K больше капы в 4.2× — бумага в огне. ликвидность тонкая ($67.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $960.2K · Ликвидность: $67.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп STEADY (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

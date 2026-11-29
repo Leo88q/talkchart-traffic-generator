@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/nelson_+425.png",
+  "title": "TalkChart: nelson (+425.0%) — Solana On-Chain Radar",
+  "description": "nelson разрывает: +425.0% за 24ч. объём $2.53M больше капы в 14.9× — бумага в огне. ликвидность тонкая ($31.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $2.53M · Ликвидность: $31.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп nelson (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pool": {
+    "address": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+    "name": "BRUH / SOL",
+    "base_symbol": "BRUH",
+    "base_name": "BRUH",
+    "base_address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "dex": "pumpswap",
+    "price_usd": 0.012608720789561078,
+    "created_at": "1970-01-01T00:00:00Z",
+    "fdv_usd": 12483634.7451252,
+    "reserve_usd": 283160.9957,
+    "volume_h24": 2177105.01344759,
+    "change": {
+      "h1": -3.053,
+      "h6": -5.66,
+      "h24": 158.602
+    },
+    "tx_h1": {
+      "buys": 124,
+      "sells": 121
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 1898.16,
+        "mult": 17.5,
+        "whale": false,
+        "hours_ago": 0.8,
+        "addr8": "8XVLXbiT"
+      },
+      {
+        "kind": "sell",
+        "usd": 1714.37,
+        "mult": 15.8,
+        "whale": false,
+        "hours_ago": 0.4,
+        "addr8": "8dfj7Mo5"
+      },
+      {
+        "kind": "sell",
+        "usd": 1245.78,
+        "mult": 11.5,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "8dK2iv28"
+      },
+      {
+        "kind": "sell",
+        "usd": 1159.18,
+        "mult": 10.7,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "5rmTbxH4"
+      },
+      {
+        "kind": "buy",
+        "usd": 1124.44,
+        "mult": 10.4,
+        "whale": false,
+        "hours_ago": 1.1,
+        "addr8": "3Av6sTtC"
+      }
+    ],
+    "first_seen": "2026-11-29T01:24:01+00:00",
+    "last_seen": "2026-11-29T01:24:01+00:00"
+  },
+  "narrative": "BRUH разрывает: +158.6% за 24ч. давление продаж нарастает. крупная сделка на фоне ленты: купил $1.9K (18× медианы, 1ч назад). нетто китов за сутки −$1.1K.",
+  "flags": [
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $1.9K (18× медианы). Нетто-поток китов: $-1.1K.",
+  "updated_at": "2026-11-29T01:24:01Z"
+}
