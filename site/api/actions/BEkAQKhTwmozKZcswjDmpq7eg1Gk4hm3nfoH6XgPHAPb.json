@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CEO_+284.png",
+  "title": "TalkChart: CEO (+284.1%) — Solana On-Chain Radar",
+  "description": "CEO разрывает: +284.1% за 24ч. объём $951.3K больше капы в 2.4× — бумага в огне. ликвидность тонкая ($110.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $951.3K · Ликвидность: $110.3K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CEO (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

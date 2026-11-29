@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-11-29T01:24:02+00:00",
+ "generated_at": "2026-11-29T13:31:50+00:00",
  "cards": [
   {
-   "file": "cards/2026-11-29/nelson_+425.png",
-   "symbol": "nelson",
-   "chg_h24": 425.047,
-   "address": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2.html",
-   "latest_file": "cards/latest/nelson_+425.png"
+   "file": "cards/2026-11-29/KarenBench_+1274.png",
+   "symbol": "KarenBench",
+   "chg_h24": 1274.197,
+   "address": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL.html",
+   "latest_file": "cards/latest/KarenBench_+1274.png"
   },
   {
-   "file": "cards/2026-11-29/Artcoin_+264.png",
+   "file": "cards/2026-11-29/Fortnite2_+794.png",
+   "symbol": "Fortnite2",
+   "chg_h24": 794.815,
+   "address": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9.html",
+   "latest_file": "cards/latest/Fortnite2_+794.png"
+  },
+  {
+   "file": "cards/2026-11-29/STEADY_+681.png",
+   "symbol": "STEADY",
+   "chg_h24": 681.461,
+   "address": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA.html",
+   "latest_file": "cards/latest/STEADY_+681.png"
+  },
+  {
+   "file": "cards/2026-11-29/Artcoin_+583.png",
    "symbol": "Artcoin",
-   "chg_h24": 264.344,
+   "chg_h24": 583.587,
    "address": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv.html",
-   "latest_file": "cards/latest/Artcoin_+264.png"
+   "pool_url": "https://leo88q.github.io/content-/site/pools/9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv.html"
   },
   {
-   "file": "cards/2026-11-29/BITCOINU_+249.png",
-   "symbol": "BITCOINU",
-   "chg_h24": 249.227,
-   "address": "G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7.html",
-   "latest_file": "cards/latest/BITCOINU_+249.png"
+   "file": "cards/2026-11-29/CEO_+284.png",
+   "symbol": "CEO",
+   "chg_h24": 284.14,
+   "address": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb.html"
   },
   {
-   "file": "cards/2026-11-29/BRUH_+158.png",
-   "symbol": "BRUH",
-   "chg_h24": 158.602,
-   "address": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv.html"
+   "file": "cards/2026-11-29/XRP1000_+237.png",
+   "symbol": "XRP1000",
+   "chg_h24": 237.091,
+   "address": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY.html"
   },
   {
-   "file": "cards/2026-11-29/MoonBoy_+90.png",
-   "symbol": "MoonBoy",
-   "chg_h24": 90.277,
-   "address": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1.html"
+   "file": "cards/2026-11-29/nelson_+236.png",
+   "symbol": "nelson",
+   "chg_h24": 236.226,
+   "address": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2.html"
   },
   {
-   "file": "cards/2026-11-29/Zhaki_-89.png",
-   "symbol": "Zhaki",
-   "chg_h24": -89.048,
-   "address": "3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv.html"
-  },
-  {
-   "file": "cards/2026-11-29/RICE_-82.png",
-   "symbol": "RICE",
-   "chg_h24": -82.363,
-   "address": "382jzMN7ijo5CsjmLZ8cvk3dWfQQhcTiyLp6ULaiVgh8",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/382jzMN7ijo5CsjmLZ8cvk3dWfQQhcTiyLp6ULaiVgh8.html"
-  },
-  {
-   "file": "cards/2026-11-29/MANDY_+66.png",
-   "symbol": "MANDY",
-   "chg_h24": 66.62,
-   "address": "AAj4HAUdP5nVRVVDBfABpT36ej3CJmTWzCivzsD34PBd",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/AAj4HAUdP5nVRVVDBfABpT36ej3CJmTWzCivzsD34PBd.html"
+   "file": "cards/2026-11-29/WOJAK_+104.png",
+   "symbol": "WOJAK",
+   "chg_h24": 104.363,
+   "address": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7.html"
   }
  ]
 }

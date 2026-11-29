@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-29T01:24:17+00:00",
+ "generated_at": "2026-11-29T13:32:00+00:00",
  "videos": [
   {
-   "file": "videos/2026-11-29/nelson.mp4",
-   "latest_file": "videos/latest/nelson.mp4",
-   "symbol": "nelson",
-   "chg_h24": 425.047
+   "file": "videos/2026-11-29/KarenBench.mp4",
+   "latest_file": "videos/latest/KarenBench.mp4",
+   "symbol": "KarenBench",
+   "chg_h24": 1274.197
   },
   {
-   "file": "videos/2026-11-29/Artcoin.mp4",
-   "latest_file": "videos/latest/Artcoin.mp4",
-   "symbol": "Artcoin",
-   "chg_h24": 264.344
+   "file": "videos/2026-11-29/Fortnite2.mp4",
+   "latest_file": "videos/latest/Fortnite2.mp4",
+   "symbol": "Fortnite2",
+   "chg_h24": 794.815
   },
   {
-   "file": "videos/2026-11-29/BITCOINU.mp4",
-   "latest_file": "videos/latest/BITCOINU.mp4",
-   "symbol": "BITCOINU",
-   "chg_h24": 249.227
+   "file": "videos/2026-11-29/STEADY.mp4",
+   "latest_file": "videos/latest/STEADY.mp4",
+   "symbol": "STEADY",
+   "chg_h24": 681.461
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/WOJAK_+104.png",
+  "title": "TalkChart: WOJAK (+104.4%) — Solana On-Chain Radar",
+  "description": "WOJAK разрывает: +104.4% за 24ч.\n\nОбъём: $1.73M · Ликвидность: $286.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп WOJAK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

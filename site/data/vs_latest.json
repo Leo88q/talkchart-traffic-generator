@@ -1,17 +1,17 @@
 {
-  "slug": "nelson-vs-artcoin",
+  "slug": "karenbench-vs-fortnite2",
   "token1": {
-    "symbol": "nelson",
-    "change_24h": 425.047,
-    "address": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
-    "volume": 2525555.0101201
+    "symbol": "KarenBench",
+    "change_24h": 1274.197,
+    "address": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
+    "volume": 3215449.0267048
   },
   "token2": {
-    "symbol": "Artcoin",
-    "change_24h": 264.344,
-    "address": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-    "volume": 3878861.31008932
+    "symbol": "Fortnite2",
+    "change_24h": 794.815,
+    "address": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+    "volume": 2562718.232947
   },
-  "verdict": "По ончейн-метрикам TalkChart: nelson опережает по ценовому импульсу (+425.0% против +264.3%). Краткосрочный фаворит по совокупности факторов: nelson.",
-  "updated_at": "2026-11-29 01:24 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: KarenBench опережает по ценовому импульсу (+1274.2% против +794.8%). Кроме того, у KarenBench существенно глубже пул ликвидности ($178.6K против $42.9K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: KarenBench.",
+  "updated_at": "2026-11-29 13:32 UTC"
 }
