@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
+    "name": "SOLBRO / SOL",
+    "base_symbol": "SOLBRO",
+    "base_name": "SOLBRO",
+    "base_address": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+    "dex": "pumpswap",
+    "price_usd": 6.755829205300151e-05,
+    "created_at": "2026-11-29T20:37:33Z",
+    "fdv_usd": 68540.6156299999,
+    "reserve_usd": 19832.1397,
+    "volume_h24": 1877344.22188184,
+    "change": {
+      "h1": -0.168,
+      "h6": -23.095,
+      "h24": 135.334
+    },
+    "tx_h1": {
+      "buys": 166,
+      "sells": 136
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 717.19,
+        "mult": 126.2,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "3XLSKsmd"
+      },
+      {
+        "kind": "sell",
+        "usd": 713.71,
+        "mult": 125.6,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "GSkHkY5J"
+      },
+      {
+        "kind": "sell",
+        "usd": 583.32,
+        "mult": 102.7,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "3KkUkT4j"
+      },
+      {
+        "kind": "sell",
+        "usd": 489.35,
+        "mult": 86.1,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "sell",
+        "usd": 334.94,
+        "mult": 59.0,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "GSkHkY5J"
+      }
+    ],
+    "first_seen": "2026-11-30T08:37:03+00:00",
+    "last_seen": "2026-11-30T08:37:03+00:00"
+  },
+  "narrative": "SOLBRO разрывает: +135.3% за 24ч. объём $1.88M больше капы в 27.4× — бумага в огне. ликвидность тонкая ($19.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $717.19 (126× медианы, 1ч назад). нетто китов за сутки −$2.8K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (0 покупок, 5 продаж). Крупнейшая: продажа на $717.19 (126× медианы). Нетто-поток китов: $-2.8K.",
+  "updated_at": "2026-11-30T08:37:03Z"
+}

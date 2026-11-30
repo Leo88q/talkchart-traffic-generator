@@ -6,19 +6,19 @@
     "base_name": "PUMPCHAN",
     "base_address": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
     "dex": "pumpswap",
-    "price_usd": 0.019915254145404116,
+    "price_usd": 0.02758671766259923,
     "created_at": "2026-11-26T01:31:10Z",
-    "fdv_usd": 19620364.6949575,
-    "reserve_usd": 344166.6017,
-    "volume_h24": 1249417.3974701,
+    "fdv_usd": 27195653.35059,
+    "reserve_usd": 411188.9772,
+    "volume_h24": 1430616.90710738,
     "change": {
-      "h1": -1.022,
-      "h6": 22.37,
-      "h24": 62.154
+      "h1": -0.571,
+      "h6": 0.878,
+      "h24": 245.319
     },
     "tx_h1": {
-      "buys": 219,
-      "sells": 259
+      "buys": 212,
+      "sells": 213
     },
     "ohlcv_h1": [
       [
@@ -407,55 +407,55 @@
       ]
     ],
     "first_seen": "2026-11-26T14:00:51+00:00",
-    "last_seen": "2026-11-29T22:46:02+00:00",
+    "last_seen": "2026-11-30T08:37:03+00:00",
     "whales": [
       {
-        "kind": "buy",
-        "usd": 510.4,
-        "mult": 53.1,
-        "whale": false,
-        "hours_ago": 0.1,
-        "addr8": "4dxyBwCE"
-      },
-      {
-        "kind": "buy",
-        "usd": 495.44,
-        "mult": 51.5,
-        "whale": false,
-        "hours_ago": 0.1,
-        "addr8": "HJKEobD5"
-      },
-      {
-        "kind": "buy",
-        "usd": 453.27,
-        "mult": 47.1,
+        "kind": "sell",
+        "usd": 2001.4,
+        "mult": 248.3,
         "whale": false,
         "hours_ago": 0.3,
-        "addr8": "nLKDjBM5"
+        "addr8": "3qdAYin5"
       },
       {
         "kind": "buy",
-        "usd": 448.48,
-        "mult": 46.6,
+        "usd": 798.24,
+        "mult": 99.0,
         "whale": false,
-        "hours_ago": 0.2,
-        "addr8": "A6UsfVX4"
+        "hours_ago": 0.4,
+        "addr8": "DLq6qpoa"
       },
       {
         "kind": "buy",
-        "usd": 437.1,
-        "mult": 45.4,
+        "usd": 706.74,
+        "mult": 87.7,
         "whale": false,
-        "hours_ago": 0.3,
-        "addr8": "9yxppw5N"
+        "hours_ago": 0.5,
+        "addr8": "C4H5QXEq"
+      },
+      {
+        "kind": "buy",
+        "usd": 694.41,
+        "mult": 86.1,
+        "whale": false,
+        "hours_ago": 0.5,
+        "addr8": "C2FViobX"
+      },
+      {
+        "kind": "buy",
+        "usd": 679.4,
+        "mult": 84.3,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "DuW2z4gi"
       }
     ]
   },
-  "narrative": "PUMPCHAN разрывает: +62.2% за 24ч. пулу 4 дн., история короткая. крупная сделка на фоне ленты: купил $510.40 (53× медианы, 0ч назад). нетто китов за сутки +$2.3K.",
+  "narrative": "PUMPCHAN разрывает: +245.3% за 24ч. пулу 4 дн., история короткая. крупная сделка на фоне ленты: продал $2.0K (248× медианы, 0ч назад). нетто китов за сутки +$877.39.",
   "flags": [
     "молодой пул",
     "перегрет за 24ч"
   ],
-  "whale_summary": "Зафиксировано крупных сделок: 5 (5 покупок, 0 продаж). Крупнейшая: покупка на $510.40 (53× медианы). Нетто-поток китов: +$2.3K.",
-  "updated_at": "2026-11-29T22:46:02Z"
+  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: продажа на $2.0K (248× медианы). Нетто-поток китов: +$877.39.",
+  "updated_at": "2026-11-30T08:37:03Z"
 }

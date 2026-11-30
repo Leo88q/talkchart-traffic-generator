@@ -1,17 +1,17 @@
 {
-  "slug": "fortnite2-vs-karenbench",
+  "slug": "bully-vs-groktimus",
   "token1": {
-    "symbol": "Fortnite2",
-    "change_24h": 1244.124,
-    "address": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
-    "volume": 3132482.21463687
+    "symbol": "Bully",
+    "change_24h": 604.745,
+    "address": "2RDD2diB2Wnat4w95etrtRrytTGMueRfd1kFAW78YQuw",
+    "volume": 1007298.3667879
   },
   "token2": {
-    "symbol": "KarenBench",
-    "change_24h": 652.401,
-    "address": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
-    "volume": 3176216.89358509
+    "symbol": "GROKTIMUS",
+    "change_24h": 327.366,
+    "address": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
+    "volume": 1406384.24833836
   },
-  "verdict": "По ончейн-метрикам TalkChart: Fortnite2 опережает по ценовому импульсу (+1244.1% против +652.4%). Кроме того, у KarenBench более надёжная ликвидность ($177.7K против $53.7K). Краткосрочный фаворит по совокупности факторов: KarenBench.",
-  "updated_at": "2026-11-29 22:46 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Bully опережает по ценовому импульсу (+604.7% против +327.4%). Кроме того, у GROKTIMUS более надёжная ликвидность ($80.6K против $34.3K). Краткосрочный фаворит по совокупности факторов: Bully.",
+  "updated_at": "2026-11-30 08:37 UTC"
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SOLBRO_+135.png",
+  "title": "TalkChart: SOLBRO (+135.3%) — Solana On-Chain Radar",
+  "description": "SOLBRO разрывает: +135.3% за 24ч. объём $1.88M больше капы в 27.4× — бумага в огне. ликвидность тонкая ($19.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $717.19 (126× медианы, 1ч назад). нетто китов за сутки −$2.8K.\n\nОбъём: $1.88M · Ликвидность: $19.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SOLBRO (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

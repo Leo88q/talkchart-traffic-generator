@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/GROKTIMUS_+327.png",
+  "title": "TalkChart: GROKTIMUS (+327.4%) — Solana On-Chain Radar",
+  "description": "GROKTIMUS разрывает: +327.4% за 24ч. ускорение в последнем часе. ликвидность тонкая ($80.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.3K (504× медианы, 0ч назад). нетто китов за сутки −$1.4K.\n\nОбъём: $1.41M · Ликвидность: $80.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп GROKTIMUS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
