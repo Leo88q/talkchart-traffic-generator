@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/INFINITE_+1839.png",
+  "title": "TalkChart: INFINITE (+1838.9%) — Solana On-Chain Radar",
+  "description": "INFINITE разрывает: +1838.9% за 24ч. объём $4.47M больше капы в 9.2× — бумага в огне. ликвидность тонкая ($63.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $525.09 (66× медианы, 0ч назад). нетто китов за сутки −$485.22.\n\nОбъём: $4.47M · Ликвидность: $63.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп INFINITE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

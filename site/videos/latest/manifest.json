@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-30T08:37:13+00:00",
+ "generated_at": "2026-12-01T02:25:19+00:00",
  "videos": [
   {
-   "file": "videos/2026-11-30/Bully.mp4",
-   "latest_file": "videos/latest/Bully.mp4",
-   "symbol": "Bully",
-   "chg_h24": 604.745
+   "file": "videos/2026-12-01/WINSTON.mp4",
+   "latest_file": "videos/latest/WINSTON.mp4",
+   "symbol": "WINSTON",
+   "chg_h24": 3356.142
   },
   {
-   "file": "videos/2026-11-30/GROKTIMUS.mp4",
+   "file": "videos/2026-12-01/INFINITE.mp4",
+   "latest_file": "videos/latest/INFINITE.mp4",
+   "symbol": "INFINITE",
+   "chg_h24": 1838.861
+  },
+  {
+   "file": "videos/2026-12-01/GROKTIMUS.mp4",
    "latest_file": "videos/latest/GROKTIMUS.mp4",
    "symbol": "GROKTIMUS",
-   "chg_h24": 327.366
-  },
-  {
-   "file": "videos/2026-11-30/PUMPCHAN.mp4",
-   "latest_file": "videos/latest/PUMPCHAN.mp4",
-   "symbol": "PUMPCHAN",
-   "chg_h24": 245.319
+   "chg_h24": 196.349
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/RIKU_+68.png",
+  "title": "TalkChart: RIKU (+67.5%) — Solana On-Chain Radar",
+  "description": "RIKU разрывает: +67.5% за 24ч. давление продаж нарастает. объём $891.7K больше капы в 17.5× — бумага в огне. ликвидность тонкая ($16.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $891.7K · Ликвидность: $16.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп RIKU (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=tMoxwiLyD19iefezqDqct9K6HJDgkXaFpVgDb6tv9b2"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

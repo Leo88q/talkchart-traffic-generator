@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FIGHT_+32.png",
+  "title": "TalkChart: FIGHT (+31.6%) — Solana On-Chain Radar",
+  "description": "FIGHT разрывает: +31.6% за 24ч. продают в рынок (64% сделок за час). суточный памп остывает. ликвидность тонкая ($150.7K) — движения будут резкими.\n\nОбъём: $1.85M · Ликвидность: $150.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FIGHT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

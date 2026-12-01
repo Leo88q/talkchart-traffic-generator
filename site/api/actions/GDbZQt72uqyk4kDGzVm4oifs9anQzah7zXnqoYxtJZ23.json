@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/DUCK_+118.png",
+  "title": "TalkChart: DUCK (+117.8%) — Solana On-Chain Radar",
+  "description": "DUCK разрывает: +117.8% за 24ч. объём $1.49M больше капы в 22.7× — бумага в огне. ликвидность тонкая ($19.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $639.12 (98× медианы, 1ч назад). нетто китов за сутки −$791.70.\n\nОбъём: $1.49M · Ликвидность: $19.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп DUCK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
