@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LMSM_-56.png",
+  "title": "TalkChart: LMSM (-56.2%) — Solana On-Chain Radar",
+  "description": "LMSM в обвале: -56.2% за 24ч. объём $1.61M больше капы в 120.5× — бумага в огне. ликвидность тонкая ($8.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.61M · Ликвидность: $8.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LMSM (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

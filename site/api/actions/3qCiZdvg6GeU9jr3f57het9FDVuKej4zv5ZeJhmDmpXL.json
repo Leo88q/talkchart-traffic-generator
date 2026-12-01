@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Pois_+54.png",
+  "title": "TalkChart: Pois (+53.8%) — Solana On-Chain Radar",
+  "description": "Pois разрывает: +53.8% за 24ч. ликвидность тонкая ($86.5K) — движения будут резкими. крупная сделка на фоне ленты: купил $2.8K (286× медианы, 0ч назад). нетто китов за сутки +$2.4K.\n\nОбъём: $752.2K · Ликвидность: $86.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Pois (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

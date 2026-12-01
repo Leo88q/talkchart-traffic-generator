@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/XORA_-53.png",
+  "title": "TalkChart: XORA (-52.7%) — Solana On-Chain Radar",
+  "description": "XORA в обвале: -52.7% за 24ч. давление продаж нарастает. объём $369.5K больше капы в 29.7× — бумага в огне. ликвидность тонкая ($6.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $472.27 (61× медианы, 2ч назад). нетто китов за сутки −$101.89.\n\nОбъём: $369.5K · Ликвидность: $6.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп XORA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4dtWNYN7uvfBBvUs5LUDtoHyHMAQc9nZKUmBS64GyVju"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

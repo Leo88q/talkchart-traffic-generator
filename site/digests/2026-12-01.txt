@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-01
-1. WINSTON +3356.1% — WINSTON разрывает: +3356.1% за 24ч. давление продаж нарастает
-2. INFINITE +1838.9% — INFINITE разрывает: +1838.9% за 24ч. объём $4.47M больше капы в 9.2× — бумага в огне
-3. GROKTIMUS +196.3% — GROKTIMUS разрывает: +196.3% за 24ч. покупатели доминируют (66% сделок за час)
-4. DUCK +117.8% — DUCK разрывает: +117.8% за 24ч. объём $1.49M больше капы в 22.7× — бумага в огне
-5. Fortnite2 -86.8% — Fortnite2 в обвале: -86.8% за 24ч. давление продаж нарастает
+1. SICLA +401.7% — SICLA разрывает: +401.7% за 24ч. давление продаж нарастает
+2. PUMPCHAN -94.2% — PUMPCHAN в обвале: -94.2% за 24ч. давление продаж нарастает
+3. WINSTON -85.8% — WINSTON в обвале: -85.8% за 24ч. объём $784.3K больше капы в 12.9× — бумага в огне
+4. CLAUDIA +76.4% — CLAUDIA разрывает: +76.4% за 24ч. крупная сделка на фоне ленты: продал $2.7K (127× медианы, 0ч назад)
+5. JOB +73.8% — JOB разрывает: +73.8% за 24ч. ликвидность тонкая ($216.5K) — движения будут резкими.
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

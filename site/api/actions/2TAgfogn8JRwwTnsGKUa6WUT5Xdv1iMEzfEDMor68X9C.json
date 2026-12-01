@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/ZEC_+2.png",
+  "title": "TalkChart: ZEC (+1.6%) — Solana On-Chain Radar",
+  "description": "ZEC в боковике: +1.6% за сутки. продают в рынок (68% сделок за час).\n\nОбъём: $4.60M · Ликвидность: $2.22M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп ZEC (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

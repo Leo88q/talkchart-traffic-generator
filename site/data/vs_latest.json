@@ -1,17 +1,17 @@
 {
-  "slug": "winston-vs-infinite",
+  "slug": "sicla-vs-claudia",
   "token1": {
-    "symbol": "WINSTON",
-    "change_24h": 3356.142,
-    "address": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
-    "volume": 2940503.21619156
+    "symbol": "SICLA",
+    "change_24h": 401.733,
+    "address": "5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+    "volume": 3092536.02660148
   },
   "token2": {
-    "symbol": "INFINITE",
-    "change_24h": 1838.861,
-    "address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
-    "volume": 4472420.66439409
+    "symbol": "CLAUDIA",
+    "change_24h": 76.419,
+    "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+    "volume": 9170938.87481574
   },
-  "verdict": "По ончейн-метрикам TalkChart: WINSTON опережает по ценовому импульсу (+3356.1% против +1838.9%). Краткосрочный фаворит по совокупности факторов: WINSTON.",
-  "updated_at": "2026-12-01 02:25 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SICLA опережает по ценовому импульсу (+401.7% против +76.4%). Кроме того, у CLAUDIA более надёжная ликвидность ($549.6K против $99.6K). Краткосрочный фаворит по совокупности факторов: CLAUDIA.",
+  "updated_at": "2026-12-01 22:49 UTC"
 }
