@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+    "name": "BUFFETT / BRK.Bx",
+    "base_symbol": "BUFFETT",
+    "base_name": "BUFFETT",
+    "base_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+    "dex": "pumpswap",
+    "price_usd": 3.7513442969296475e-05,
+    "created_at": "2026-12-01T23:06:18Z",
+    "fdv_usd": 37513.44297,
+    "reserve_usd": 18620.7208,
+    "volume_h24": 6047154.27857294,
+    "change": {
+      "h1": -19.809,
+      "h6": -22.0,
+      "h24": -60.32
+    },
+    "tx_h1": {
+      "buys": 607,
+      "sells": 163
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 2880.92,
+        "mult": 808.2,
+        "whale": false,
+        "hours_ago": 0.4,
+        "addr8": "35s5BxMk"
+      },
+      {
+        "kind": "sell",
+        "usd": 535.62,
+        "mult": 150.3,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "BEVnX9S5"
+      },
+      {
+        "kind": "buy",
+        "usd": 496.71,
+        "mult": 139.3,
+        "whale": false,
+        "hours_ago": 0.4,
+        "addr8": "pDVyFL9h"
+      },
+      {
+        "kind": "buy",
+        "usd": 389.89,
+        "mult": 109.4,
+        "whale": false,
+        "hours_ago": 0.4,
+        "addr8": "HvFdDWS3"
+      },
+      {
+        "kind": "buy",
+        "usd": 354.01,
+        "mult": 99.3,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "FnGzQvcF"
+      }
+    ],
+    "first_seen": "2026-12-02T21:42:51+00:00",
+    "last_seen": "2026-12-02T21:42:51+00:00"
+  },
+  "narrative": "BUFFETT в обвале: -60.3% за 24ч. давление продаж нарастает. покупатели доминируют (79% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $6.05M больше капы в 161.2× — бумага в огне. ликвидность тонкая ($18.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $2.9K (808× медианы, 0ч назад). нетто китов за сутки −$2.2K.",
+  "flags": [
+    "кит разгружает позицию",
+    "тонкая ликвидность",
+    "молодой пул"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: продажа на $2.9K (808× медианы). Нетто-поток китов: $-2.2K.",
+  "updated_at": "2026-12-02T21:42:51Z"
+}

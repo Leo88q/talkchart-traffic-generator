@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Bonk_-1.png",
+  "title": "TalkChart: Bonk (-1.2%) — Solana On-Chain Radar",
+  "description": "Bonk в боковике: -1.2% за сутки. ликвидность тонкая ($199.0K) — движения будут резкими.\n\nОбъём: $2.81M · Ликвидность: $199.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Bonk (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

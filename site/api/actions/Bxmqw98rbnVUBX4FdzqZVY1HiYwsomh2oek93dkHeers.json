@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BRK.Bx_-41.png",
+  "title": "TalkChart: BRK.Bx (-40.8%) — Solana On-Chain Radar",
+  "description": "BRK.Bx в обвале: -40.8% за 24ч. ликвидность тонкая ($61.0K) — движения будут резкими.\n\nОбъём: $11.98M · Ликвидность: $61.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BRK.Bx (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

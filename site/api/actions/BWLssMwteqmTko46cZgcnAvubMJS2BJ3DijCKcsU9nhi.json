@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BUFFETTCOIN_-66.png",
+  "title": "TalkChart: BUFFETTCOIN (-66.4%) — Solana On-Chain Radar",
+  "description": "BUFFETTCOIN в обвале: -66.4% за 24ч. давление продаж нарастает. объём $4.58M больше капы в 473.2× — бумага в огне. ликвидность тонкая ($7.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $293.03 (69× медианы, 4ч назад). нетто китов за сутки +$2.50.\n\nОбъём: $4.58M · Ликвидность: $7.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BUFFETTCOIN (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

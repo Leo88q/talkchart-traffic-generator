@@ -1,0 +1,33 @@
+{
+  "pool": {
+    "address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+    "name": "STONK / USDC",
+    "base_symbol": "STONK",
+    "base_name": "STONK",
+    "base_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "dex": "orca",
+    "price_usd": 0.061388248025098555,
+    "created_at": "2026-10-04T05:57:40Z",
+    "fdv_usd": 47079768.4197828,
+    "reserve_usd": 229486.7382,
+    "volume_h24": 4784224.01036939,
+    "change": {
+      "h1": -4.949,
+      "h6": 32.559,
+      "h24": 50.403
+    },
+    "tx_h1": {
+      "buys": 8381,
+      "sells": 7413
+    },
+    "first_seen": "2026-12-02T21:42:51+00:00",
+    "last_seen": "2026-12-02T21:42:51+00:00"
+  },
+  "narrative": "STONK разрывает: +50.4% за 24ч. ликвидность тонкая ($229.5K) — движения будут резкими.",
+  "flags": [
+    "тонкая ликвидность",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-02T21:42:51Z"
+}

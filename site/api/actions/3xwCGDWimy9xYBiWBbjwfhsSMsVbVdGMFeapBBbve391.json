@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Warren_+4582.png",
+  "title": "TalkChart: Warren (+4582.1%) — Solana On-Chain Radar",
+  "description": "Warren разрывает: +4582.1% за 24ч. ускорение в последнем часе. объём $8.48M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($129.5K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.5K (200× медианы, 0ч назад). нетто китов за сутки +$3.4K.\n\nОбъём: $8.48M · Ликвидность: $129.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Warren (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

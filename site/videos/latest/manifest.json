@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-01T22:49:31+00:00",
+ "generated_at": "2026-12-02T21:43:01+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-01/SICLA.mp4",
-   "latest_file": "videos/latest/SICLA.mp4",
-   "symbol": "SICLA",
-   "chg_h24": 401.733
+   "file": "videos/2026-12-02/Warren.mp4",
+   "latest_file": "videos/latest/Warren.mp4",
+   "symbol": "Warren",
+   "chg_h24": 4582.128
   },
   {
-   "file": "videos/2026-12-01/PUMPCHAN.mp4",
-   "latest_file": "videos/latest/PUMPCHAN.mp4",
-   "symbol": "PUMPCHAN",
-   "chg_h24": -94.177
+   "file": "videos/2026-12-02/CatBoy.mp4",
+   "latest_file": "videos/latest/CatBoy.mp4",
+   "symbol": "CatBoy",
+   "chg_h24": 1864.893
   },
   {
-   "file": "videos/2026-12-01/WINSTON.mp4",
-   "latest_file": "videos/latest/WINSTON.mp4",
-   "symbol": "WINSTON",
-   "chg_h24": -85.843
+   "file": "videos/2026-12-02/Jellykit.mp4",
+   "latest_file": "videos/latest/Jellykit.mp4",
+   "symbol": "Jellykit",
+   "chg_h24": 1779.005
   }
  ]
 }

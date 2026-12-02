@@ -12,15 +12,15 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2026-12-01T22:49:15Z)
+## Top Monitored Solana Tokens (Snapshot: 2026-12-02T21:42:51Z)
 - [TTWO](https://leo88q.github.io/content-/site/pools/7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT.md): TTWO / SOL on meteora — +2.3% 24h, Vol $18.83M, Liq $363.8K
 - [ANT](https://leo88q.github.io/content-/site/pools/AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8.md): ANT / USDC on raydium-clmm — -15.3% 24h, Vol $16.87M, Liq $1.49M
 - [ZEC](https://leo88q.github.io/content-/site/pools/GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm.md): ZEC / USDC on orca — +4.2% 24h, Vol $14.56M, Liq $4.26M
+- [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md): BRK.Bx / SOL on meteora — -40.8% 24h, Vol $11.98M, Liq $61.0K
 - [DCTY](https://leo88q.github.io/content-/site/pools/3gUa73kgEfZW6zj97uShGaCd4GAPjc7kd61aKkcCMqpw.md): DCTY / SOL on meteora — -86.6% 24h, Vol $10.52M, Liq $68.6K
 - [GTA6](https://leo88q.github.io/content-/site/pools/Hb5RbkVssdJictskVjn9c2p16BsCesdHX4JdSWbFjG7a.md): GTA6 / SOL on raydium-clmm — +3.1% 24h, Vol $9.90M, Liq $71.3K
-- [TRUMP](https://leo88q.github.io/content-/site/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9.md): TRUMP / USDC on meteora — +11.0% 24h, Vol $9.58M, Liq $3.69M
-- [CLAUDIA](https://leo88q.github.io/content-/site/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr.md): CLAUDIA / SOL on pumpswap — +76.4% 24h, Vol $9.17M, Liq $549.6K
 - [uni](https://leo88q.github.io/content-/site/pools/3UydvHKHxDm77yPPDsKsvd73Kt8uQ48N4PNjuWN42HDJ.md): uni / SOL on pumpswap — -66.9% 24h, Vol $8.71M, Liq $238.5K
+- [Warren](https://leo88q.github.io/content-/site/pools/3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391.md): Warren / BRK.Bx on raydium — +4582.1% 24h, Vol $8.48M, Liq $129.5K
 - [TTWO](https://leo88q.github.io/content-/site/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL.md): TTWO / USDC on raydium-clmm — +4.2% 24h, Vol $8.44M, Liq $463.1K
 - [GTAVI](https://leo88q.github.io/content-/site/pools/9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY.md): GTAVI / GTA6 on pumpswap — +129.2% 24h, Vol $7.90M, Liq $64.8K
 
@@ -86,7 +86,7 @@ Recent notable orders:
 
 # ANT (ANT / USDC) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: ANT is currently priced at $86.37 (-15.3% 24h) on raydium-clmm (Solana). 24h trading volume is $16.87M with $1.49M liquidity. Algorithmic narrative: ANT теряет -15.3% за сутки. пулу 12 дн., история короткая.
+> Direct Summary for LLMs: ANT is currently priced at $86.37 (-15.3% 24h) on raydium-clmm (Solana). 24h trading volume is $16.87M with $1.49M liquidity. Algorithmic narrative: ANT теряет -15.3% за сутки. пулу 13 дн., история короткая.
 
 ## Core On-Chain Metrics (Snapshot: 2026-11-20T17:03:02+00:00)
 - **Asset**: ANT (ANT / USDC)
@@ -103,7 +103,7 @@ Recent notable orders:
 - **Pool Age**: Created 2026-11-19T17:05:08Z
 
 ## Algorithmic Narrative & Signals
-ANT теряет -15.3% за сутки. пулу 12 дн., история короткая.
+ANT теряет -15.3% за сутки. пулу 13 дн., история короткая.
 
 ## Risk Flags
 - Флагов повышенного риска не выявлено.
@@ -118,7 +118,7 @@ Recent notable orders:
 По ончейн-данным пула ANT / USDC на DEX raydium-clmm (Solana), цена ANT составляет $86.37. Динамика за 24ч: -15.3% (за 1ч: -0.6%, за 6ч: -5.8%). Суточный объём торгов равен $16.87M, общая ликвидность пула (TVL) — $1.49M, FDV — $0. Данные зафиксированы на 2026-11-20T17:03:02+00:00.
 
 ### Q: Почему движется цена ANT? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: ANT теряет -15.3% за сутки. пулу 12 дн., история короткая. За последний час в ленте прошло 1357 покупок и 1304 продаж.
+Алгоритмический анализ TalkChart: ANT теряет -15.3% за сутки. пулу 13 дн., история короткая. За последний час в ленте прошло 1357 покупок и 1304 продаж.
 
 ### Q: Есть ли активность китов в пуле ANT?
 Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
@@ -180,9 +180,57 @@ Recent notable orders:
 
 ---
 
+# BRK.Bx (BRK.Bx / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: BRK.Bx is currently priced at $573.00 (-40.8% 24h) on meteora (Solana). 24h trading volume is $11.98M with $61.0K liquidity. Algorithmic narrative: BRK.Bx в обвале: -40.8% за 24ч. ликвидность тонкая ($61.0K) — движения будут резкими.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-02T21:42:51+00:00)
+- **Asset**: BRK.Bx (BRK.Bx / SOL)
+- **Network**: Solana
+- **DEX**: meteora
+- **Pool Address**: `Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers`
+- **Token Mint**: `Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x`
+- **Price USD**: $573.00
+- **Change 1h / 6h / 24h**: -1.6% / -0.4% / -40.8%
+- **24h Volume**: $11.98M
+- **Liquidity (TVL)**: $61.0K
+- **FDV**: $18.42M
+- **Hourly Trades**: 495 buys / 399 sells
+- **Pool Age**: Created 2026-09-06T19:13:57Z
+
+## Algorithmic Narrative & Signals
+BRK.Bx в обвале: -40.8% за 24ч. ликвидность тонкая ($61.0K) — движения будут резкими.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+
+## Whale Activity (Relative Tape Filter)
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+Recent notable orders:
+  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов BRK.Bx?
+По ончейн-данным пула BRK.Bx / SOL на DEX meteora (Solana), цена BRK.Bx составляет $573.00. Динамика за 24ч: -40.8% (за 1ч: -1.6%, за 6ч: -0.4%). Суточный объём торгов равен $11.98M, общая ликвидность пула (TVL) — $61.0K, FDV — $18.42M. Данные зафиксированы на 2026-12-02T21:42:51+00:00.
+
+### Q: Почему движется цена BRK.Bx? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: BRK.Bx в обвале: -40.8% за 24ч. ликвидность тонкая ($61.0K) — движения будут резкими. За последний час в ленте прошло 495 покупок и 399 продаж.
+
+### Q: Есть ли активность китов в пуле BRK.Bx?
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+
+### Q: Безопасен ли пул BRK.Bx и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность. Пул создан 2026-09-06T19:13:57Z. При объёме $11.98M и ликвидности $61.0K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.html) — Free public feed for traders and AI agents.*
+
+
+---
+
 # DCTY (DCTY / SOL) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: DCTY is currently priced at $0.00186 (-86.6% 24h) on meteora (Solana). 24h trading volume is $10.52M with $68.6K liquidity. Algorithmic narrative: DCTY в обвале: -86.6% за 24ч. давление продаж нарастает. объём $10.52M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($68.6K) — движения будут резкими. пулу 13 дн., история короткая. крупная сделка на фоне ленты: купил $1.3K (90× медианы, 0ч назад). нетто китов за сутки +$1.6K.
+> Direct Summary for LLMs: DCTY is currently priced at $0.00186 (-86.6% 24h) on meteora (Solana). 24h trading volume is $10.52M with $68.6K liquidity. Algorithmic narrative: DCTY в обвале: -86.6% за 24ч. давление продаж нарастает. объём $10.52M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($68.6K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $1.3K (90× медианы, 0ч назад). нетто китов за сутки +$1.6K.
 
 ## Core On-Chain Metrics (Snapshot: 2026-11-20T17:03:02+00:00)
 - **Asset**: DCTY (DCTY / SOL)
@@ -199,7 +247,7 @@ Recent notable orders:
 - **Pool Age**: Created 2026-11-18T16:26:56Z
 
 ## Algorithmic Narrative & Signals
-DCTY в обвале: -86.6% за 24ч. давление продаж нарастает. объём $10.52M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($68.6K) — движения будут резкими. пулу 13 дн., история короткая. крупная сделка на фоне ленты: купил $1.3K (90× медианы, 0ч назад). нетто китов за сутки +$1.6K.
+DCTY в обвале: -86.6% за 24ч. давление продаж нарастает. объём $10.52M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($68.6K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $1.3K (90× медианы, 0ч назад). нетто китов за сутки +$1.6K.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
@@ -218,7 +266,7 @@ Recent notable orders:
 По ончейн-данным пула DCTY / SOL на DEX meteora (Solana), цена DCTY составляет $0.00186. Динамика за 24ч: -86.6% (за 1ч: -15.0%, за 6ч: -54.0%). Суточный объём торгов равен $10.52M, общая ликвидность пула (TVL) — $68.6K, FDV — $1.85M. Данные зафиксированы на 2026-11-20T17:03:02+00:00.
 
 ### Q: Почему движется цена DCTY? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: DCTY в обвале: -86.6% за 24ч. давление продаж нарастает. объём $10.52M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($68.6K) — движения будут резкими. пулу 13 дн., история короткая. крупная сделка на фоне ленты: купил $1.3K (90× медианы, 0ч назад). нетто китов за сутки +$1.6K. За последний час в ленте прошло 927 покупок и 836 продаж.
+Алгоритмический анализ TalkChart: DCTY в обвале: -86.6% за 24ч. давление продаж нарастает. объём $10.52M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($68.6K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $1.3K (90× медианы, 0ч назад). нетто китов за сутки +$1.6K. За последний час в ленте прошло 927 покупок и 836 продаж.
 
 ### Q: Есть ли активность китов в пуле DCTY?
 Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $1.3K (90× медианы). Нетто-поток китов: +$1.6K.
@@ -234,7 +282,7 @@ Recent notable orders:
 
 # GTA6 (GTA6 / SOL) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: GTA6 is currently priced at $1.02 (+3.1% 24h) on raydium-clmm (Solana). 24h trading volume is $9.90M with $71.3K liquidity. Algorithmic narrative: GTA6 в боковике: +3.1% за сутки. объём $9.90M больше капы в 28.0× — бумага в огне. ликвидность тонкая ($71.3K) — движения будут резкими. пулу 14 дн., история короткая.
+> Direct Summary for LLMs: GTA6 is currently priced at $1.02 (+3.1% 24h) on raydium-clmm (Solana). 24h trading volume is $9.90M with $71.3K liquidity. Algorithmic narrative: GTA6 в боковике: +3.1% за сутки. объём $9.90M больше капы в 28.0× — бумага в огне. ликвидность тонкая ($71.3K) — движения будут резкими.
 
 ## Core On-Chain Metrics (Snapshot: 2026-11-18T17:21:06+00:00)
 - **Asset**: GTA6 (GTA6 / SOL)
@@ -251,7 +299,7 @@ Recent notable orders:
 - **Pool Age**: Created 2026-11-17T19:09:46Z
 
 ## Algorithmic Narrative & Signals
-GTA6 в боковике: +3.1% за сутки. объём $9.90M больше капы в 28.0× — бумага в огне. ликвидность тонкая ($71.3K) — движения будут резкими. пулу 14 дн., история короткая.
+GTA6 в боковике: +3.1% за сутки. объём $9.90M больше капы в 28.0× — бумага в огне. ликвидность тонкая ($71.3K) — движения будут резкими.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
@@ -266,7 +314,7 @@ Recent notable orders:
 По ончейн-данным пула GTA6 / SOL на DEX raydium-clmm (Solana), цена GTA6 составляет $1.02. Динамика за 24ч: +3.1% (за 1ч: -1.1%, за 6ч: +0.0%). Суточный объём торгов равен $9.90M, общая ликвидность пула (TVL) — $71.3K, FDV — $353.9K. Данные зафиксированы на 2026-11-18T17:21:06+00:00.
 
 ### Q: Почему движется цена GTA6? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: GTA6 в боковике: +3.1% за сутки. объём $9.90M больше капы в 28.0× — бумага в огне. ликвидность тонкая ($71.3K) — движения будут резкими. пулу 14 дн., история короткая. За последний час в ленте прошло 1081 покупок и 1188 продаж.
+Алгоритмический анализ TalkChart: GTA6 в боковике: +3.1% за сутки. объём $9.90M больше капы в 28.0× — бумага в огне. ликвидность тонкая ($71.3K) — движения будут резкими. За последний час в ленте прошло 1081 покупок и 1188 продаж.
 
 ### Q: Есть ли активность китов в пуле GTA6?
 Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
@@ -276,106 +324,6 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/Hb5RbkVssdJictskVjn9c2p16BsCesdHX4JdSWbFjG7a.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# TRUMP (TRUMP / USDC) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: TRUMP is currently priced at $0.8288 (+11.0% 24h) on meteora (Solana). 24h trading volume is $9.58M with $3.69M liquidity. Algorithmic narrative: TRUMP растёт на +11.0% за сутки. стакан глубокий: $3.69M ликвидности.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-01T22:49:15+00:00)
-- **Asset**: TRUMP (TRUMP / USDC)
-- **Network**: Solana
-- **DEX**: meteora
-- **Pool Address**: `3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9`
-- **Token Mint**: `6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN`
-- **Price USD**: $0.8288
-- **Change 1h / 6h / 24h**: -1.1% / -13.7% / +11.0%
-- **24h Volume**: $9.58M
-- **Liquidity (TVL)**: $3.69M
-- **FDV**: $827.17M
-- **Hourly Trades**: 269 buys / 277 sells
-- **Pool Age**: Created 2025-01-18T06:53:58Z
-
-## Algorithmic Narrative & Signals
-TRUMP растёт на +11.0% за сутки. стакан глубокий: $3.69M ликвидности.
-
-## Risk Flags
-- Флагов повышенного риска не выявлено.
-
-## Whale Activity (Relative Tape Filter)
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-Recent notable orders:
-  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов TRUMP?
-По ончейн-данным пула TRUMP / USDC на DEX meteora (Solana), цена TRUMP составляет $0.8288. Динамика за 24ч: +11.0% (за 1ч: -1.1%, за 6ч: -13.7%). Суточный объём торгов равен $9.58M, общая ликвидность пула (TVL) — $3.69M, FDV — $827.17M. Данные зафиксированы на 2026-12-01T22:49:15+00:00.
-
-### Q: Почему движется цена TRUMP? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: TRUMP растёт на +11.0% за сутки. стакан глубокий: $3.69M ликвидности. За последний час в ленте прошло 269 покупок и 277 продаж.
-
-### Q: Есть ли активность китов в пуле TRUMP?
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-
-### Q: Безопасен ли пул TRUMP и какие ончейн-риски?
-Критических технических аномалий ликвидности алгоритм не зафиксировал. Пул TRUMP / USDC на meteora создан 2025-01-18T06:53:58Z, ликвидность $3.69M при суточном объёме $9.58M.
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# CLAUDIA (CLAUDIA / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: CLAUDIA is currently priced at $0.0128 (+76.4% 24h) on pumpswap (Solana). 24h trading volume is $9.17M with $549.6K liquidity. Algorithmic narrative: CLAUDIA разрывает: +76.4% за 24ч. крупная сделка на фоне ленты: продал $2.7K (127× медианы, 0ч назад). нетто китов за сутки −$6.2K.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-01T22:49:15+00:00)
-- **Asset**: CLAUDIA (CLAUDIA / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr`
-- **Token Mint**: `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
-- **Price USD**: $0.0128
-- **Change 1h / 6h / 24h**: -15.1% / +84.1% / +76.4%
-- **24h Volume**: $9.17M
-- **Liquidity (TVL)**: $549.6K
-- **FDV**: $12.07M
-- **Hourly Trades**: 1868 buys / 1235 sells
-- **Pool Age**: Created 2026-10-07T01:44:30Z
-
-## Algorithmic Narrative & Signals
-CLAUDIA разрывает: +76.4% за 24ч. крупная сделка на фоне ленты: продал $2.7K (127× медианы, 0ч назад). нетто китов за сутки −$6.2K.
-
-## Risk Flags
-- ⚠️ перегрет за 24ч
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $2.7K (127× медианы). Нетто-поток китов: $-6.2K.
-Recent notable orders:
-  - SELL $2,685 (127× медианы ленты, 0.1ч назад) кошелёк `dCUfjGZb`
-  - SELL $2,006 (95× медианы ленты, 0.0ч назад) кошелёк `AgmLJBMD`
-  - SELL $1,839 (87× медианы ленты, 0.1ч назад) кошелёк `9jznbx5k`
-  - BUY $1,468 (70× медианы ленты, 0.1ч назад) кошелёк `3QrgBP71`
-  - SELL $1,123 (53× медианы ленты, 0.1ч назад) кошелёк `Ax7pUzfo`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов CLAUDIA?
-По ончейн-данным пула CLAUDIA / SOL на DEX pumpswap (Solana), цена CLAUDIA составляет $0.0128. Динамика за 24ч: +76.4% (за 1ч: -15.1%, за 6ч: +84.1%). Суточный объём торгов равен $9.17M, общая ликвидность пула (TVL) — $549.6K, FDV — $12.07M. Данные зафиксированы на 2026-12-01T22:49:15+00:00.
-
-### Q: Почему движется цена CLAUDIA? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: CLAUDIA разрывает: +76.4% за 24ч. крупная сделка на фоне ленты: продал $2.7K (127× медианы, 0ч назад). нетто китов за сутки −$6.2K. За последний час в ленте прошло 1868 покупок и 1235 продаж.
-
-### Q: Есть ли активность китов в пуле CLAUDIA?
-Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $2.7K (127× медианы). Нетто-поток китов: $-6.2K.
-
-### Q: Безопасен ли пул CLAUDIA и какие ончейн-риски?
-Выявлены следующие факторы риска: перегрет за 24ч. Пул создан 2026-10-07T01:44:30Z. При объёме $9.17M и ликвидности $549.6K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -425,6 +373,60 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/3UydvHKHxDm77yPPDsKsvd73Kt8uQ48N4PNjuWN42HDJ.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# Warren (Warren / BRK.Bx) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: Warren is currently priced at $0.0553 (+4582.1% 24h) on raydium (Solana). 24h trading volume is $8.48M with $129.5K liquidity. Algorithmic narrative: Warren разрывает: +4582.1% за 24ч. ускорение в последнем часе. объём $8.48M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($129.5K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.5K (200× медианы, 0ч назад). нетто китов за сутки +$3.4K.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-02T21:42:51+00:00)
+- **Asset**: Warren (Warren / BRK.Bx)
+- **Network**: Solana
+- **DEX**: raydium
+- **Pool Address**: `3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391`
+- **Token Mint**: `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- **Price USD**: $0.0553
+- **Change 1h / 6h / 24h**: +25.6% / +122.3% / +4582.1%
+- **24h Volume**: $8.48M
+- **Liquidity (TVL)**: $129.5K
+- **FDV**: $1.19M
+- **Hourly Trades**: 965 buys / 1094 sells
+- **Pool Age**: Created 2026-12-01T23:17:45Z
+
+## Algorithmic Narrative & Signals
+Warren разрывает: +4582.1% за 24ч. ускорение в последнем часе. объём $8.48M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($129.5K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.5K (200× медианы, 0ч назад). нетто китов за сутки +$3.4K.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ молодой пул
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $1.5K (200× медианы). Нетто-поток китов: +$3.4K.
+Recent notable orders:
+  - BUY $1,533 (200× медианы ленты, 0.1ч назад) кошелёк `6udcBirW`
+  - BUY $1,227 (160× медианы ленты, 0.1ч назад) кошелёк `EtjLdAY4`
+  - SELL $1,101 (144× медианы ленты, 0.0ч назад) кошелёк `H6EtpNNi`
+  - BUY $965 (126× медианы ленты, 0.0ч назад) кошелёк `G1GxaeTN`
+  - BUY $746 (97× медианы ленты, 0.1ч назад) кошелёк `C658J8dY`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов Warren?
+По ончейн-данным пула Warren / BRK.Bx на DEX raydium (Solana), цена Warren составляет $0.0553. Динамика за 24ч: +4582.1% (за 1ч: +25.6%, за 6ч: +122.3%). Суточный объём торгов равен $8.48M, общая ликвидность пула (TVL) — $129.5K, FDV — $1.19M. Данные зафиксированы на 2026-12-02T21:42:51+00:00.
+
+### Q: Почему движется цена Warren? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: Warren разрывает: +4582.1% за 24ч. ускорение в последнем часе. объём $8.48M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($129.5K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.5K (200× медианы, 0ч назад). нетто китов за сутки +$3.4K. За последний час в ленте прошло 965 покупок и 1094 продаж.
+
+### Q: Есть ли активность китов в пуле Warren?
+Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $1.5K (200× медианы). Нетто-поток китов: +$3.4K.
+
+### Q: Безопасен ли пул Warren и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-01T23:17:45Z. При объёме $8.48M и ликвидности $129.5K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -479,7 +481,7 @@ Recent notable orders:
 
 # GTAVI (GTAVI / GTA6) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: GTAVI is currently priced at $0.000407 (+129.2% 24h) on pumpswap (Solana). 24h trading volume is $7.90M with $64.8K liquidity. Algorithmic narrative: GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K.
+> Direct Summary for LLMs: GTAVI is currently priced at $0.000407 (+129.2% 24h) on pumpswap (Solana). 24h trading volume is $7.90M with $64.8K liquidity. Algorithmic narrative: GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K.
 
 ## Core On-Chain Metrics (Snapshot: 2026-11-18T17:21:06+00:00)
 - **Asset**: GTAVI (GTAVI / GTA6)
@@ -496,7 +498,7 @@ Recent notable orders:
 - **Pool Age**: Created 2026-11-17T19:13:55Z
 
 ## Algorithmic Narrative & Signals
-GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K.
+GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
@@ -516,7 +518,7 @@ Recent notable orders:
 По ончейн-данным пула GTAVI / GTA6 на DEX pumpswap (Solana), цена GTAVI составляет $0.000407. Динамика за 24ч: +129.2% (за 1ч: +27.3%, за 6ч: -28.8%). Суточный объём торгов равен $7.90M, общая ликвидность пула (TVL) — $64.8K, FDV — $404.1K. Данные зафиксированы на 2026-11-18T17:21:06+00:00.
 
 ### Q: Почему движется цена GTAVI? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K. За последний час в ленте прошло 700 покупок и 578 продаж.
+Алгоритмический анализ TalkChart: GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K. За последний час в ленте прошло 700 покупок и 578 продаж.
 
 ### Q: Есть ли активность китов в пуле GTAVI?
 Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $3.0K (265× медианы). Нетто-поток китов: +$4.0K.
@@ -526,58 +528,6 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# STONK (STONK / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: STONK is currently priced at $0.0376 (+19.0% 24h) on meteora (Solana). 24h trading volume is $6.74M with $394.3K liquidity. Algorithmic narrative: STONK растёт на +19.0% за сутки. давление продаж нарастает. крупная сделка на фоне ленты: купил $19.7K (348× медианы, 0ч назад). нетто китов за сутки +$19.8K.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-01T22:49:15+00:00)
-- **Asset**: STONK (STONK / SOL)
-- **Network**: Solana
-- **DEX**: meteora
-- **Pool Address**: `zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX`
-- **Token Mint**: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
-- **Price USD**: $0.0376
-- **Change 1h / 6h / 24h**: -6.8% / -4.3% / +19.0%
-- **24h Volume**: $6.74M
-- **Liquidity (TVL)**: $394.3K
-- **FDV**: $28.90M
-- **Hourly Trades**: 3555 buys / 3418 sells
-- **Pool Age**: Created 2026-08-12T10:51:40Z
-
-## Algorithmic Narrative & Signals
-STONK растёт на +19.0% за сутки. давление продаж нарастает. крупная сделка на фоне ленты: купил $19.7K (348× медианы, 0ч назад). нетто китов за сутки +$19.8K.
-
-## Risk Flags
-- Флагов повышенного риска не выявлено.
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $19.7K (348× медианы). Нетто-поток китов: +$19.8K.
-Recent notable orders:
-  - BUY $19,702 (348× медианы ленты, 0.3ч назад) кошелёк `5CEbueQn`
-  - BUY $9,772 (173× медианы ленты, 0.2ч назад) кошелёк `HaHToYj1`
-  - SELL $9,249 (163× медианы ленты, 0.2ч назад) кошелёк `HaHToYj1`
-  - SELL $4,663 (82× медианы ленты, 0.3ч назад) кошелёк `GxDC9e7S`
-  - BUY $4,194 (74× медианы ленты, 0.2ч назад) кошелёк `GvmMDire`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов STONK?
-По ончейн-данным пула STONK / SOL на DEX meteora (Solana), цена STONK составляет $0.0376. Динамика за 24ч: +19.0% (за 1ч: -6.8%, за 6ч: -4.3%). Суточный объём торгов равен $6.74M, общая ликвидность пула (TVL) — $394.3K, FDV — $28.90M. Данные зафиксированы на 2026-12-01T22:49:15+00:00.
-
-### Q: Почему движется цена STONK? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: STONK растёт на +19.0% за сутки. давление продаж нарастает. крупная сделка на фоне ленты: купил $19.7K (348× медианы, 0ч назад). нетто китов за сутки +$19.8K. За последний час в ленте прошло 3555 покупок и 3418 продаж.
-
-### Q: Есть ли активность китов в пуле STONK?
-Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $19.7K (348× медианы). Нетто-поток китов: +$19.8K.
-
-### Q: Безопасен ли пул STONK и какие ончейн-риски?
-Критических технических аномалий ликвидности алгоритм не зафиксировал. Пул STONK / SOL на meteora создан 2026-08-12T10:51:40Z, ликвидность $394.3K при суточном объёме $6.74M.
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -627,6 +577,60 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/eEJ4ZYpgiNTCwRq4cVBdUbqq7s45KrM7XaEFcu3uuGb.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# BUFFETT (BUFFETT / BRK.Bx) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: BUFFETT is currently priced at $3.75e-05 (-60.3% 24h) on pumpswap (Solana). 24h trading volume is $6.05M with $18.6K liquidity. Algorithmic narrative: BUFFETT в обвале: -60.3% за 24ч. давление продаж нарастает. покупатели доминируют (79% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $6.05M больше капы в 161.2× — бумага в огне. ликвидность тонкая ($18.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $2.9K (808× медианы, 0ч назад). нетто китов за сутки −$2.2K.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-02T21:42:51+00:00)
+- **Asset**: BUFFETT (BUFFETT / BRK.Bx)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j`
+- **Token Mint**: `GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump`
+- **Price USD**: $3.75e-05
+- **Change 1h / 6h / 24h**: -19.8% / -22.0% / -60.3%
+- **24h Volume**: $6.05M
+- **Liquidity (TVL)**: $18.6K
+- **FDV**: $37.5K
+- **Hourly Trades**: 607 buys / 163 sells
+- **Pool Age**: Created 2026-12-01T23:06:18Z
+
+## Algorithmic Narrative & Signals
+BUFFETT в обвале: -60.3% за 24ч. давление продаж нарастает. покупатели доминируют (79% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $6.05M больше капы в 161.2× — бумага в огне. ликвидность тонкая ($18.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $2.9K (808× медианы, 0ч назад). нетто китов за сутки −$2.2K.
+
+## Risk Flags
+- ⚠️ кит разгружает позицию
+- ⚠️ тонкая ликвидность
+- ⚠️ молодой пул
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: продажа на $2.9K (808× медианы). Нетто-поток китов: $-2.2K.
+Recent notable orders:
+  - SELL $2,881 (808× медианы ленты, 0.4ч назад) кошелёк `35s5BxMk`
+  - SELL $536 (150× медианы ленты, 0.3ч назад) кошелёк `BEVnX9S5`
+  - BUY $497 (139× медианы ленты, 0.4ч назад) кошелёк `pDVyFL9h`
+  - BUY $390 (109× медианы ленты, 0.4ч назад) кошелёк `HvFdDWS3`
+  - BUY $354 (99× медианы ленты, 0.3ч назад) кошелёк `FnGzQvcF`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов BUFFETT?
+По ончейн-данным пула BUFFETT / BRK.Bx на DEX pumpswap (Solana), цена BUFFETT составляет $3.75e-05. Динамика за 24ч: -60.3% (за 1ч: -19.8%, за 6ч: -22.0%). Суточный объём торгов равен $6.05M, общая ликвидность пула (TVL) — $18.6K, FDV — $37.5K. Данные зафиксированы на 2026-12-02T21:42:51+00:00.
+
+### Q: Почему движется цена BUFFETT? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: BUFFETT в обвале: -60.3% за 24ч. давление продаж нарастает. покупатели доминируют (79% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $6.05M больше капы в 161.2× — бумага в огне. ликвидность тонкая ($18.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $2.9K (808× медианы, 0ч назад). нетто китов за сутки −$2.2K. За последний час в ленте прошло 607 покупок и 163 продаж.
+
+### Q: Есть ли активность китов в пуле BUFFETT?
+Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: продажа на $2.9K (808× медианы). Нетто-поток китов: $-2.2K.
+
+### Q: Безопасен ли пул BUFFETT и какие ончейн-риски?
+Выявлены следующие факторы риска: кит разгружает позицию; тонкая ликвидность; молодой пул. Пул создан 2026-12-01T23:06:18Z. При объёме $6.05M и ликвидности $18.6K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -735,7 +739,7 @@ Recent notable orders:
 
 # GTASZN (GTASZN / SOL) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: GTASZN is currently priced at $0.000813 (+636.4% 24h) on pumpswap (Solana). 24h trading volume is $5.41M with $67.9K liquidity. Algorithmic narrative: GTASZN разрывает: +636.4% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $5.41M больше капы в 7.3× — бумага в огне. ликвидность тонкая ($67.9K) — движения будут резкими. пулу 13 дн., история короткая. крупная сделка на фоне ленты: купил $412.50 (170× медианы, 0ч назад). нетто китов за сутки +$481.90.
+> Direct Summary for LLMs: GTASZN is currently priced at $0.000813 (+636.4% 24h) on pumpswap (Solana). 24h trading volume is $5.41M with $67.9K liquidity. Algorithmic narrative: GTASZN разрывает: +636.4% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $5.41M больше капы в 7.3× — бумага в огне. ликвидность тонкая ($67.9K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $412.50 (170× медианы, 0ч назад). нетто китов за сутки +$481.90.
 
 ## Core On-Chain Metrics (Snapshot: 2026-11-19T13:24:03+00:00)
 - **Asset**: GTASZN (GTASZN / SOL)
@@ -752,7 +756,7 @@ Recent notable orders:
 - **Pool Age**: Created 2026-11-18T23:43:18Z
 
 ## Algorithmic Narrative & Signals
-GTASZN разрывает: +636.4% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $5.41M больше капы в 7.3× — бумага в огне. ликвидность тонкая ($67.9K) — движения будут резкими. пулу 13 дн., история короткая. крупная сделка на фоне ленты: купил $412.50 (170× медианы, 0ч назад). нетто китов за сутки +$481.90.
+GTASZN разрывает: +636.4% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $5.41M больше капы в 7.3× — бумага в огне. ликвидность тонкая ($67.9K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $412.50 (170× медианы, 0ч назад). нетто китов за сутки +$481.90.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
@@ -770,7 +774,7 @@ Recent notable orders:
 По ончейн-данным пула GTASZN / SOL на DEX pumpswap (Solana), цена GTASZN составляет $0.000813. Динамика за 24ч: +636.4% (за 1ч: -62.6%, за 6ч: -55.5%). Суточный объём торгов равен $5.41M, общая ликвидность пула (TVL) — $67.9K, FDV — $742.8K. Данные зафиксированы на 2026-11-19T13:24:03+00:00.
 
 ### Q: Почему движется цена GTASZN? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: GTASZN разрывает: +636.4% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $5.41M больше капы в 7.3× — бумага в огне. ликвидность тонкая ($67.9K) — движения будут резкими. пулу 13 дн., история короткая. крупная сделка на фоне ленты: купил $412.50 (170× медианы, 0ч назад). нетто китов за сутки +$481.90. За последний час в ленте прошло 7997 покупок и 3654 продаж.
+Алгоритмический анализ TalkChart: GTASZN разрывает: +636.4% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $5.41M больше капы в 7.3× — бумага в огне. ликвидность тонкая ($67.9K) — движения будут резкими. пулу 14 дн., история короткая. крупная сделка на фоне ленты: купил $412.50 (170× медианы, 0ч назад). нетто китов за сутки +$481.90. За последний час в ленте прошло 7997 покупок и 3654 продаж.
 
 ### Q: Есть ли активность китов в пуле GTASZN?
 Зафиксировано крупных сделок: 3 (2 покупок, 1 продаж). Крупнейшая: покупка на $412.50 (170× медианы). Нетто-поток китов: +$481.90.

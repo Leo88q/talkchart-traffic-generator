@@ -1,0 +1,51 @@
+{
+  "pool": {
+    "address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+    "name": "BUFFETTCOIN / SOL",
+    "base_symbol": "BUFFETTCOIN",
+    "base_name": "BUFFETTCOIN",
+    "base_address": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+    "dex": "pumpswap",
+    "price_usd": 9.78936202137873e-06,
+    "created_at": "2026-12-01T23:02:30Z",
+    "fdv_usd": 9686.0400351518,
+    "reserve_usd": 7773.0236,
+    "volume_h24": 4583602.53482747,
+    "change": {
+      "h1": -17.422,
+      "h6": -34.994,
+      "h24": -66.352
+    },
+    "tx_h1": {
+      "buys": 29,
+      "sells": 34
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 293.03,
+        "mult": 68.6,
+        "whale": false,
+        "hours_ago": 3.8,
+        "addr8": "4tPqzNHf"
+      },
+      {
+        "kind": "sell",
+        "usd": 290.53,
+        "mult": 68.0,
+        "whale": false,
+        "hours_ago": 1.0,
+        "addr8": "DFPHTdhz"
+      }
+    ],
+    "first_seen": "2026-12-02T21:42:51+00:00",
+    "last_seen": "2026-12-02T21:42:51+00:00"
+  },
+  "narrative": "BUFFETTCOIN в обвале: -66.4% за 24ч. давление продаж нарастает. объём $4.58M больше капы в 473.2× — бумага в огне. ликвидность тонкая ($7.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $293.03 (69× медианы, 4ч назад). нетто китов за сутки +$2.50.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 2 (1 покупок, 1 продаж). Крупнейшая: покупка на $293.03 (69× медианы). Нетто-поток китов: +$2.50.",
+  "updated_at": "2026-12-02T21:42:51Z"
+}

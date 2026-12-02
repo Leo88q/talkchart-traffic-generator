@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Jellykit_+1779.png",
+  "title": "TalkChart: Jellykit (+1779.0%) — Solana On-Chain Radar",
+  "description": "Jellykit разрывает: +1779.0% за 24ч. объём $5.10M больше капы в 9.6× — бумага в огне. ликвидность тонкая ($61.4K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $5.10M · Ликвидность: $61.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Jellykit (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

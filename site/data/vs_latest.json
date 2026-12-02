@@ -1,17 +1,17 @@
 {
-  "slug": "sicla-vs-claudia",
+  "slug": "warren-vs-catboy",
   "token1": {
-    "symbol": "SICLA",
-    "change_24h": 401.733,
-    "address": "5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
-    "volume": 3092536.02660148
+    "symbol": "Warren",
+    "change_24h": 4582.128,
+    "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+    "volume": 8477199.75302987
   },
   "token2": {
-    "symbol": "CLAUDIA",
-    "change_24h": 76.419,
-    "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-    "volume": 9170938.87481574
+    "symbol": "CatBoy",
+    "change_24h": 1864.893,
+    "address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+    "volume": 2203022.30996715
   },
-  "verdict": "По ончейн-метрикам TalkChart: SICLA опережает по ценовому импульсу (+401.7% против +76.4%). Кроме того, у CLAUDIA более надёжная ликвидность ($549.6K против $99.6K). Краткосрочный фаворит по совокупности факторов: CLAUDIA.",
-  "updated_at": "2026-12-01 22:49 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Warren опережает по ценовому импульсу (+4582.1% против +1864.9%). Краткосрочный фаворит по совокупности факторов: Warren.",
+  "updated_at": "2026-12-02 21:43 UTC"
 }
