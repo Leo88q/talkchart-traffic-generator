@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Jordglob_+184.png",
+  "title": "TalkChart: Jordglob (+183.8%) — Solana On-Chain Radar",
+  "description": "Jordglob разрывает: +183.8% за 24ч. объём $3.51M больше капы в 42.1× — бумага в огне. ликвидность тонкая ($22.5K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $659.43 (131× медианы, 0ч назад). нетто китов за сутки +$1.2K.\n\nОбъём: $3.51M · Ликвидность: $22.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Jordglob (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

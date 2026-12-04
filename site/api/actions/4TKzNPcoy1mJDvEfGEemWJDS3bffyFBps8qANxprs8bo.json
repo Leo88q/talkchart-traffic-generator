@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SQI_+504.png",
+  "title": "TalkChart: SQI (+503.6%) — Solana On-Chain Radar",
+  "description": "SQI разрывает: +503.6% за 24ч. объём $652.9K больше капы в 4.5× — бумага в огне. ликвидность тонкая ($26.4K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $652.9K · Ликвидность: $26.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SQI (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
