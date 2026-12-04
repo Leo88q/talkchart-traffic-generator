@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BB84_+176.png",
+  "title": "TalkChart: BB84 (+175.9%) — Solana On-Chain Radar",
+  "description": "BB84 разрывает: +175.9% за 24ч. ликвидность тонкая ($36.1K) — движения будут резкими. крупная сделка на фоне ленты: продал $856.25 (617× медианы, 5ч назад). нетто китов за сутки +$259.74.\n\nОбъём: $105.8K · Ликвидность: $36.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BB84 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

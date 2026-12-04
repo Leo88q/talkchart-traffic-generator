@@ -1,17 +1,17 @@
 {
-  "slug": "warren-vs-catboy",
+  "slug": "qi-vs-pqc",
   "token1": {
-    "symbol": "Warren",
-    "change_24h": 4582.128,
-    "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-    "volume": 8477199.75302987
+    "symbol": "QI",
+    "change_24h": 1108.641,
+    "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+    "volume": 4983119.31252959
   },
   "token2": {
-    "symbol": "CatBoy",
-    "change_24h": 1864.893,
-    "address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
-    "volume": 2203022.30996715
+    "symbol": "PQC",
+    "change_24h": 1056.131,
+    "address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+    "volume": 3342572.98568182
   },
-  "verdict": "По ончейн-метрикам TalkChart: Warren опережает по ценовому импульсу (+4582.1% против +1864.9%). Краткосрочный фаворит по совокупности факторов: Warren.",
-  "updated_at": "2026-12-02 21:43 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: QI опережает по ценовому импульсу (+1108.6% против +1056.1%). Краткосрочный фаворит по совокупности факторов: QI.",
+  "updated_at": "2026-12-04 01:13 UTC"
 }

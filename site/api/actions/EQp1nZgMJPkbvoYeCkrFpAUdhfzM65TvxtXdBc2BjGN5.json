@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/QTC_+12.png",
+  "title": "TalkChart: QTC (+12.3%) — Solana On-Chain Radar",
+  "description": "QTC растёт на +12.3% за сутки. объём $8.43M больше капы в 5.1× — бумага в огне.\n\nОбъём: $8.43M · Ликвидность: $1.21M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп QTC (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

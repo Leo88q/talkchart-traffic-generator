@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/q/acc_+226.png",
+  "title": "TalkChart: q/acc (+226.4%) — Solana On-Chain Radar",
+  "description": "q/acc разрывает: +226.4% за 24ч. давление продаж нарастает. объём $1.78M больше капы в 26.1× — бумага в огне. ликвидность тонкая ($19.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.78M · Ликвидность: $19.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп q/acc (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

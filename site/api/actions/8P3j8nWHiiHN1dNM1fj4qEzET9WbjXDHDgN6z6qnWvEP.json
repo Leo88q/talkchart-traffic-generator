@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/OPCAT_+714.png",
+  "title": "TalkChart: OPCAT (+713.8%) — Solana On-Chain Radar",
+  "description": "OPCAT разрывает: +713.8% за 24ч. ускорение в последнем часе. объём $1.56M больше капы в 5.0× — бумага в огне. ликвидность тонкая ($51.4K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $739.14 (70× медианы, 0ч назад). нетто китов за сутки −$2.7K.\n\nОбъём: $1.56M · Ликвидность: $51.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп OPCAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

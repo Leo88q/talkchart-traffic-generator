@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PQC_+170.png",
+  "title": "TalkChart: PQC (+170.1%) — Solana On-Chain Radar",
+  "description": "PQC разрывает: +170.1% за 24ч. давление продаж нарастает. объём $3.53M больше капы в 49.8× — бумага в огне. ликвидность тонкая ($21.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $3.53M · Ликвидность: $21.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PQC (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
