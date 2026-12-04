@@ -1,17 +1,17 @@
 {
-  "slug": "jesus-vs-sqi",
+  "slug": "qi-vs-jesus",
   "token1": {
-    "symbol": "Jesus",
-    "change_24h": 1452.46,
-    "address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
-    "volume": 2320811.39590456
+    "symbol": "QI",
+    "change_24h": 2833.434,
+    "address": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+    "volume": 2618448.05676386
   },
   "token2": {
-    "symbol": "SQI",
-    "change_24h": 503.634,
-    "address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
-    "volume": 652888.231867429
+    "symbol": "Jesus",
+    "change_24h": 2610.444,
+    "address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+    "volume": 4554108.64913654
   },
-  "verdict": "По ончейн-метрикам TalkChart: Jesus опережает по ценовому импульсу (+1452.5% против +503.6%). Краткосрочный фаворит по совокупности факторов: Jesus.",
-  "updated_at": "2026-12-04 13:57 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: QI опережает по ценовому импульсу (+2833.4% против +2610.4%). Краткосрочный фаворит по совокупности факторов: QI.",
+  "updated_at": "2026-12-04 23:21 UTC"
 }

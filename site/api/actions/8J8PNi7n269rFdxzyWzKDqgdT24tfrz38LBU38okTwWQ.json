@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Suzy_-43.png",
+  "title": "TalkChart: Suzy (-42.5%) — Solana On-Chain Radar",
+  "description": "Suzy в обвале: -42.5% за 24ч. давление продаж нарастает. объём $2.01M больше капы в 11.0× — бумага в огне. ликвидность тонкая ($29.4K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $951.06 (75× медианы, 0ч назад). нетто китов за сутки +$1.8K.\n\nОбъём: $2.01M · Ликвидность: $29.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Suzy (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
