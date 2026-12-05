@@ -1,17 +1,17 @@
 {
-  "slug": "p=nis-vs-qi",
+  "slug": "p=nis-vs-qaura",
   "token1": {
     "symbol": "P=NIS",
-    "change_24h": 1847.214,
+    "change_24h": 3713.767,
     "address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
-    "volume": 6299091.92805853
+    "volume": 7602853.62175231
   },
   "token2": {
-    "symbol": "QI",
-    "change_24h": 146.933,
-    "address": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
-    "volume": 1231920.92163186
+    "symbol": "QAURA",
+    "change_24h": 2529.68,
+    "address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+    "volume": 3237321.66465845
   },
-  "verdict": "По ончейн-метрикам TalkChart: P=NIS опережает по ценовому импульсу (+1847.2% против +146.9%). Кроме того, у QI более надёжная ликвидность ($136.9K против $52.7K). Кроме того, у P=NIS объём превышает ликвидность в 119.5× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: QI.",
-  "updated_at": "2026-12-05 08:00 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: P=NIS опережает по ценовому импульсу (+3713.8% против +2529.7%). Краткосрочный фаворит по совокупности факторов: P=NIS.",
+  "updated_at": "2026-12-05 17:19 UTC"
 }

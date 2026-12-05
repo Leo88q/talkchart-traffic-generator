@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-05T08:00:02+00:00",
+ "generated_at": "2026-12-05T17:19:17+00:00",
  "videos": [
   {
    "file": "videos/2026-12-05/P=NIS.mp4",
    "latest_file": "videos/latest/P=NIS.mp4",
    "symbol": "P=NIS",
-   "chg_h24": 1847.214
+   "chg_h24": 3713.767
   },
   {
-   "file": "videos/2026-12-05/QI.mp4",
-   "latest_file": "videos/latest/QI.mp4",
-   "symbol": "QI",
-   "chg_h24": 146.933
+   "file": "videos/2026-12-05/QAURA.mp4",
+   "latest_file": "videos/latest/QAURA.mp4",
+   "symbol": "QAURA",
+   "chg_h24": 2529.68
   },
   {
-   "file": "videos/2026-12-05/Jesus.mp4",
-   "latest_file": "videos/latest/Jesus.mp4",
-   "symbol": "Jesus",
-   "chg_h24": 124.166
+   "file": "videos/2026-12-05/OPCAT.mp4",
+   "latest_file": "videos/latest/OPCAT.mp4",
+   "symbol": "OPCAT",
+   "chg_h24": 255.708
   }
  ]
 }

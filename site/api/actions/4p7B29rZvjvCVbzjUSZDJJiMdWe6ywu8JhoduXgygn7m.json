@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/QAURA_+2530.png",
+  "title": "TalkChart: QAURA (+2529.7%) — Solana On-Chain Radar",
+  "description": "QAURA разрывает: +2529.7% за 24ч. покупатели доминируют (67% сделок за час). объём $3.24M больше капы в 1.7× — бумага в огне. ликвидность тонкая ($95.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $3.24M · Ликвидность: $95.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп QAURA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
