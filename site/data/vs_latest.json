@@ -1,17 +1,17 @@
 {
-  "slug": "qi-vs-jesus",
+  "slug": "p=nis-vs-qi",
   "token1": {
-    "symbol": "QI",
-    "change_24h": 2833.434,
-    "address": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
-    "volume": 2618448.05676386
+    "symbol": "P=NIS",
+    "change_24h": 1847.214,
+    "address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+    "volume": 6299091.92805853
   },
   "token2": {
-    "symbol": "Jesus",
-    "change_24h": 2610.444,
-    "address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
-    "volume": 4554108.64913654
+    "symbol": "QI",
+    "change_24h": 146.933,
+    "address": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+    "volume": 1231920.92163186
   },
-  "verdict": "По ончейн-метрикам TalkChart: QI опережает по ценовому импульсу (+2833.4% против +2610.4%). Краткосрочный фаворит по совокупности факторов: QI.",
-  "updated_at": "2026-12-04 23:21 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: P=NIS опережает по ценовому импульсу (+1847.2% против +146.9%). Кроме того, у QI более надёжная ликвидность ($136.9K против $52.7K). Кроме того, у P=NIS объём превышает ликвидность в 119.5× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: QI.",
+  "updated_at": "2026-12-05 08:00 UTC"
 }
