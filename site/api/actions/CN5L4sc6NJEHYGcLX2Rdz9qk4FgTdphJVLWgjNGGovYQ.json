@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/QST_+82.png",
+  "title": "TalkChart: QST (+81.7%) — Solana On-Chain Radar",
+  "description": "QST разрывает: +81.7% за 24ч. продают в рынок (68% сделок за час). суточный памп остывает. ликвидность тонкая ($183.1K) — движения будут резкими.\n\nОбъём: $573.8K · Ликвидность: $183.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп QST (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

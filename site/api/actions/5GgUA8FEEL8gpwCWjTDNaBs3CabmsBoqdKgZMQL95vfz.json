@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/TEST_+390.png",
+  "title": "TalkChart: TEST (+390.0%) — Solana On-Chain Radar",
+  "description": "TEST разрывает: +390.0% за 24ч. объём $966.0K больше капы в 8.4× — бумага в огне. ликвидность тонкая ($23.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $966.0K · Ликвидность: $23.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп TEST (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

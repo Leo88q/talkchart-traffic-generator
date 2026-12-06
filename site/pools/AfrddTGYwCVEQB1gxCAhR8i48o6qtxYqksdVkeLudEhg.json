@@ -1,0 +1,30 @@
+{
+  "pool": {
+    "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+    "name": "STONK / SOL",
+    "base_symbol": "STONK",
+    "base_name": "STONK",
+    "base_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "dex": "orca",
+    "price_usd": 0.0500241609757703,
+    "created_at": "2026-08-05T03:58:13Z",
+    "fdv_usd": 38115019.8341259,
+    "reserve_usd": 786551.6387,
+    "volume_h24": 1000000.79229216,
+    "change": {
+      "h1": -3.67,
+      "h6": -5.399,
+      "h24": 10.144
+    },
+    "tx_h1": {
+      "buys": 32,
+      "sells": 37
+    },
+    "first_seen": "2026-12-06T22:52:04+00:00",
+    "last_seen": "2026-12-06T22:52:04+00:00"
+  },
+  "narrative": "STONK растёт на +10.1% за сутки. давление продаж нарастает.",
+  "flags": [],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-06T22:52:04Z"
+}

@@ -1,17 +1,17 @@
 {
-  "slug": "hkr-vs-memestonk",
+  "slug": "hkr-vs-blip",
   "token1": {
     "symbol": "HKR",
-    "change_24h": 3357.768,
+    "change_24h": 1869.291,
     "address": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
-    "volume": 471314.565492424
+    "volume": 631347.163607382
   },
   "token2": {
-    "symbol": "MEMESTONK",
-    "change_24h": 1498.088,
-    "address": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
-    "volume": 2555491.05200924
+    "symbol": "Blip",
+    "change_24h": 1086.515,
+    "address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+    "volume": 2525976.74595236
   },
-  "verdict": "По ончейн-метрикам TalkChart: HKR опережает по ценовому импульсу (+3357.8% против +1498.1%). Кроме того, у MEMESTONK более надёжная ликвидность ($134.2K против $23.6K). Краткосрочный фаворит по совокупности факторов: MEMESTONK.",
-  "updated_at": "2026-12-06 13:39 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: HKR опережает по ценовому импульсу (+1869.3% против +1086.5%). Кроме того, у Blip более надёжная ликвидность ($59.9K против $21.8K). Краткосрочный фаворит по совокупности факторов: Blip.",
+  "updated_at": "2026-12-06 22:52 UTC"
 }

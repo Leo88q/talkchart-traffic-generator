@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-06T13:39:27+00:00",
+ "generated_at": "2026-12-06T22:52:15+00:00",
  "videos": [
   {
    "file": "videos/2026-12-06/HKR.mp4",
    "latest_file": "videos/latest/HKR.mp4",
    "symbol": "HKR",
-   "chg_h24": 3357.768
+   "chg_h24": 1869.291
   },
   {
-   "file": "videos/2026-12-06/MEMESTONK.mp4",
-   "latest_file": "videos/latest/MEMESTONK.mp4",
-   "symbol": "MEMESTONK",
-   "chg_h24": 1498.088
+   "file": "videos/2026-12-06/Blip.mp4",
+   "latest_file": "videos/latest/Blip.mp4",
+   "symbol": "Blip",
+   "chg_h24": 1086.515
   },
   {
-   "file": "videos/2026-12-06/Blep.mp4",
-   "latest_file": "videos/latest/Blep.mp4",
-   "symbol": "Blep",
-   "chg_h24": 450.684
+   "file": "videos/2026-12-06/TEST.mp4",
+   "latest_file": "videos/latest/TEST.mp4",
+   "symbol": "TEST",
+   "chg_h24": 390.013
   }
  ]
 }

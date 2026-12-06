@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Blip_+1087.png",
+  "title": "TalkChart: Blip (+1086.5%) — Solana On-Chain Radar",
+  "description": "Blip разрывает: +1086.5% за 24ч. объём $2.53M больше капы в 5.5× — бумага в огне. ликвидность тонкая ($59.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.4K (118× медианы, 0ч назад). нетто китов за сутки +$476.64.\n\nОбъём: $2.53M · Ликвидность: $59.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Blip (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

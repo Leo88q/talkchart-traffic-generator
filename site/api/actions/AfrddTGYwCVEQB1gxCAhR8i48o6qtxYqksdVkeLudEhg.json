@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/STONK_+10.png",
+  "title": "TalkChart: STONK (+10.1%) — Solana On-Chain Radar",
+  "description": "STONK растёт на +10.1% за сутки. давление продаж нарастает.\n\nОбъём: $1.00M · Ликвидность: $786.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп STONK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
