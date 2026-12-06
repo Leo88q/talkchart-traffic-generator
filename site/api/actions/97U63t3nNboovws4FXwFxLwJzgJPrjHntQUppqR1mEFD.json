@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/STRK_+71.png",
+  "title": "TalkChart: STRK (+70.8%) — Solana On-Chain Radar",
+  "description": "STRK разрывает: +70.8% за 24ч. ликвидность тонкая ($68.2K) — движения будут резкими. крупная сделка на фоне ленты: купил $356.01 (45× медианы, 0ч назад). нетто китов за сутки +$356.01.\n\nОбъём: $2.71M · Ликвидность: $68.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп STRK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=97U63t3nNboovws4FXwFxLwJzgJPrjHntQUppqR1mEFD"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

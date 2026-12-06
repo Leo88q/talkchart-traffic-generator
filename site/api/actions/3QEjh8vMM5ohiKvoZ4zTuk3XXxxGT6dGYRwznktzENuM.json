@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MEMESTONK_+1498.png",
+  "title": "TalkChart: MEMESTONK (+1498.1%) — Solana On-Chain Radar",
+  "description": "MEMESTONK разрывает: +1498.1% за 24ч. ускорение в последнем часе. покупатели доминируют (69% сделок за час). ликвидность тонкая ($134.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $377.81 (792× медианы, 0ч назад). нетто китов за сутки +$285.14.\n\nОбъём: $2.56M · Ликвидность: $134.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MEMESTONK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

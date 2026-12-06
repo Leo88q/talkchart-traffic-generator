@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+    "name": "MEMESTONK / SOL",
+    "base_symbol": "MEMESTONK",
+    "base_name": "MEMESTONK",
+    "base_address": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+    "dex": "pumpswap",
+    "price_usd": 0.0035723669496562282,
+    "created_at": "2026-12-05T21:00:00Z",
+    "fdv_usd": 3588097.45913367,
+    "reserve_usd": 134192.5036,
+    "volume_h24": 2555491.05200924,
+    "change": {
+      "h1": 9.386,
+      "h6": 50.085,
+      "h24": 1498.088
+    },
+    "tx_h1": {
+      "buys": 3083,
+      "sells": 1401
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 377.81,
+        "mult": 792.0,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "7m3PwBxY"
+      },
+      {
+        "kind": "sell",
+        "usd": 363.51,
+        "mult": 762.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "6aFUUxFf"
+      },
+      {
+        "kind": "sell",
+        "usd": 347.62,
+        "mult": 728.7,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FfKF6uCv"
+      },
+      {
+        "kind": "buy",
+        "usd": 319.62,
+        "mult": 670.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "Hs6jsvf7"
+      },
+      {
+        "kind": "buy",
+        "usd": 298.84,
+        "mult": 626.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "9qouJtNA"
+      }
+    ],
+    "first_seen": "2026-12-06T13:39:14+00:00",
+    "last_seen": "2026-12-06T13:39:14+00:00"
+  },
+  "narrative": "MEMESTONK разрывает: +1498.1% за 24ч. ускорение в последнем часе. покупатели доминируют (69% сделок за час). ликвидность тонкая ($134.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $377.81 (792× медианы, 0ч назад). нетто китов за сутки +$285.14.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $377.81 (792× медианы). Нетто-поток китов: +$285.14.",
+  "updated_at": "2026-12-06T13:39:15Z"
+}

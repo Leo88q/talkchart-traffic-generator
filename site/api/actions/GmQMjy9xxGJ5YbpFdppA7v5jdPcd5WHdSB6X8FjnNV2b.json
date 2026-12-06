@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Pinu_+8.png",
+  "title": "TalkChart: Pinu (+8.3%) — Solana On-Chain Radar",
+  "description": "Pinu растёт на +8.3% за сутки. давление продаж нарастает. объём $1.40M больше капы в 52.5× — бумага в огне. ликвидность тонкая ($11.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.40M · Ликвидность: $11.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Pinu (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=GmQMjy9xxGJ5YbpFdppA7v5jdPcd5WHdSB6X8FjnNV2b"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

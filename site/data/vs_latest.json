@@ -1,17 +1,17 @@
 {
-  "slug": "fepe-vs-blep",
+  "slug": "hkr-vs-memestonk",
   "token1": {
-    "symbol": "FEPE",
-    "change_24h": 811.326,
-    "address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
-    "volume": 433055.123351381
+    "symbol": "HKR",
+    "change_24h": 3357.768,
+    "address": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
+    "volume": 471314.565492424
   },
   "token2": {
-    "symbol": "Blep",
-    "change_24h": 741.329,
-    "address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
-    "volume": 1587591.22422596
+    "symbol": "MEMESTONK",
+    "change_24h": 1498.088,
+    "address": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+    "volume": 2555491.05200924
   },
-  "verdict": "По ончейн-метрикам TalkChart: FEPE опережает по ценовому импульсу (+811.3% против +741.3%). Краткосрочный фаворит по совокупности факторов: FEPE.",
-  "updated_at": "2026-12-06 01:48 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: HKR опережает по ценовому импульсу (+3357.8% против +1498.1%). Кроме того, у MEMESTONK более надёжная ликвидность ($134.2K против $23.6K). Краткосрочный фаворит по совокупности факторов: MEMESTONK.",
+  "updated_at": "2026-12-06 13:39 UTC"
 }

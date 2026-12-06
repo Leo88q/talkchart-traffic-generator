@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/HKR_+3358.png",
+  "title": "TalkChart: HKR (+3357.8%) — Solana On-Chain Radar",
+  "description": "HKR разрывает: +3357.8% за 24ч. давление продаж нарастает. покупатели доминируют (69% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $471.3K больше капы в 4.8× — бумага в огне. ликвидность тонкая ($23.6K) — движения будут резкими.\n\nОбъём: $471.3K · Ликвидность: $23.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп HKR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
