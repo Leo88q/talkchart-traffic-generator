@@ -1,0 +1,68 @@
+{
+  "pool": {
+    "address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+    "name": "Blep / SOL",
+    "base_symbol": "Blep",
+    "base_name": "Blep",
+    "base_address": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+    "dex": "pumpswap",
+    "price_usd": 0.00017630373577762199,
+    "created_at": "2026-12-05T16:51:03Z",
+    "fdv_usd": 176510.9911,
+    "reserve_usd": 30046.4166,
+    "volume_h24": 1587591.22422596,
+    "change": {
+      "h1": 38.106,
+      "h6": 24.794,
+      "h24": 741.329
+    },
+    "tx_h1": {
+      "buys": 1443,
+      "sells": 930
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 475.72,
+        "mult": 83.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "BrgnHdbc"
+      },
+      {
+        "kind": "buy",
+        "usd": 458.23,
+        "mult": 80.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "BrgnHdbc"
+      },
+      {
+        "kind": "buy",
+        "usd": 427.8,
+        "mult": 74.8,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "HYN99Rpu"
+      },
+      {
+        "kind": "sell",
+        "usd": 308.55,
+        "mult": 53.9,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "AgmLJBMD"
+      }
+    ],
+    "first_seen": "2026-12-06T01:47:50+00:00",
+    "last_seen": "2026-12-06T01:47:50+00:00"
+  },
+  "narrative": "Blep разрывает: +741.3% за 24ч. объём $1.59M больше капы в 9.0× — бумага в огне. ликвидность тонкая ($30.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $475.72 (83× медианы, 0ч назад). нетто китов за сутки +$101.76.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 4 (2 покупок, 2 продаж). Крупнейшая: продажа на $475.72 (83× медианы). Нетто-поток китов: +$101.76.",
+  "updated_at": "2026-12-06T01:47:50Z"
+}

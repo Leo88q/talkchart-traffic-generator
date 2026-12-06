@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-05T17:19:17+00:00",
+ "generated_at": "2026-12-06T01:48:06+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-05/P=NIS.mp4",
-   "latest_file": "videos/latest/P=NIS.mp4",
-   "symbol": "P=NIS",
-   "chg_h24": 3713.767
+   "file": "videos/2026-12-06/FEPE.mp4",
+   "latest_file": "videos/latest/FEPE.mp4",
+   "symbol": "FEPE",
+   "chg_h24": 811.326
   },
   {
-   "file": "videos/2026-12-05/QAURA.mp4",
+   "file": "videos/2026-12-06/Blep.mp4",
+   "latest_file": "videos/latest/Blep.mp4",
+   "symbol": "Blep",
+   "chg_h24": 741.329
+  },
+  {
+   "file": "videos/2026-12-06/QAURA.mp4",
    "latest_file": "videos/latest/QAURA.mp4",
    "symbol": "QAURA",
-   "chg_h24": 2529.68
-  },
-  {
-   "file": "videos/2026-12-05/OPCAT.mp4",
-   "latest_file": "videos/latest/OPCAT.mp4",
-   "symbol": "OPCAT",
-   "chg_h24": 255.708
+   "chg_h24": 675.784
   }
  ]
 }

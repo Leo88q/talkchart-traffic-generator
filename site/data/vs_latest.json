@@ -1,17 +1,17 @@
 {
-  "slug": "p=nis-vs-qaura",
+  "slug": "fepe-vs-blep",
   "token1": {
-    "symbol": "P=NIS",
-    "change_24h": 3713.767,
-    "address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
-    "volume": 7602853.62175231
+    "symbol": "FEPE",
+    "change_24h": 811.326,
+    "address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+    "volume": 433055.123351381
   },
   "token2": {
-    "symbol": "QAURA",
-    "change_24h": 2529.68,
-    "address": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
-    "volume": 3237321.66465845
+    "symbol": "Blep",
+    "change_24h": 741.329,
+    "address": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+    "volume": 1587591.22422596
   },
-  "verdict": "По ончейн-метрикам TalkChart: P=NIS опережает по ценовому импульсу (+3713.8% против +2529.7%). Краткосрочный фаворит по совокупности факторов: P=NIS.",
-  "updated_at": "2026-12-05 17:19 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: FEPE опережает по ценовому импульсу (+811.3% против +741.3%). Краткосрочный фаворит по совокупности факторов: FEPE.",
+  "updated_at": "2026-12-06 01:48 UTC"
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FEPE_+811.png",
+  "title": "TalkChart: FEPE (+811.3%) — Solana On-Chain Radar",
+  "description": "FEPE разрывает: +811.3% за 24ч. объём $433.1K больше капы в 3.0× — бумага в огне. ликвидность тонкая ($24.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $433.1K · Ликвидность: $24.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FEPE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
