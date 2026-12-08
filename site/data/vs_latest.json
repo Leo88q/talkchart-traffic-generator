@@ -1,17 +1,17 @@
 {
-  "slug": "poppy-vs-satinu",
+  "slug": "santahat-vs-liang",
   "token1": {
-    "symbol": "Poppy",
-    "change_24h": 1405.815,
-    "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
-    "volume": 2302973.29571182
+    "symbol": "SANTAHAT",
+    "change_24h": 707.075,
+    "address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+    "volume": 3225446.72646045
   },
   "token2": {
-    "symbol": "SATINU",
-    "change_24h": 964.71,
-    "address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
-    "volume": 3343479.50959089
+    "symbol": "LIANG",
+    "change_24h": 594.88,
+    "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+    "volume": 1691521.87612686
   },
-  "verdict": "По ончейн-метрикам TalkChart: Poppy опережает по ценовому импульсу (+1405.8% против +964.7%). Кроме того, у SATINU более надёжная ликвидность ($134.1K против $44.0K). Краткосрочный фаворит по совокупности факторов: SATINU.",
-  "updated_at": "2026-12-08 02:15 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SANTAHAT опережает по ценовому импульсу (+707.1% против +594.9%). Краткосрочный фаворит по совокупности факторов: SANTAHAT.",
+  "updated_at": "2026-12-08 16:33 UTC"
 }

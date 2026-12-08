@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LIANG_+595.png",
+  "title": "TalkChart: LIANG (+594.9%) — Solana On-Chain Radar",
+  "description": "LIANG разрывает: +594.9% за 24ч. ускорение в последнем часе. объём $1.69M больше капы в 2.4× — бумага в огне. ликвидность тонкая ($63.0K) — движения будут резкими. пулу 6 дн., история короткая. крупная сделка на фоне ленты: продал $1.5K (136× медианы, 0ч назад). нетто китов за сутки −$902.17.\n\nОбъём: $1.69M · Ликвидность: $63.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LIANG (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

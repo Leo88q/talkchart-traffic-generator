@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+    "name": "LIANG / SOL",
+    "base_symbol": "LIANG",
+    "base_name": "LIANG",
+    "base_address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+    "dex": "pumpswap",
+    "price_usd": 0.0007162291025725432,
+    "created_at": "2026-12-03T01:07:50Z",
+    "fdv_usd": 691059.216508173,
+    "reserve_usd": 63015.2084,
+    "volume_h24": 1691521.87612686,
+    "change": {
+      "h1": 62.781,
+      "h6": 109.733,
+      "h24": 594.88
+    },
+    "tx_h1": {
+      "buys": 1316,
+      "sells": 1493
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 1473.06,
+        "mult": 135.6,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "C2rVnRw4"
+      },
+      {
+        "kind": "buy",
+        "usd": 1227.89,
+        "mult": 113.0,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "71sukhut"
+      },
+      {
+        "kind": "sell",
+        "usd": 708.73,
+        "mult": 65.2,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "buy",
+        "usd": 598.0,
+        "mult": 55.0,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "9CaQLdhZ"
+      },
+      {
+        "kind": "sell",
+        "usd": 546.27,
+        "mult": 50.3,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "H17Tdx4Y"
+      }
+    ],
+    "first_seen": "2026-12-08T16:33:17+00:00",
+    "last_seen": "2026-12-08T16:33:17+00:00"
+  },
+  "narrative": "LIANG разрывает: +594.9% за 24ч. ускорение в последнем часе. объём $1.69M больше капы в 2.4× — бумага в огне. ликвидность тонкая ($63.0K) — движения будут резкими. пулу 6 дн., история короткая. крупная сделка на фоне ленты: продал $1.5K (136× медианы, 0ч назад). нетто китов за сутки −$902.17.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $1.5K (136× медианы). Нетто-поток китов: $-902.17.",
+  "updated_at": "2026-12-08T16:33:17Z"
+}

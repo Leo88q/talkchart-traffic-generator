@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-08
-1. Poppy +1405.8% — Poppy разрывает: +1405.8% за 24ч. объём $2.30M больше капы в 6.6× — бумага в огне
-2. SATINU +964.7% — SATINU разрывает: +964.7% за 24ч. ликвидность тонкая ($134.1K) — движения будут резкими
-3. SANTAHAT +529.6% — SANTAHAT разрывает: +529.6% за 24ч. объём $2.86M больше капы в 20.4× — бумага в огне
-4. Pistacio +286.7% — Pistacio разрывает: +286.7% за 24ч. давление продаж нарастает
-5. QBTC -65.4% — QBTC в обвале: -65.4% за 24ч. ускорение в последнем часе
+1. SANTAHAT +707.1% — SANTAHAT разрывает: +707.1% за 24ч. объём $3.23M больше капы в 18.0× — бумага в огне
+2. LIANG +594.9% — LIANG разрывает: +594.9% за 24ч. ускорение в последнем часе
+3. SATINU -89.6% — SATINU в обвале: -89.6% за 24ч. давление продаж нарастает
+4. MIM -82.4% — MIM в обвале: -82.4% за 24ч. давление продаж нарастает
+5. Blip -66.1% — Blip в обвале: -66.1% за 24ч. давление продаж нарастает
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

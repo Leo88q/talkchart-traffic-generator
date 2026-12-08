@@ -1,6 +1,6 @@
 # Solana Top Gainers (24h) — 2026-12-08
 
-> Automated on-chain leaderboard from TalkChart. Updated 2026-12-08 02:14 UTC.
+> Automated on-chain leaderboard from TalkChart. Updated 2026-12-08 16:33 UTC.
 
 | # | Symbol | 24h Change | 24h Volume | On-Chain Narrative |
 |---|--------|------------|------------|-------------------|
@@ -10,7 +10,7 @@
 | 4 | [CatBoy](https://leo88q.github.io/content-/site/pools/EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b.md) | +1864.9% | $2.20M | CatBoy разрывает: +1864.9% за 24ч. ликвидность тонкая ($101.0K) — движения будут резкими |
 | 5 | [HOLD](https://leo88q.github.io/content-/site/pools/GUsid5mPW6KiExjQDDggoTHrFv4ecGqqAgYwiHa4Ujbb.md) | +1769.1% | $4.17M | HOLD разрывает: +1769.1% за 24ч. объём $4.17M больше капы в 6.1× — бумага в огне |
 | 6 | [NIHAO](https://leo88q.github.io/content-/site/pools/4rsLuj8sBFFMwM4AK6p4R5RbZ7y2m9CGrefxVb29JbgN.md) | +1722.3% | $3.31M | NIHAO разрывает: +1722.3% за 24ч. ускорение в последнем часе |
-| 7 | [Poppy](https://leo88q.github.io/content-/site/pools/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL.md) | +1405.8% | $2.30M | Poppy разрывает: +1405.8% за 24ч. объём $2.30M больше капы в 6.6× — бумага в огне |
-| 8 | [GTAVI](https://leo88q.github.io/content-/site/pools/2YP3Bw83YQHdnd9H2TqX77ZW6zVFqUjta9CHbBsvRJAJ.md) | +1023.7% | $2.21M | GTAVI разрывает: +1023.7% за 24ч. давление продаж нарастает |
-| 9 | [HODL](https://leo88q.github.io/content-/site/pools/ANS69UDTbMCWbW7ZuCYXLZ4HMCQkvzPMtCW9zjPZQGKR.md) | +1015.1% | $4.20M | HODL разрывает: +1015.1% за 24ч. покупатели доминируют (82% сделок за час) |
-| 10 | [X](https://leo88q.github.io/content-/site/pools/6MdmwvCsrMAbTqJC7GBBu5FBUFLbC6dJXGxm5VtnrDzQ.md) | +1006.5% | $4.56M | X разрывает: +1006.5% за 24ч. объём $4.56M больше капы в 11.9× — бумага в огне |
+| 7 | [GTAVI](https://leo88q.github.io/content-/site/pools/2YP3Bw83YQHdnd9H2TqX77ZW6zVFqUjta9CHbBsvRJAJ.md) | +1023.7% | $2.21M | GTAVI разрывает: +1023.7% за 24ч. давление продаж нарастает |
+| 8 | [HODL](https://leo88q.github.io/content-/site/pools/ANS69UDTbMCWbW7ZuCYXLZ4HMCQkvzPMtCW9zjPZQGKR.md) | +1015.1% | $4.20M | HODL разрывает: +1015.1% за 24ч. покупатели доминируют (82% сделок за час) |
+| 9 | [X](https://leo88q.github.io/content-/site/pools/6MdmwvCsrMAbTqJC7GBBu5FBUFLbC6dJXGxm5VtnrDzQ.md) | +1006.5% | $4.56M | X разрывает: +1006.5% за 24ч. объём $4.56M больше капы в 11.9× — бумага в огне |
+| 10 | [GTA](https://leo88q.github.io/content-/site/pools/7TiCdhJE5YHWgrAs8v1EXxxvAJy9eTbzVq97nFgqDhYt.md) | +986.6% | $1.41M | GTA разрывает: +986.6% за 24ч. ускорение в последнем часе |
