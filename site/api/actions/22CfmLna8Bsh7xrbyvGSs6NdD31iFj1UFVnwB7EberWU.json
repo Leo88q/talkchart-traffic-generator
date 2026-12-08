@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Pistacio_+287.png",
+  "title": "TalkChart: Pistacio (+286.7%) — Solana On-Chain Radar",
+  "description": "Pistacio разрывает: +286.7% за 24ч. давление продаж нарастает. объём $874.6K больше капы в 5.7× — бумага в огне. ликвидность тонкая ($44.8K) — движения будут резкими. крупная сделка на фоне ленты: продал $832.24 (104× медианы, 1ч назад). нетто китов за сутки −$800.24.\n\nОбъём: $874.6K · Ликвидность: $44.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Pistacio (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

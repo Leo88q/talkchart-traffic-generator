@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SANTAHAT_+530.png",
+  "title": "TalkChart: SANTAHAT (+529.6%) — Solana On-Chain Radar",
+  "description": "SANTAHAT разрывает: +529.6% за 24ч. объём $2.86M больше капы в 20.4× — бумага в огне. ликвидность тонкая ($28.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $463.66 (131× медианы, 0ч назад). нетто китов за сутки +$32.17.\n\nОбъём: $2.86M · Ликвидность: $28.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SANTAHAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

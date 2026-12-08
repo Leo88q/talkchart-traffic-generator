@@ -1,0 +1,75 @@
+{
+  "pool": {
+    "address": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
+    "name": "Pistacio / SOL",
+    "base_symbol": "Pistacio",
+    "base_name": "Pistacio",
+    "base_address": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
+    "dex": "pumpswap",
+    "price_usd": 0.000159045680106318,
+    "created_at": "2026-08-25T19:22:21Z",
+    "fdv_usd": 154541.764751369,
+    "reserve_usd": 44822.5952,
+    "volume_h24": 874606.099041907,
+    "change": {
+      "h1": -4.23,
+      "h6": -28.701,
+      "h24": 286.747
+    },
+    "tx_h1": {
+      "buys": 62,
+      "sells": 55
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 832.24,
+        "mult": 104.1,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "AomeYeZk"
+      },
+      {
+        "kind": "sell",
+        "usd": 606.03,
+        "mult": 75.8,
+        "whale": false,
+        "hours_ago": 1.6,
+        "addr8": "EArQZbNC"
+      },
+      {
+        "kind": "buy",
+        "usd": 588.29,
+        "mult": 73.6,
+        "whale": false,
+        "hours_ago": 1.6,
+        "addr8": "4ePQH6Sg"
+      },
+      {
+        "kind": "buy",
+        "usd": 541.6,
+        "mult": 67.7,
+        "whale": false,
+        "hours_ago": 1.6,
+        "addr8": "CQtDy2RP"
+      },
+      {
+        "kind": "sell",
+        "usd": 491.86,
+        "mult": 61.5,
+        "whale": false,
+        "hours_ago": 1.3,
+        "addr8": "CQtDy2RP"
+      }
+    ],
+    "first_seen": "2026-12-08T02:14:50+00:00",
+    "last_seen": "2026-12-08T02:14:50+00:00"
+  },
+  "narrative": "Pistacio разрывает: +286.7% за 24ч. давление продаж нарастает. объём $874.6K больше капы в 5.7× — бумага в огне. ликвидность тонкая ($44.8K) — движения будут резкими. крупная сделка на фоне ленты: продал $832.24 (104× медианы, 1ч назад). нетто китов за сутки −$800.24.",
+  "flags": [
+    "тонкая ликвидность",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $832.24 (104× медианы). Нетто-поток китов: $-800.24.",
+  "updated_at": "2026-12-08T02:14:50Z"
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/duh_+46.png",
+  "title": "TalkChart: duh (+46.0%) — Solana On-Chain Radar",
+  "description": "duh разрывает: +46.0% за 24ч. объём $322.9K больше капы в 2.6× — бумага в огне. ликвидность тонкая ($28.8K) — движения будут резкими.\n\nОбъём: $322.9K · Ликвидность: $28.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп duh (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

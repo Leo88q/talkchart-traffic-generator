@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-07T08:28:08+00:00",
+ "generated_at": "2026-12-08T02:15:01+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-07/Blip.mp4",
-   "latest_file": "videos/latest/Blip.mp4",
-   "symbol": "Blip",
-   "chg_h24": 718.758
+   "file": "videos/2026-12-08/Poppy.mp4",
+   "latest_file": "videos/latest/Poppy.mp4",
+   "symbol": "Poppy",
+   "chg_h24": 1405.815
   },
   {
-   "file": "videos/2026-12-07/BITCOINER.mp4",
-   "latest_file": "videos/latest/BITCOINER.mp4",
-   "symbol": "BITCOINER",
-   "chg_h24": 433.402
+   "file": "videos/2026-12-08/SATINU.mp4",
+   "latest_file": "videos/latest/SATINU.mp4",
+   "symbol": "SATINU",
+   "chg_h24": 964.71
   },
   {
-   "file": "videos/2026-12-07/FEPE.mp4",
-   "latest_file": "videos/latest/FEPE.mp4",
-   "symbol": "FEPE",
-   "chg_h24": -87.959
+   "file": "videos/2026-12-08/SANTAHAT.mp4",
+   "latest_file": "videos/latest/SANTAHAT.mp4",
+   "symbol": "SANTAHAT",
+   "chg_h24": 529.574
   }
  ]
 }
