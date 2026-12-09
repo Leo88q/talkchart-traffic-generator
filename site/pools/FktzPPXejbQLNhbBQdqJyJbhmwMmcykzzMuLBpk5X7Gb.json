@@ -1,0 +1,68 @@
+{
+  "pool": {
+    "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+    "name": "RUMORS / SOL",
+    "base_symbol": "RUMORS",
+    "base_name": "RUMORS",
+    "base_address": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+    "dex": "pumpswap",
+    "price_usd": 0.00026287445477768184,
+    "created_at": "2026-12-08T21:46:55Z",
+    "fdv_usd": 258430.367396556,
+    "reserve_usd": 38134.2947,
+    "volume_h24": 2421311.14067322,
+    "change": {
+      "h1": 22.673,
+      "h6": 972.996,
+      "h24": 972.996
+    },
+    "tx_h1": {
+      "buys": 2658,
+      "sells": 2110
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 732.35,
+        "mult": 119.8,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "DUyMD4vs"
+      },
+      {
+        "kind": "sell",
+        "usd": 391.91,
+        "mult": 64.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "buy",
+        "usd": 296.37,
+        "mult": 48.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "ALo6XRUA"
+      },
+      {
+        "kind": "buy",
+        "usd": 264.81,
+        "mult": 43.3,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "ALo6XRUA"
+      }
+    ],
+    "first_seen": "2026-12-09T01:56:52+00:00",
+    "last_seen": "2026-12-09T01:56:52+00:00"
+  },
+  "narrative": "RUMORS разрывает: +973.0% за 24ч. ускорение в последнем часе. объём $2.42M больше капы в 9.4× — бумага в огне. ликвидность тонкая ($38.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $732.35 (120× медианы, 0ч назад). нетто китов за сутки −$563.08.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 4 (2 покупок, 2 продаж). Крупнейшая: продажа на $732.35 (120× медианы). Нетто-поток китов: $-563.08.",
+  "updated_at": "2026-12-09T01:56:53Z"
+}

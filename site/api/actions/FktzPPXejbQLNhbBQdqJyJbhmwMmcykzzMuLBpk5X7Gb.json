@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/RUMORS_+973.png",
+  "title": "TalkChart: RUMORS (+973.0%) — Solana On-Chain Radar",
+  "description": "RUMORS разрывает: +973.0% за 24ч. ускорение в последнем часе. объём $2.42M больше капы в 9.4× — бумага в огне. ликвидность тонкая ($38.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $732.35 (120× медианы, 0ч назад). нетто китов за сутки −$563.08.\n\nОбъём: $2.42M · Ликвидность: $38.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп RUMORS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FUNNY_+48.png",
+  "title": "TalkChart: FUNNY (+47.7%) — Solana On-Chain Radar",
+  "description": "FUNNY разрывает: +47.7% за 24ч. ликвидность тонкая ($41.4K) — движения будут резкими. пулу 7 дн., история короткая.\n\nОбъём: $39.9K · Ликвидность: $41.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FUNNY (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

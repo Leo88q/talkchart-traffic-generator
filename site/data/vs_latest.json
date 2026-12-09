@@ -1,17 +1,17 @@
 {
-  "slug": "santahat-vs-liang",
+  "slug": "rumors-vs-liang",
   "token1": {
-    "symbol": "SANTAHAT",
-    "change_24h": 707.075,
-    "address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
-    "volume": 3225446.72646045
+    "symbol": "RUMORS",
+    "change_24h": 972.996,
+    "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+    "volume": 2421311.14067322
   },
   "token2": {
     "symbol": "LIANG",
-    "change_24h": 594.88,
+    "change_24h": 100.2,
     "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
-    "volume": 1691521.87612686
+    "volume": 1808142.43393458
   },
-  "verdict": "По ончейн-метрикам TalkChart: SANTAHAT опережает по ценовому импульсу (+707.1% против +594.9%). Краткосрочный фаворит по совокупности факторов: SANTAHAT.",
-  "updated_at": "2026-12-08 16:33 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: RUMORS опережает по ценовому импульсу (+973.0% против +100.2%). Краткосрочный фаворит по совокупности факторов: RUMORS.",
+  "updated_at": "2026-12-09 01:57 UTC"
 }
