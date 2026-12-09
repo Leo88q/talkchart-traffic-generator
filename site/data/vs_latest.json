@@ -1,17 +1,17 @@
 {
-  "slug": "rumors-vs-liang",
+  "slug": "alm-vs-ldr",
   "token1": {
-    "symbol": "RUMORS",
-    "change_24h": 972.996,
-    "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
-    "volume": 2421311.14067322
+    "symbol": "ALM",
+    "change_24h": 889.949,
+    "address": "HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad",
+    "volume": 3167797.13890514
   },
   "token2": {
-    "symbol": "LIANG",
-    "change_24h": 100.2,
-    "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
-    "volume": 1808142.43393458
+    "symbol": "LDR",
+    "change_24h": 569.363,
+    "address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+    "volume": 819310.632951491
   },
-  "verdict": "По ончейн-метрикам TalkChart: RUMORS опережает по ценовому импульсу (+973.0% против +100.2%). Краткосрочный фаворит по совокупности факторов: RUMORS.",
-  "updated_at": "2026-12-09 01:57 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: ALM опережает по ценовому импульсу (+889.9% против +569.4%). Кроме того, у ALM существенно глубже пул ликвидности ($65.7K против $26.6K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: ALM.",
+  "updated_at": "2026-12-09 18:01 UTC"
 }

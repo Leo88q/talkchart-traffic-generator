@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-09
-1. RUMORS +973.0% — RUMORS разрывает: +973.0% за 24ч. ускорение в последнем часе
-2. LIANG +100.2% — LIANG разрывает: +100.2% за 24ч. давление продаж нарастает
-3. SATINU -94.9% — SATINU в обвале: -94.9% за 24ч. объём $1.05M больше капы в 5.7× — бумага в огне
-4. Poppy -74.7% — Poppy в обвале: -74.7% за 24ч. покупатели доминируют (67% сделок за час)
-5. SANTAHAT -48.9% — SANTAHAT в обвале: -48.9% за 24ч. объём $570.3K больше капы в 8.9× — бумага в огне
+1. ALM +889.9% — ALM разрывает: +889.9% за 24ч. покупатели доминируют (72% сделок за час)
+2. LDR +569.4% — LDR разрывает: +569.4% за 24ч. давление продаж нарастает
+3. RUMORS +223.6% — RUMORS разрывает: +223.6% за 24ч. объём $3.33M больше капы в 43.3× — бумага в огне
+4. P=NIS +185.8% — P=NIS разрывает: +185.8% за 24ч. объём $319.6K больше капы в 3.0× — бумага в огне
+5. Punch +91.0% — Punch разрывает: +91.0% за 24ч. ликвидность тонкая ($122.7K) — движения будут резкими
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

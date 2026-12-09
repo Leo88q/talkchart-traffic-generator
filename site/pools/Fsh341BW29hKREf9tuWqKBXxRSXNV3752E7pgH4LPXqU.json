@@ -1,0 +1,33 @@
+{
+  "pool": {
+    "address": "Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU",
+    "name": "GOLD / SOL",
+    "base_symbol": "GOLD",
+    "base_name": "GOLD",
+    "base_address": "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump",
+    "dex": "pumpswap",
+    "price_usd": 0.003453178785074998,
+    "created_at": "2026-06-21T18:50:21Z",
+    "fdv_usd": 3453154.71375825,
+    "reserve_usd": 128341.5666,
+    "volume_h24": 8666.1012400494,
+    "change": {
+      "h1": -1.39,
+      "h6": 0.205,
+      "h24": -1.201
+    },
+    "tx_h1": {
+      "buys": 5,
+      "sells": 17
+    },
+    "first_seen": "2026-12-09T18:01:26+00:00",
+    "last_seen": "2026-12-09T18:01:26+00:00"
+  },
+  "narrative": "GOLD в боковике: -1.2% за сутки. продают в рынок (77% сделок за час). ликвидность тонкая ($128.3K) — движения будут резкими.",
+  "flags": [
+    "тонкая ликвидность",
+    "давление продаж"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-09T18:01:27Z"
+}

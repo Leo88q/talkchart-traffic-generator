@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/GOLD_-1.png",
+  "title": "TalkChart: GOLD (-1.2%) — Solana On-Chain Radar",
+  "description": "GOLD в боковике: -1.2% за сутки. продают в рынок (77% сделок за час). ликвидность тонкая ($128.3K) — движения будут резкими.\n\nОбъём: $8.7K · Ликвидность: $128.3K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп GOLD (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

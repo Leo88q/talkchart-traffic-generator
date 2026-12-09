@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LAURA_-19.png",
+  "title": "TalkChart: LAURA (-19.3%) — Solana On-Chain Radar",
+  "description": "LAURA теряет -19.3% за сутки. давление продаж нарастает. покупатели доминируют (68% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $486.7K больше капы в 2.1× — бумага в огне. ликвидность тонкая ($47.4K) — движения будут резкими. пулу 4 дн., история короткая.\n\nОбъём: $486.7K · Ликвидность: $47.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LAURA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

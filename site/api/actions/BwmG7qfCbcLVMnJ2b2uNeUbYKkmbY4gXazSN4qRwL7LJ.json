@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LDR_+569.png",
+  "title": "TalkChart: LDR (+569.4%) — Solana On-Chain Radar",
+  "description": "LDR разрывает: +569.4% за 24ч. давление продаж нарастает. покупатели доминируют (62% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $819.3K больше капы в 5.7× — бумага в огне. ликвидность тонкая ($26.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $819.3K · Ликвидность: $26.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LDR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
