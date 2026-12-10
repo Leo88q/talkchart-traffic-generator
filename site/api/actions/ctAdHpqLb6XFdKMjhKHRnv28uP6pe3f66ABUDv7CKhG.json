@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/QEPE_+1242.png",
+  "title": "TalkChart: QEPE (+1241.6%) — Solana On-Chain Radar",
+  "description": "QEPE разрывает: +1241.6% за 24ч. объём $5.06M больше капы в 9.9× — бумага в огне. ликвидность тонкая ($84.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $5.06M · Ликвидность: $84.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп QEPE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

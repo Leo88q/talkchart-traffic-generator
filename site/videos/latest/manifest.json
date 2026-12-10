@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-09T18:01:37+00:00",
+ "generated_at": "2026-12-10T08:55:37+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-09/ALM.mp4",
-   "latest_file": "videos/latest/ALM.mp4",
-   "symbol": "ALM",
-   "chg_h24": 889.949
+   "file": "videos/2026-12-10/TWO.mp4",
+   "latest_file": "videos/latest/TWO.mp4",
+   "symbol": "TWO",
+   "chg_h24": 3711.766
   },
   {
-   "file": "videos/2026-12-09/LDR.mp4",
-   "latest_file": "videos/latest/LDR.mp4",
-   "symbol": "LDR",
-   "chg_h24": 569.363
+   "file": "videos/2026-12-10/QEPE.mp4",
+   "latest_file": "videos/latest/QEPE.mp4",
+   "symbol": "QEPE",
+   "chg_h24": 1241.589
   },
   {
-   "file": "videos/2026-12-09/RUMORS.mp4",
-   "latest_file": "videos/latest/RUMORS.mp4",
-   "symbol": "RUMORS",
-   "chg_h24": 223.643
+   "file": "videos/2026-12-10/QNTS.mp4",
+   "latest_file": "videos/latest/QNTS.mp4",
+   "symbol": "QNTS",
+   "chg_h24": 1162.981
   }
  ]
 }

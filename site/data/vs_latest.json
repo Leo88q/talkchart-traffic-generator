@@ -1,17 +1,17 @@
 {
-  "slug": "alm-vs-ldr",
+  "slug": "two-vs-qepe",
   "token1": {
-    "symbol": "ALM",
-    "change_24h": 889.949,
-    "address": "HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad",
-    "volume": 3167797.13890514
+    "symbol": "TWO",
+    "change_24h": 3711.766,
+    "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+    "volume": 3506075.26674417
   },
   "token2": {
-    "symbol": "LDR",
-    "change_24h": 569.363,
-    "address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
-    "volume": 819310.632951491
+    "symbol": "QEPE",
+    "change_24h": 1241.589,
+    "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+    "volume": 5056302.860747
   },
-  "verdict": "По ончейн-метрикам TalkChart: ALM опережает по ценовому импульсу (+889.9% против +569.4%). Кроме того, у ALM существенно глубже пул ликвидности ($65.7K против $26.6K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: ALM.",
-  "updated_at": "2026-12-09 18:01 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: TWO опережает по ценовому импульсу (+3711.8% против +1241.6%). Краткосрочный фаворит по совокупности факторов: TWO.",
+  "updated_at": "2026-12-10 08:55 UTC"
 }

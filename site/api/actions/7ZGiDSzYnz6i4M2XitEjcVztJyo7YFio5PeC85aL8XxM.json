@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CAT_-84.png",
+  "title": "TalkChart: CAT (-84.2%) — Solana On-Chain Radar",
+  "description": "CAT в обвале: -84.2% за 24ч. объём $883.1K больше капы в 211.6× — бумага в огне. ликвидность тонкая ($3.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $775.78 (1138× медианы, 5ч назад). нетто китов за сутки −$16.93.\n\nОбъём: $883.1K · Ликвидность: $3.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7ZGiDSzYnz6i4M2XitEjcVztJyo7YFio5PeC85aL8XxM"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CASH_+0.png",
+  "title": "TalkChart: CASH (+0.2%) — Solana On-Chain Radar",
+  "description": "CASH в боковике: +0.2% за сутки.\n\nОбъём: $4.20M · Ликвидность: $2.67M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CASH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
