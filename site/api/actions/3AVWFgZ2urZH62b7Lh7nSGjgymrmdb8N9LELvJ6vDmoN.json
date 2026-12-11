@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/ETCHY_+47.png",
+  "title": "TalkChart: ETCHY (+47.0%) — Solana On-Chain Radar",
+  "description": "ETCHY разрывает: +47.0% за 24ч. покупатели доминируют (64% сделок за час). ликвидность тонкая ($227.7K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.8K (74× медианы, 1ч назад). нетто китов за сутки +$3.3K.\n\nОбъём: $970.9K · Ликвидность: $227.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп ETCHY (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

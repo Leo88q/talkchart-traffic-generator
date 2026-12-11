@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-10T08:55:37+00:00",
+ "generated_at": "2026-12-11T05:59:24+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-10/TWO.mp4",
-   "latest_file": "videos/latest/TWO.mp4",
-   "symbol": "TWO",
-   "chg_h24": 3711.766
+   "file": "videos/2026-12-11/MOONCAT.mp4",
+   "latest_file": "videos/latest/MOONCAT.mp4",
+   "symbol": "MOONCAT",
+   "chg_h24": 1301.486
   },
   {
-   "file": "videos/2026-12-10/QEPE.mp4",
-   "latest_file": "videos/latest/QEPE.mp4",
-   "symbol": "QEPE",
-   "chg_h24": 1241.589
+   "file": "videos/2026-12-11/bob.mp4",
+   "latest_file": "videos/latest/bob.mp4",
+   "symbol": "bob",
+   "chg_h24": 711.144
   },
   {
-   "file": "videos/2026-12-10/QNTS.mp4",
-   "latest_file": "videos/latest/QNTS.mp4",
-   "symbol": "QNTS",
-   "chg_h24": 1162.981
+   "file": "videos/2026-12-11/Poppy.mp4",
+   "latest_file": "videos/latest/Poppy.mp4",
+   "symbol": "Poppy",
+   "chg_h24": 147.93
   }
  ]
 }

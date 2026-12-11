@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MOONCAT_+1301.png",
+  "title": "TalkChart: MOONCAT (+1301.5%) — Solana On-Chain Radar",
+  "description": "MOONCAT разрывает: +1301.5% за 24ч. ускорение в последнем часе. объём $3.85M больше капы в 6.4× — бумага в огне. ликвидность тонкая ($74.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.3K (132× медианы, 0ч назад). нетто китов за сутки −$656.61.\n\nОбъём: $3.85M · Ликвидность: $74.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MOONCAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

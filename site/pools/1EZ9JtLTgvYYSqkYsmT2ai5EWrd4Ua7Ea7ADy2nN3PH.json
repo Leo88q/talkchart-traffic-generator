@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+    "name": "MOONCAT / WBTC",
+    "base_symbol": "MOONCAT",
+    "base_name": "MOONCAT",
+    "base_address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+    "dex": "pumpswap",
+    "price_usd": 0.0006082285547452973,
+    "created_at": "2026-12-11T01:02:09Z",
+    "fdv_usd": 598901.650576218,
+    "reserve_usd": 74685.2664,
+    "volume_h24": 3851928.31930905,
+    "change": {
+      "h1": 8.391,
+      "h6": 1301.486,
+      "h24": 1301.486
+    },
+    "tx_h1": {
+      "buys": 1143,
+      "sells": 779
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 1282.05,
+        "mult": 131.9,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "37Kjqfk2"
+      },
+      {
+        "kind": "sell",
+        "usd": 1165.54,
+        "mult": 119.9,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "sell",
+        "usd": 747.26,
+        "mult": 76.9,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "EAqoRxMD"
+      },
+      {
+        "kind": "sell",
+        "usd": 741.37,
+        "mult": 76.3,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "2RWogeC5"
+      },
+      {
+        "kind": "buy",
+        "usd": 715.51,
+        "mult": 73.6,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "DnvuVMgb"
+      }
+    ],
+    "first_seen": "2026-12-11T05:59:13+00:00",
+    "last_seen": "2026-12-11T05:59:13+00:00"
+  },
+  "narrative": "MOONCAT разрывает: +1301.5% за 24ч. ускорение в последнем часе. объём $3.85M больше капы в 6.4× — бумага в огне. ликвидность тонкая ($74.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.3K (132× медианы, 0ч назад). нетто китов за сутки −$656.61.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $1.3K (132× медианы). Нетто-поток китов: $-656.61.",
+  "updated_at": "2026-12-11T05:59:13Z"
+}

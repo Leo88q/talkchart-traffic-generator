@@ -1,17 +1,17 @@
 {
-  "slug": "two-vs-qepe",
+  "slug": "mooncat-vs-bob",
   "token1": {
-    "symbol": "TWO",
-    "change_24h": 3711.766,
-    "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-    "volume": 3506075.26674417
+    "symbol": "MOONCAT",
+    "change_24h": 1301.486,
+    "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+    "volume": 3851928.31930905
   },
   "token2": {
-    "symbol": "QEPE",
-    "change_24h": 1241.589,
-    "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
-    "volume": 5056302.860747
+    "symbol": "bob",
+    "change_24h": 711.144,
+    "address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+    "volume": 2398122.80412699
   },
-  "verdict": "По ончейн-метрикам TalkChart: TWO опережает по ценовому импульсу (+3711.8% против +1241.6%). Краткосрочный фаворит по совокупности факторов: TWO.",
-  "updated_at": "2026-12-10 08:55 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: MOONCAT опережает по ценовому импульсу (+1301.5% против +711.1%). Кроме того, у MOONCAT существенно глубже пул ликвидности ($74.7K против $30.7K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: MOONCAT.",
+  "updated_at": "2026-12-11 05:59 UTC"
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/bob_+711.png",
+  "title": "TalkChart: bob (+711.1%) — Solana On-Chain Radar",
+  "description": "bob разрывает: +711.1% за 24ч. ускорение в последнем часе. объём $2.40M больше капы в 13.3× — бумага в огне. ликвидность тонкая ($30.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $858.78 (90× медианы, 0ч назад). нетто китов за сутки +$1.7K.\n\nОбъём: $2.40M · Ликвидность: $30.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп bob (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

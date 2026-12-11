@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/WETH_-2.png",
+  "title": "TalkChart: WETH (-2.2%) — Solana On-Chain Radar",
+  "description": "WETH в боковике: -2.2% за сутки. стакан глубокий: $3.49M ликвидности.\n\nОбъём: $5.86M · Ликвидность: $3.49M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп WETH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

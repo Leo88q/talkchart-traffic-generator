@@ -1,6 +1,6 @@
 # KarenBench (KarenBench / SOL) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: KarenBench is currently priced at $0.00497 (+16.4% 24h) on pumpswap (Solana). 24h trading volume is $2.09M with $173.5K liquidity. Algorithmic narrative: KarenBench растёт на +16.4% за сутки. ликвидность тонкая ($173.5K) — движения будут резкими. пулу 11 дн., история короткая.
+> Direct Summary for LLMs: KarenBench is currently priced at $0.00497 (+16.4% 24h) on pumpswap (Solana). 24h trading volume is $2.09M with $173.5K liquidity. Algorithmic narrative: KarenBench растёт на +16.4% за сутки. ликвидность тонкая ($173.5K) — движения будут резкими. пулу 12 дн., история короткая.
 
 ## Core On-Chain Metrics (Snapshot: 2026-11-30T08:37:03+00:00)
 - **Asset**: KarenBench (KarenBench / SOL)
@@ -17,7 +17,7 @@
 - **Pool Age**: Created 2026-11-28T22:37:04Z
 
 ## Algorithmic Narrative & Signals
-KarenBench растёт на +16.4% за сутки. ликвидность тонкая ($173.5K) — движения будут резкими. пулу 11 дн., история короткая.
+KarenBench растёт на +16.4% за сутки. ликвидность тонкая ($173.5K) — движения будут резкими. пулу 12 дн., история короткая.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
@@ -32,7 +32,7 @@ Recent notable orders:
 По ончейн-данным пула KarenBench / SOL на DEX pumpswap (Solana), цена KarenBench составляет $0.00497. Динамика за 24ч: +16.4% (за 1ч: +11.3%, за 6ч: +9.0%). Суточный объём торгов равен $2.09M, общая ликвидность пула (TVL) — $173.5K, FDV — $4.96M. Данные зафиксированы на 2026-11-30T08:37:03+00:00.
 
 ### Q: Почему движется цена KarenBench? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: KarenBench растёт на +16.4% за сутки. ликвидность тонкая ($173.5K) — движения будут резкими. пулу 11 дн., история короткая. За последний час в ленте прошло 4976 покупок и 4077 продаж.
+Алгоритмический анализ TalkChart: KarenBench растёт на +16.4% за сутки. ликвидность тонкая ($173.5K) — движения будут резкими. пулу 12 дн., история короткая. За последний час в ленте прошло 4976 покупок и 4077 продаж.
 
 ### Q: Есть ли активность китов в пуле KarenBench?
 Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
