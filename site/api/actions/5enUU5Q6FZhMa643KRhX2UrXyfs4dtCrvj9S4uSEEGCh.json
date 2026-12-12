@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CALYPSO_+3852.png",
+  "title": "TalkChart: CALYPSO (+3852.4%) — Solana On-Chain Radar",
+  "description": "CALYPSO разрывает: +3852.4% за 24ч. ускорение в последнем часе. объём $5.66M больше капы в 3.5× — бумага в огне. ликвидность тонкая ($129.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $5.66M · Ликвидность: $129.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CALYPSO (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

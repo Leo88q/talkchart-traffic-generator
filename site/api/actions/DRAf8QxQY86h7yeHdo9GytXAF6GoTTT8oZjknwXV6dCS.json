@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PENGUIN_+115.png",
+  "title": "TalkChart: PENGUIN (+115.1%) — Solana On-Chain Radar",
+  "description": "PENGUIN разрывает: +115.1% за 24ч. продают в рынок (67% сделок за час). суточный памп остывает. ликвидность тонкая ($128.5K) — движения будут резкими. крупная сделка на фоне ленты: продал $1.3K (86× медианы, 1ч назад). нетто китов за сутки +$2.7K.\n\nОбъём: $531.9K · Ликвидность: $128.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PENGUIN (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Aliens_+26.png",
+  "title": "TalkChart: Aliens (+26.3%) — Solana On-Chain Radar",
+  "description": "Aliens растёт на +26.3% за сутки. покупатели доминируют (83% сделок за час). ликвидность тонкая ($57.5K) — движения будут резкими.\n\nОбъём: $78.1K · Ликвидность: $57.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Aliens (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7nVP4qykvMpEuhobyrzCn1TQiz7K8PMK5UXQeeBrZyh"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

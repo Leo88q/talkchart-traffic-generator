@@ -1,17 +1,17 @@
 {
-  "slug": "mooncat-vs-bob",
+  "slug": "calypso-vs-punch",
   "token1": {
-    "symbol": "MOONCAT",
-    "change_24h": 1301.486,
-    "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
-    "volume": 3851928.31930905
+    "symbol": "CALYPSO",
+    "change_24h": 3852.413,
+    "address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+    "volume": 5660686.09507454
   },
   "token2": {
-    "symbol": "bob",
-    "change_24h": 711.144,
-    "address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
-    "volume": 2398122.80412699
+    "symbol": "Punch",
+    "change_24h": 545.147,
+    "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+    "volume": 14615152.75268
   },
-  "verdict": "По ончейн-метрикам TalkChart: MOONCAT опережает по ценовому импульсу (+1301.5% против +711.1%). Кроме того, у MOONCAT существенно глубже пул ликвидности ($74.7K против $30.7K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: MOONCAT.",
-  "updated_at": "2026-12-11 05:59 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: CALYPSO опережает по ценовому импульсу (+3852.4% против +545.1%). Кроме того, у Punch более надёжная ликвидность ($353.9K против $129.9K). Краткосрочный фаворит по совокупности факторов: Punch.",
+  "updated_at": "2026-12-12 01:38 UTC"
 }

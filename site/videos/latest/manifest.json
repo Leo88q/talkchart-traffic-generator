@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-11T05:59:24+00:00",
+ "generated_at": "2026-12-12T01:38:10+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-11/MOONCAT.mp4",
-   "latest_file": "videos/latest/MOONCAT.mp4",
-   "symbol": "MOONCAT",
-   "chg_h24": 1301.486
+   "file": "videos/2026-12-12/CALYPSO.mp4",
+   "latest_file": "videos/latest/CALYPSO.mp4",
+   "symbol": "CALYPSO",
+   "chg_h24": 3852.413
   },
   {
-   "file": "videos/2026-12-11/bob.mp4",
-   "latest_file": "videos/latest/bob.mp4",
-   "symbol": "bob",
-   "chg_h24": 711.144
+   "file": "videos/2026-12-12/Punch.mp4",
+   "latest_file": "videos/latest/Punch.mp4",
+   "symbol": "Punch",
+   "chg_h24": 545.147
   },
   {
-   "file": "videos/2026-12-11/Poppy.mp4",
-   "latest_file": "videos/latest/Poppy.mp4",
-   "symbol": "Poppy",
-   "chg_h24": 147.93
+   "file": "videos/2026-12-12/PENGUIN.mp4",
+   "latest_file": "videos/latest/PENGUIN.mp4",
+   "symbol": "PENGUIN",
+   "chg_h24": 115.071
   }
  ]
 }

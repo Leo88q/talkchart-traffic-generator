@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Punch_+82.png",
+  "title": "TalkChart: Punch (+82.3%) — Solana On-Chain Radar",
+  "description": "Punch разрывает: +82.3% за 24ч. ликвидность тонкая ($89.1K) — движения будут резкими.\n\nОбъём: $3.43M · Ликвидность: $89.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Punch (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

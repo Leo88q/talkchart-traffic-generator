@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Koji_+36.png",
+  "title": "TalkChart: Koji (+36.4%) — Solana On-Chain Radar",
+  "description": "Koji разрывает: +36.4% за 24ч. давление продаж нарастает. объём $549.6K больше капы в 17.8× — бумага в огне. ликвидность тонкая ($10.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $549.6K · Ликвидность: $10.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Koji (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7MhS2vr9PiB1JhAwHUzuesNTrVxmkwVrwyED9YvPPD1K"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
