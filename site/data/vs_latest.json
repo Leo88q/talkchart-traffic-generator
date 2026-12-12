@@ -1,17 +1,17 @@
 {
-  "slug": "calypso-vs-punch",
+  "slug": "beat-vs-calypso",
   "token1": {
-    "symbol": "CALYPSO",
-    "change_24h": 3852.413,
-    "address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
-    "volume": 5660686.09507454
+    "symbol": "BEAT",
+    "change_24h": 6802.381,
+    "address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+    "volume": 9236997.53892194
   },
   "token2": {
-    "symbol": "Punch",
-    "change_24h": 545.147,
-    "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-    "volume": 14615152.75268
+    "symbol": "CALYPSO",
+    "change_24h": 3539.868,
+    "address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+    "volume": 8158306.31626582
   },
-  "verdict": "По ончейн-метрикам TalkChart: CALYPSO опережает по ценовому импульсу (+3852.4% против +545.1%). Кроме того, у Punch более надёжная ликвидность ($353.9K против $129.9K). Краткосрочный фаворит по совокупности факторов: Punch.",
-  "updated_at": "2026-12-12 01:38 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: BEAT опережает по ценовому импульсу (+6802.4% против +3539.9%). Краткосрочный фаворит по совокупности факторов: BEAT.",
+  "updated_at": "2026-12-12 19:47 UTC"
 }

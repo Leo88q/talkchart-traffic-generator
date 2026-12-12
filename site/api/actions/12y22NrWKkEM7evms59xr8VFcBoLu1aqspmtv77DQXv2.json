@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BEAT_+6802.png",
+  "title": "TalkChart: BEAT (+6802.4%) — Solana On-Chain Radar",
+  "description": "BEAT разрывает: +6802.4% за 24ч. ускорение в последнем часе. объём $9.24M больше капы в 5.6× — бумага в огне. ликвидность тонкая ($112.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $318.97 (22× медианы, 0ч назад). нетто китов за сутки +$253.07.\n\nОбъём: $9.24M · Ликвидность: $112.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BEAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

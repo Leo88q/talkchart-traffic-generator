@@ -1,0 +1,60 @@
+{
+  "pool": {
+    "address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+    "name": "FAUCAT / SOL",
+    "base_symbol": "FAUCAT",
+    "base_name": "FAUCAT",
+    "base_address": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+    "dex": "pumpswap",
+    "price_usd": 0.00011234384271175207,
+    "created_at": "2026-12-12T16:03:15Z",
+    "fdv_usd": 112220.70126791,
+    "reserve_usd": 23735.5383,
+    "volume_h24": 1660346.15901821,
+    "change": {
+      "h1": -31.37,
+      "h6": 369.178,
+      "h24": 369.178
+    },
+    "tx_h1": {
+      "buys": 4396,
+      "sells": 3425
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 1127.45,
+        "mult": 401.9,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "buy",
+        "usd": 506.37,
+        "mult": 180.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "MriyaNN8"
+      },
+      {
+        "kind": "buy",
+        "usd": 442.29,
+        "mult": 157.7,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FHpcNSe6"
+      }
+    ],
+    "first_seen": "2026-12-12T19:47:16+00:00",
+    "last_seen": "2026-12-12T19:47:16+00:00"
+  },
+  "narrative": "FAUCAT разрывает: +369.2% за 24ч. объём $1.66M больше капы в 14.8× — бумага в огне. ликвидность тонкая ($23.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.1K (402× медианы, 0ч назад). нетто китов за сутки −$178.79.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 3 (2 покупок, 1 продаж). Крупнейшая: продажа на $1.1K (402× медианы). Нетто-поток китов: $-178.79.",
+  "updated_at": "2026-12-12T19:47:16Z"
+}

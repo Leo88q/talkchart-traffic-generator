@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MERKLE_+144.png",
+  "title": "TalkChart: MERKLE (+144.3%) — Solana On-Chain Radar",
+  "description": "MERKLE разрывает: +144.3% за 24ч. объём $370.3K больше капы в 5.6× — бумага в огне. ликвидность тонкая ($17.1K) — движения будут резкими. пулу 2 дн. — чистая рулетка.\n\nОбъём: $370.3K · Ликвидность: $17.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MERKLE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FAUCAT_+369.png",
+  "title": "TalkChart: FAUCAT (+369.2%) — Solana On-Chain Radar",
+  "description": "FAUCAT разрывает: +369.2% за 24ч. объём $1.66M больше капы в 14.8× — бумага в огне. ликвидность тонкая ($23.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.1K (402× медианы, 0ч назад). нетто китов за сутки −$178.79.\n\nОбъём: $1.66M · Ликвидность: $23.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FAUCAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

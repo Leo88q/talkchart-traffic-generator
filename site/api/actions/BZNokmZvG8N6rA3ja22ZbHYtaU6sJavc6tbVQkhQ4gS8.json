@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/hacked_+502.png",
+  "title": "TalkChart: hacked (+502.4%) — Solana On-Chain Radar",
+  "description": "hacked разрывает: +502.4% за 24ч. ликвидность тонкая ($46.0K) — движения будут резкими.\n\nОбъём: $384.6K · Ликвидность: $46.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп hacked (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
