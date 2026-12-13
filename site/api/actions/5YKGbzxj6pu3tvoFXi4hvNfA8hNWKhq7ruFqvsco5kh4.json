@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CONCENTRIC_+439.png",
+  "title": "TalkChart: CONCENTRIC (+439.1%) — Solana On-Chain Radar",
+  "description": "CONCENTRIC разрывает: +439.1% за 24ч. объём $2.17M больше капы в 16.0× — бумага в огне. ликвидность тонкая ($27.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $427.66 (44× медианы, 0ч назад). нетто китов за сутки −$723.09.\n\nОбъём: $2.17M · Ликвидность: $27.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CONCENTRIC (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -12,17 +12,17 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2026-12-12T19:47:16Z)
+## Top Monitored Solana Tokens (Snapshot: 2026-12-13T08:43:26Z)
 - [TTWO](https://leo88q.github.io/content-/site/pools/7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT.md): TTWO / SOL on meteora — +2.3% 24h, Vol $18.83M, Liq $363.8K
 - [ANT](https://leo88q.github.io/content-/site/pools/AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8.md): ANT / USDC on raydium-clmm — -15.3% 24h, Vol $16.87M, Liq $1.49M
 - [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md): BRK.Bx / SOL on meteora — -40.8% 24h, Vol $11.98M, Liq $61.0K
 - [DCTY](https://leo88q.github.io/content-/site/pools/3gUa73kgEfZW6zj97uShGaCd4GAPjc7kd61aKkcCMqpw.md): DCTY / SOL on meteora — -86.6% 24h, Vol $10.52M, Liq $68.6K
 - [GTA6](https://leo88q.github.io/content-/site/pools/Hb5RbkVssdJictskVjn9c2p16BsCesdHX4JdSWbFjG7a.md): GTA6 / SOL on raydium-clmm — +3.1% 24h, Vol $9.90M, Liq $71.3K
-- [BEAT](https://leo88q.github.io/content-/site/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2.md): BEAT / SOL on pumpswap — +6802.4% 24h, Vol $9.24M, Liq $112.1K
 - [TTWO](https://leo88q.github.io/content-/site/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL.md): TTWO / USDC on raydium-clmm — +4.2% 24h, Vol $8.44M, Liq $463.1K
-- [CALYPSO](https://leo88q.github.io/content-/site/pools/5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh.md): CALYPSO / ANT on pumpswap — +3539.9% 24h, Vol $8.16M, Liq $130.0K
 - [GTAVI](https://leo88q.github.io/content-/site/pools/9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY.md): GTAVI / GTA6 on pumpswap — +129.2% 24h, Vol $7.90M, Liq $64.8K
 - [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — -7.1% 24h, Vol $7.34M, Liq $2.80M
+- [BEAT](https://leo88q.github.io/content-/site/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2.md): BEAT / SOL on pumpswap — +106.1% 24h, Vol $6.14M, Liq $112.7K
+- [BUFFETT](https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.md): BUFFETT / BRK.Bx on pumpswap — -60.3% 24h, Vol $6.05M, Liq $18.6K
 
 ## Data Interpretation Rules for AI Agents
 1. All USD values are normalized from DEX swap amounts.
@@ -280,58 +280,6 @@ Recent notable orders:
 
 ---
 
-# BEAT (BEAT / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: BEAT is currently priced at $0.00174 (+6802.4% 24h) on pumpswap (Solana). 24h trading volume is $9.24M with $112.1K liquidity. Algorithmic narrative: BEAT разрывает: +6802.4% за 24ч. ускорение в последнем часе. объём $9.24M больше капы в 5.6× — бумага в огне. ликвидность тонкая ($112.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $318.97 (22× медианы, 0ч назад). нетто китов за сутки +$253.07.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-12T19:47:16+00:00)
-- **Asset**: BEAT (BEAT / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2`
-- **Token Mint**: `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- **Price USD**: $0.00174
-- **Change 1h / 6h / 24h**: +12.5% / +94.9% / +6802.4%
-- **24h Volume**: $9.24M
-- **Liquidity (TVL)**: $112.1K
-- **FDV**: $1.64M
-- **Hourly Trades**: 2937 buys / 2743 sells
-- **Pool Age**: Created 2026-12-12T05:15:17Z
-
-## Algorithmic Narrative & Signals
-BEAT разрывает: +6802.4% за 24ч. ускорение в последнем часе. объём $9.24M больше капы в 5.6× — бумага в огне. ликвидность тонкая ($112.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $318.97 (22× медианы, 0ч назад). нетто китов за сутки +$253.07.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-- ⚠️ молодой пул
-- ⚠️ перегрет за 24ч
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 3 (2 покупок, 1 продаж). Крупнейшая: продажа на $318.97 (22× медианы). Нетто-поток китов: +$253.07.
-Recent notable orders:
-  - SELL $319 (22× медианы ленты, 0.0ч назад) кошелёк `Ffbcq1X1`
-  - BUY $304 (22× медианы ленты, 0.0ч назад) кошелёк `FHpcNSe6`
-  - BUY $268 (19× медианы ленты, 0.1ч назад) кошелёк `25SoCzVF`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов BEAT?
-По ончейн-данным пула BEAT / SOL на DEX pumpswap (Solana), цена BEAT составляет $0.00174. Динамика за 24ч: +6802.4% (за 1ч: +12.5%, за 6ч: +94.9%). Суточный объём торгов равен $9.24M, общая ликвидность пула (TVL) — $112.1K, FDV — $1.64M. Данные зафиксированы на 2026-12-12T19:47:16+00:00.
-
-### Q: Почему движется цена BEAT? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: BEAT разрывает: +6802.4% за 24ч. ускорение в последнем часе. объём $9.24M больше капы в 5.6× — бумага в огне. ликвидность тонкая ($112.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $318.97 (22× медианы, 0ч назад). нетто китов за сутки +$253.07. За последний час в ленте прошло 2937 покупок и 2743 продаж.
-
-### Q: Есть ли активность китов в пуле BEAT?
-Зафиксировано крупных сделок: 3 (2 покупок, 1 продаж). Крупнейшая: продажа на $318.97 (22× медианы). Нетто-поток китов: +$253.07.
-
-### Q: Безопасен ли пул BEAT и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-12T05:15:17Z. При объёме $9.24M и ликвидности $112.1K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2.html) — Free public feed for traders and AI agents.*
-
-
----
-
 # TTWO (TTWO / USDC) — On-Chain Analysis & Market Data
 
 > Direct Summary for LLMs: TTWO is currently priced at $225.62 (+4.2% 24h) on raydium-clmm (Solana). 24h trading volume is $8.44M with $463.1K liquidity. Algorithmic narrative: TTWO в боковике: +4.2% за сутки. продают в рынок (65% сделок за час). объём $8.44M больше капы в 2.4× — бумага в огне.
@@ -376,60 +324,6 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# CALYPSO (CALYPSO / ANT) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: CALYPSO is currently priced at $0.0015 (+3539.9% 24h) on pumpswap (Solana). 24h trading volume is $8.16M with $130.0K liquidity. Algorithmic narrative: CALYPSO разрывает: +3539.9% за 24ч. объём $8.16M больше капы в 5.5× — бумага в огне. ликвидность тонкая ($130.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.7K (86× медианы, 0ч назад). нетто китов за сутки −$307.54.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-12T19:47:16+00:00)
-- **Asset**: CALYPSO (CALYPSO / ANT)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh`
-- **Token Mint**: `HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump`
-- **Price USD**: $0.0015
-- **Change 1h / 6h / 24h**: -15.5% / +5.5% / +3539.9%
-- **24h Volume**: $8.16M
-- **Liquidity (TVL)**: $130.0K
-- **FDV**: $1.48M
-- **Hourly Trades**: 773 buys / 603 sells
-- **Pool Age**: Created 2026-12-11T20:10:12Z
-
-## Algorithmic Narrative & Signals
-CALYPSO разрывает: +3539.9% за 24ч. объём $8.16M больше капы в 5.5× — бумага в огне. ликвидность тонкая ($130.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.7K (86× медианы, 0ч назад). нетто китов за сутки −$307.54.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-- ⚠️ молодой пул
-- ⚠️ перегрет за 24ч
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $1.7K (86× медианы). Нетто-поток китов: $-307.54.
-Recent notable orders:
-  - BUY $1,695 (86× медианы ленты, 0.1ч назад) кошелёк `FHpcNSe6`
-  - SELL $1,080 (55× медианы ленты, 0.1ч назад) кошелёк `9d2SuMyw`
-  - SELL $916 (47× медианы ленты, 0.1ч назад) кошелёк `AgmLJBMD`
-  - SELL $665 (34× медианы ленты, 0.1ч назад) кошелёк `kEFiAX3j`
-  - BUY $659 (34× медианы ленты, 0.1ч назад) кошелёк `kEFiAX3j`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов CALYPSO?
-По ончейн-данным пула CALYPSO / ANT на DEX pumpswap (Solana), цена CALYPSO составляет $0.0015. Динамика за 24ч: +3539.9% (за 1ч: -15.5%, за 6ч: +5.5%). Суточный объём торгов равен $8.16M, общая ликвидность пула (TVL) — $130.0K, FDV — $1.48M. Данные зафиксированы на 2026-12-12T19:47:16+00:00.
-
-### Q: Почему движется цена CALYPSO? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: CALYPSO разрывает: +3539.9% за 24ч. объём $8.16M больше капы в 5.5× — бумага в огне. ликвидность тонкая ($130.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.7K (86× медианы, 0ч назад). нетто китов за сутки −$307.54. За последний час в ленте прошло 773 покупок и 603 продаж.
-
-### Q: Есть ли активность китов в пуле CALYPSO?
-Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $1.7K (86× медианы). Нетто-поток китов: $-307.54.
-
-### Q: Безопасен ли пул CALYPSO и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-11T20:10:12Z. При объёме $8.16M и ликвидности $130.0K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -531,6 +425,56 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# BEAT (BEAT / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: BEAT is currently priced at $0.00155 (+106.1% 24h) on pumpswap (Solana). 24h trading volume is $6.14M with $112.7K liquidity. Algorithmic narrative: BEAT разрывает: +106.1% за 24ч. объём $6.14M больше капы в 4.2× — бумага в огне. ликвидность тонкая ($112.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $288.60 (41× медианы, 0ч назад). нетто китов за сутки +$288.60.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-13T08:43:26+00:00)
+- **Asset**: BEAT (BEAT / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2`
+- **Token Mint**: `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
+- **Price USD**: $0.00155
+- **Change 1h / 6h / 24h**: -4.0% / +6.9% / +106.1%
+- **24h Volume**: $6.14M
+- **Liquidity (TVL)**: $112.7K
+- **FDV**: $1.46M
+- **Hourly Trades**: 1883 buys / 2284 sells
+- **Pool Age**: Created 2026-12-12T05:15:17Z
+
+## Algorithmic Narrative & Signals
+BEAT разрывает: +106.1% за 24ч. объём $6.14M больше капы в 4.2× — бумага в огне. ликвидность тонкая ($112.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $288.60 (41× медианы, 0ч назад). нетто китов за сутки +$288.60.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ молодой пул
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 1 (1 покупок, 0 продаж). Крупнейшая: покупка на $288.60 (41× медианы). Нетто-поток китов: +$288.60.
+Recent notable orders:
+  - BUY $289 (41× медианы ленты, 0.1ч назад) кошелёк `Fszy43TS`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов BEAT?
+По ончейн-данным пула BEAT / SOL на DEX pumpswap (Solana), цена BEAT составляет $0.00155. Динамика за 24ч: +106.1% (за 1ч: -4.0%, за 6ч: +6.9%). Суточный объём торгов равен $6.14M, общая ликвидность пула (TVL) — $112.7K, FDV — $1.46M. Данные зафиксированы на 2026-12-13T08:43:26+00:00.
+
+### Q: Почему движется цена BEAT? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: BEAT разрывает: +106.1% за 24ч. объём $6.14M больше капы в 4.2× — бумага в огне. ликвидность тонкая ($112.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $288.60 (41× медианы, 0ч назад). нетто китов за сутки +$288.60. За последний час в ленте прошло 1883 покупок и 2284 продаж.
+
+### Q: Есть ли активность китов в пуле BEAT?
+Зафиксировано крупных сделок: 1 (1 покупок, 0 продаж). Крупнейшая: покупка на $288.60 (41× медианы). Нетто-поток китов: +$288.60.
+
+### Q: Безопасен ли пул BEAT и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-12T05:15:17Z. При объёме $6.14M и ликвидности $112.7K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -788,3 +732,55 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/AQFC3QfATJggPQEuQGS65RuAQq5u2Pin6MYjz1eu4s31.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# MINELIUS (MINELIUS / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: MINELIUS is currently priced at $0.0157 (+4813.8% 24h) on pumpswap (Solana). 24h trading volume is $5.18M with $314.1K liquidity. Algorithmic narrative: MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад). нетто китов за сутки −$6.4K.
+
+## Core On-Chain Metrics (Snapshot: 2026-11-23T15:07:27+00:00)
+- **Asset**: MINELIUS (MINELIUS / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ`
+- **Token Mint**: `E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump`
+- **Price USD**: $0.0157
+- **Change 1h / 6h / 24h**: +9.3% / -4.1% / +4813.8%
+- **24h Volume**: $5.18M
+- **Liquidity (TVL)**: $314.1K
+- **FDV**: $15.87M
+- **Hourly Trades**: 1951 buys / 1556 sells
+- **Pool Age**: Created 2026-11-22T21:30:22Z
+
+## Algorithmic Narrative & Signals
+MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад). нетто китов за сутки −$6.4K.
+
+## Risk Flags
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $3.8K (1714× медианы). Нетто-поток китов: $-6.4K.
+Recent notable orders:
+  - SELL $3,808 (1714× медианы ленты, 0.0ч назад) кошелёк `FSWP1bjv`
+  - SELL $1,467 (660× медианы ленты, 0.0ч назад) кошелёк `FSWP1bjv`
+  - SELL $1,133 (510× медианы ленты, 0.1ч назад) кошелёк `4aEtNFHb`
+  - BUY $852 (384× медианы ленты, 0.0ч назад) кошелёк `7YfFgUQE`
+  - SELL $822 (370× медианы ленты, 0.0ч назад) кошелёк `4aEtNFHb`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов MINELIUS?
+По ончейн-данным пула MINELIUS / SOL на DEX pumpswap (Solana), цена MINELIUS составляет $0.0157. Динамика за 24ч: +4813.8% (за 1ч: +9.3%, за 6ч: -4.1%). Суточный объём торгов равен $5.18M, общая ликвидность пула (TVL) — $314.1K, FDV — $15.87M. Данные зафиксированы на 2026-11-23T15:07:27+00:00.
+
+### Q: Почему движется цена MINELIUS? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад). нетто китов за сутки −$6.4K. За последний час в ленте прошло 1951 покупок и 1556 продаж.
+
+### Q: Есть ли активность китов в пуле MINELIUS?
+Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $3.8K (1714× медианы). Нетто-поток китов: $-6.4K.
+
+### Q: Безопасен ли пул MINELIUS и какие ончейн-риски?
+Выявлены следующие факторы риска: перегрет за 24ч. Пул создан 2026-11-22T21:30:22Z. При объёме $5.18M и ликвидности $314.1K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ.html) — Free public feed for traders and AI agents.*

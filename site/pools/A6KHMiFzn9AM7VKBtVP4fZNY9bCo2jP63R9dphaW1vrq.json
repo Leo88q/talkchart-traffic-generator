@@ -6,19 +6,19 @@
     "base_name": "Punch",
     "base_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
     "dex": "pumpswap",
-    "price_usd": 0.002298589432852887,
+    "price_usd": 0.001959312612208651,
     "created_at": "2026-02-05T09:01:05Z",
-    "fdv_usd": 2294556.25573646,
-    "reserve_usd": 328922.6494,
-    "volume_h24": 3028715.96125007,
+    "fdv_usd": 1958679.67826813,
+    "reserve_usd": 307550.3726,
+    "volume_h24": 1491852.85184686,
     "change": {
-      "h1": -3.441,
-      "h6": -15.894,
-      "h24": -33.941
+      "h1": 0.858,
+      "h6": -16.159,
+      "h24": -27.323
     },
     "tx_h1": {
-      "buys": 603,
-      "sells": 381
+      "buys": 99,
+      "sells": 109
     },
     "ohlcv_h1": [
       [
@@ -408,51 +408,51 @@
     ],
     "whales": [
       {
-        "kind": "buy",
-        "usd": 1985.43,
-        "mult": 104.9,
+        "kind": "sell",
+        "usd": 1018.51,
+        "mult": 81.3,
         "whale": false,
-        "hours_ago": 0.3,
-        "addr8": "CRzpBtFw"
+        "hours_ago": 0.8,
+        "addr8": "FHpcNSe6"
       },
       {
         "kind": "buy",
-        "usd": 1088.49,
-        "mult": 57.5,
+        "usd": 997.19,
+        "mult": 79.6,
         "whale": false,
-        "hours_ago": 0.0,
-        "addr8": "HQn9ZTCx"
-      },
-      {
-        "kind": "buy",
-        "usd": 1038.69,
-        "mult": 54.9,
-        "whale": false,
-        "hours_ago": 0.3,
-        "addr8": "HiMomvku"
+        "hours_ago": 0.5,
+        "addr8": "7U1TzDAJ"
       },
       {
         "kind": "sell",
-        "usd": 1032.19,
-        "mult": 54.5,
+        "usd": 794.5,
+        "mult": 63.4,
         "whale": false,
-        "hours_ago": 0.1,
-        "addr8": "FVtczUof"
+        "hours_ago": 1.2,
+        "addr8": "5Vj3YXYB"
       },
       {
-        "kind": "buy",
-        "usd": 1003.01,
-        "mult": 53.0,
+        "kind": "sell",
+        "usd": 767.91,
+        "mult": 61.3,
         "whale": false,
-        "hours_ago": 0.1,
-        "addr8": "FjE4w83m"
+        "hours_ago": 0.6,
+        "addr8": "8UYxpLZR"
+      },
+      {
+        "kind": "sell",
+        "usd": 694.48,
+        "mult": 55.4,
+        "whale": false,
+        "hours_ago": 1.3,
+        "addr8": "5NxSj6ni"
       }
     ],
     "first_seen": "2026-11-13T22:03:02+00:00",
-    "last_seen": "2026-12-12T19:47:16+00:00"
+    "last_seen": "2026-12-13T08:43:26+00:00"
   },
-  "narrative": "Punch в обвале: -33.9% за 24ч. давление продаж нарастает. крупная сделка на фоне ленты: купил $2.0K (105× медианы, 0ч назад). нетто китов за сутки +$4.1K.",
+  "narrative": "Punch в обвале: -27.3% за 24ч. крупная сделка на фоне ленты: продал $1.0K (81× медианы, 1ч назад). нетто китов за сутки −$2.3K.",
   "flags": [],
-  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $2.0K (105× медианы). Нетто-поток китов: +$4.1K.",
-  "updated_at": "2026-12-12T19:47:16Z"
+  "whale_summary": "Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $1.0K (81× медианы). Нетто-поток китов: $-2.3K.",
+  "updated_at": "2026-12-13T08:43:26Z"
 }

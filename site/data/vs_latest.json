@@ -1,17 +1,17 @@
 {
-  "slug": "beat-vs-calypso",
+  "slug": "concentric-vs-faucat",
   "token1": {
-    "symbol": "BEAT",
-    "change_24h": 6802.381,
-    "address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
-    "volume": 9236997.53892194
+    "symbol": "CONCENTRIC",
+    "change_24h": 439.11,
+    "address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+    "volume": 2172327.69445829
   },
   "token2": {
-    "symbol": "CALYPSO",
-    "change_24h": 3539.868,
-    "address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
-    "volume": 8158306.31626582
+    "symbol": "FAUCAT",
+    "change_24h": 348.454,
+    "address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+    "volume": 2516142.45627612
   },
-  "verdict": "По ончейн-метрикам TalkChart: BEAT опережает по ценовому импульсу (+6802.4% против +3539.9%). Краткосрочный фаворит по совокупности факторов: BEAT.",
-  "updated_at": "2026-12-12 19:47 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: CONCENTRIC опережает по ценовому импульсу (+439.1% против +348.5%). Краткосрочный фаворит по совокупности факторов: CONCENTRIC.",
+  "updated_at": "2026-12-13 08:43 UTC"
 }

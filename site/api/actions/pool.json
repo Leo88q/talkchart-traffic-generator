@@ -1,17 +1,17 @@
 {
-  "icon": "https://leo88q.github.io/content-/site/cards/latest/BEAT_+6802.png",
-  "title": "TalkChart: BEAT (+6802.4%) — Solana On-Chain Radar",
-  "description": "BEAT разрывает: +6802.4% за 24ч. ускорение в последнем часе. объём $9.24M больше капы в 5.6× — бумага в огне. ликвидность тонкая ($112.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $318.97 (22× медианы, 0ч назад). нетто китов за сутки +$253.07.\n\nОбъём: $9.24M · Ликвидность: $112.1K",
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MINELIUS_+4814.png",
+  "title": "TalkChart: MINELIUS (+4813.8%) — Solana On-Chain Radar",
+  "description": "MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад). нетто китов за сутки −$6.4K.\n\nОбъём: $5.18M · Ликвидность: $314.1K",
   "label": "Своп через Jupiter",
   "links": {
     "actions": [
       {
-        "label": "⚡ Своп BEAT (Jupiter)",
-        "href": "https://jup.ag/swap/SOL-3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
+        "label": "⚡ Своп MINELIUS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump"
       },
       {
         "label": "📈 Живой график + киты",
-        "href": "https://leo88q.github.io/content-/site/index.html#pool=12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ"
       },
       {
         "label": "🎁 TipLink: вход без сид-фраз",
