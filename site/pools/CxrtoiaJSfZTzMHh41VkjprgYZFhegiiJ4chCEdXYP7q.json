@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "CxrtoiaJSfZTzMHh41VkjprgYZFhegiiJ4chCEdXYP7q",
+    "name": "Inscribe / SOL",
+    "base_symbol": "Inscribe",
+    "base_name": "Inscribe",
+    "base_address": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
+    "dex": "pumpswap",
+    "price_usd": 3.426310487953468e-05,
+    "created_at": "2026-12-14T12:12:55Z",
+    "fdv_usd": 33787.4794,
+    "reserve_usd": 12238.7548,
+    "volume_h24": 1275893.73098866,
+    "change": {
+      "h1": -20.844,
+      "h6": -69.356,
+      "h24": 73.165
+    },
+    "tx_h1": {
+      "buys": 190,
+      "sells": 183
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 417.17,
+        "mult": 42.4,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "8DuZBBQD"
+      },
+      {
+        "kind": "buy",
+        "usd": 385.39,
+        "mult": 39.2,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "sell",
+        "usd": 327.04,
+        "mult": 33.2,
+        "whale": false,
+        "hours_ago": 0.5,
+        "addr8": "DxFSuzVr"
+      },
+      {
+        "kind": "buy",
+        "usd": 279.67,
+        "mult": 28.4,
+        "whale": false,
+        "hours_ago": 0.8,
+        "addr8": "GFpnJzgF"
+      },
+      {
+        "kind": "sell",
+        "usd": 273.76,
+        "mult": 27.8,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "JBMHuZjf"
+      }
+    ],
+    "first_seen": "2026-12-14T21:03:17+00:00",
+    "last_seen": "2026-12-14T21:03:17+00:00"
+  },
+  "narrative": "Inscribe разрывает: +73.2% за 24ч. давление продаж нарастает. объём $1.28M больше капы в 37.8× — бумага в огне. ликвидность тонкая ($12.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $417.17 (42× медианы, 0ч назад). нетто китов за сутки −$352.91.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $417.17 (42× медианы). Нетто-поток китов: $-352.91.",
+  "updated_at": "2026-12-14T21:03:17Z"
+}

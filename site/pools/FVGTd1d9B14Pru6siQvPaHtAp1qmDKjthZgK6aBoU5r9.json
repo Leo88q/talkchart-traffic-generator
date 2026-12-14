@@ -1,0 +1,75 @@
+{
+  "pool": {
+    "address": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
+    "name": "SKYNET / ANTHRP",
+    "base_symbol": "SKYNET",
+    "base_name": "SKYNET",
+    "base_address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+    "dex": "raydium",
+    "price_usd": 0.000442793956518869,
+    "created_at": "2026-09-09T15:28:39Z",
+    "fdv_usd": 442726.227576662,
+    "reserve_usd": 65431.4599,
+    "volume_h24": 349890.126987127,
+    "change": {
+      "h1": -11.994,
+      "h6": -1.431,
+      "h24": 242.097
+    },
+    "tx_h1": {
+      "buys": 56,
+      "sells": 42
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 875.87,
+        "mult": 63.6,
+        "whale": false,
+        "hours_ago": 1.6,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "sell",
+        "usd": 809.27,
+        "mult": 58.8,
+        "whale": false,
+        "hours_ago": 1.2,
+        "addr8": "9hwidVNu"
+      },
+      {
+        "kind": "buy",
+        "usd": 790.55,
+        "mult": 57.4,
+        "whale": false,
+        "hours_ago": 1.2,
+        "addr8": "2XZycmQx"
+      },
+      {
+        "kind": "buy",
+        "usd": 729.58,
+        "mult": 53.0,
+        "whale": false,
+        "hours_ago": 1.8,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "sell",
+        "usd": 700.58,
+        "mult": 50.9,
+        "whale": false,
+        "hours_ago": 1.5,
+        "addr8": "RLJBJuJY"
+      }
+    ],
+    "first_seen": "2026-12-14T21:03:17+00:00",
+    "last_seen": "2026-12-14T21:03:17+00:00"
+  },
+  "narrative": "SKYNET разрывает: +242.1% за 24ч. давление продаж нарастает. ликвидность тонкая ($65.4K) — движения будут резкими. крупная сделка на фоне ленты: продал $875.87 (64× медианы, 2ч назад). нетто китов за сутки −$865.59.",
+  "flags": [
+    "тонкая ликвидность",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $875.87 (64× медианы). Нетто-поток китов: $-865.59.",
+  "updated_at": "2026-12-14T21:03:17Z"
+}

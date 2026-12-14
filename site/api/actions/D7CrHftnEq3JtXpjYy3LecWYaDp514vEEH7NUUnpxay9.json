@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BCAT_+87.png",
+  "title": "TalkChart: BCAT (+86.5%) — Solana On-Chain Radar",
+  "description": "BCAT разрывает: +86.5% за 24ч. давление продаж нарастает. объём $646.7K больше капы в 7.4× — бумага в огне. ликвидность тонкая ($26.9K) — движения будут резкими. пулу 3 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $849.66 (55× медианы, 1ч назад). нетто китов за сутки −$3.1K.\n\nОбъём: $646.7K · Ликвидность: $26.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BCAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=D7CrHftnEq3JtXpjYy3LecWYaDp514vEEH7NUUnpxay9"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

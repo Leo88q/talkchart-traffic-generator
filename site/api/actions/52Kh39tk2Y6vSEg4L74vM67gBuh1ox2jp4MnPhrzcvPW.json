@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/ORDILINK_-75.png",
+  "title": "TalkChart: ORDILINK (-74.9%) — Solana On-Chain Radar",
+  "description": "ORDILINK в обвале: -74.9% за 24ч. давление продаж нарастает. объём $802.7K больше капы в 9.7× — бумага в огне. ликвидность тонкая ($27.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $665.38 (79× медианы, 1ч назад). нетто китов за сутки −$832.94.\n\nОбъём: $802.7K · Ликвидность: $27.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп ORDILINK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

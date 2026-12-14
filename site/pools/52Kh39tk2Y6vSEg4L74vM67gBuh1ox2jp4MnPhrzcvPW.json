@@ -1,0 +1,75 @@
+{
+  "pool": {
+    "address": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
+    "name": "ORDILINK / WBTC",
+    "base_symbol": "ORDILINK",
+    "base_name": "ORDILINK",
+    "base_address": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+    "dex": "pumpswap",
+    "price_usd": 8.890805651273095e-05,
+    "created_at": "2026-12-13T16:40:45Z",
+    "fdv_usd": 82972.684159941,
+    "reserve_usd": 27623.1308,
+    "volume_h24": 802682.181354475,
+    "change": {
+      "h1": -4.302,
+      "h6": -61.419,
+      "h24": -74.887
+    },
+    "tx_h1": {
+      "buys": 137,
+      "sells": 114
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 665.38,
+        "mult": 78.7,
+        "whale": false,
+        "hours_ago": 0.9,
+        "addr8": "9X1KYRA7"
+      },
+      {
+        "kind": "sell",
+        "usd": 641.37,
+        "mult": 75.9,
+        "whale": false,
+        "hours_ago": 0.9,
+        "addr8": "B6emX7kh"
+      },
+      {
+        "kind": "buy",
+        "usd": 449.6,
+        "mult": 53.2,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "5bNSRDV1"
+      },
+      {
+        "kind": "buy",
+        "usd": 395.29,
+        "mult": 46.8,
+        "whale": false,
+        "hours_ago": 0.9,
+        "addr8": "GuoiGwNP"
+      },
+      {
+        "kind": "sell",
+        "usd": 371.08,
+        "mult": 43.9,
+        "whale": false,
+        "hours_ago": 1.1,
+        "addr8": "EHg7Bstm"
+      }
+    ],
+    "first_seen": "2026-12-14T21:03:17+00:00",
+    "last_seen": "2026-12-14T21:03:17+00:00"
+  },
+  "narrative": "ORDILINK в обвале: -74.9% за 24ч. давление продаж нарастает. объём $802.7K больше капы в 9.7× — бумага в огне. ликвидность тонкая ($27.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $665.38 (79× медианы, 1ч назад). нетто китов за сутки −$832.94.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $665.38 (79× медианы). Нетто-поток китов: $-832.94.",
+  "updated_at": "2026-12-14T21:03:17Z"
+}

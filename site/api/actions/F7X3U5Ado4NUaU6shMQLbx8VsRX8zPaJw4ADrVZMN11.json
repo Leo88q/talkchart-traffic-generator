@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/ORDYNALS_+310.png",
+  "title": "TalkChart: ORDYNALS (+310.2%) — Solana On-Chain Radar",
+  "description": "ORDYNALS разрывает: +310.2% за 24ч. давление продаж нарастает. объём $1.33M больше капы в 12.9× — бумага в огне. ликвидность тонкая ($20.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.33M · Ликвидность: $20.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп ORDYNALS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

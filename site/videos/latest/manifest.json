@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-14T03:52:23+00:00",
+ "generated_at": "2026-12-14T21:03:27+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-14/BROK.mp4",
-   "latest_file": "videos/latest/BROK.mp4",
-   "symbol": "BROK",
-   "chg_h24": 7490.378
+   "file": "videos/2026-12-14/WEIGHTS.mp4",
+   "latest_file": "videos/latest/WEIGHTS.mp4",
+   "symbol": "WEIGHTS",
+   "chg_h24": 1551.085
   },
   {
-   "file": "videos/2026-12-14/snowball.mp4",
-   "latest_file": "videos/latest/snowball.mp4",
-   "symbol": "snowball",
-   "chg_h24": 953.195
+   "file": "videos/2026-12-14/ORDYNALS.mp4",
+   "latest_file": "videos/latest/ORDYNALS.mp4",
+   "symbol": "ORDYNALS",
+   "chg_h24": 310.198
   },
   {
-   "file": "videos/2026-12-14/Punch.mp4",
-   "latest_file": "videos/latest/Punch.mp4",
-   "symbol": "Punch",
-   "chg_h24": 901.425
+   "file": "videos/2026-12-14/SKYNET.mp4",
+   "latest_file": "videos/latest/SKYNET.mp4",
+   "symbol": "SKYNET",
+   "chg_h24": 242.097
   }
  ]
 }

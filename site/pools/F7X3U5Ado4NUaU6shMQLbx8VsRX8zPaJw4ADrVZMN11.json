@@ -1,0 +1,34 @@
+{
+  "pool": {
+    "address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
+    "name": "ORDYNALS / SOL",
+    "base_symbol": "ORDYNALS",
+    "base_name": "ORDYNALS",
+    "base_address": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
+    "dex": "meteora-damm-v2",
+    "price_usd": 0.00010272509373875213,
+    "created_at": "2026-12-14T13:24:28Z",
+    "fdv_usd": 102725.0937,
+    "reserve_usd": 20734.758,
+    "volume_h24": 1325691.63242536,
+    "change": {
+      "h1": -42.902,
+      "h6": -61.825,
+      "h24": 310.198
+    },
+    "tx_h1": {
+      "buys": 553,
+      "sells": 778
+    },
+    "first_seen": "2026-12-14T21:03:17+00:00",
+    "last_seen": "2026-12-14T21:03:17+00:00"
+  },
+  "narrative": "ORDYNALS разрывает: +310.2% за 24ч. давление продаж нарастает. объём $1.33M больше капы в 12.9× — бумага в огне. ликвидность тонкая ($20.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-14T21:03:17Z"
+}

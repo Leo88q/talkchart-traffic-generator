@@ -1,17 +1,17 @@
 {
-  "slug": "brok-vs-snowball",
+  "slug": "weights-vs-ordynals",
   "token1": {
-    "symbol": "BROK",
-    "change_24h": 7490.378,
-    "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
-    "volume": 3523192.27496659
+    "symbol": "WEIGHTS",
+    "change_24h": 1551.085,
+    "address": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs",
+    "volume": 4064946.73986692
   },
   "token2": {
-    "symbol": "snowball",
-    "change_24h": 953.195,
-    "address": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
-    "volume": 832692.513755268
+    "symbol": "ORDYNALS",
+    "change_24h": 310.198,
+    "address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
+    "volume": 1325691.63242536
   },
-  "verdict": "По ончейн-метрикам TalkChart: BROK опережает по ценовому импульсу (+7490.4% против +953.2%). Кроме того, у BROK объём превышает ликвидность в 36.2× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: BROK.",
-  "updated_at": "2026-12-14 03:52 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: WEIGHTS опережает по ценовому импульсу (+1551.1% против +310.2%). Кроме того, у WEIGHTS существенно глубже пул ликвидности ($45.9K против $20.7K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: WEIGHTS.",
+  "updated_at": "2026-12-14 21:03 UTC"
 }

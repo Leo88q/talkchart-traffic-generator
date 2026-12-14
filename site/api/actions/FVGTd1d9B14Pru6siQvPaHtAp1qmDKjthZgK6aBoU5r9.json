@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SKYNET_+242.png",
+  "title": "TalkChart: SKYNET (+242.1%) — Solana On-Chain Radar",
+  "description": "SKYNET разрывает: +242.1% за 24ч. давление продаж нарастает. ликвидность тонкая ($65.4K) — движения будут резкими. крупная сделка на фоне ленты: продал $875.87 (64× медианы, 2ч назад). нетто китов за сутки −$865.59.\n\nОбъём: $349.9K · Ликвидность: $65.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SKYNET (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
