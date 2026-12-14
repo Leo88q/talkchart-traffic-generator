@@ -1,17 +1,17 @@
 {
-  "slug": "concentric-vs-faucat",
+  "slug": "brok-vs-snowball",
   "token1": {
-    "symbol": "CONCENTRIC",
-    "change_24h": 439.11,
-    "address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
-    "volume": 2172327.69445829
+    "symbol": "BROK",
+    "change_24h": 7490.378,
+    "address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
+    "volume": 3523192.27496659
   },
   "token2": {
-    "symbol": "FAUCAT",
-    "change_24h": 348.454,
-    "address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
-    "volume": 2516142.45627612
+    "symbol": "snowball",
+    "change_24h": 953.195,
+    "address": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
+    "volume": 832692.513755268
   },
-  "verdict": "По ончейн-метрикам TalkChart: CONCENTRIC опережает по ценовому импульсу (+439.1% против +348.5%). Краткосрочный фаворит по совокупности факторов: CONCENTRIC.",
-  "updated_at": "2026-12-13 08:43 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: BROK опережает по ценовому импульсу (+7490.4% против +953.2%). Кроме того, у BROK объём превышает ликвидность в 36.2× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: BROK.",
+  "updated_at": "2026-12-14 03:52 UTC"
 }

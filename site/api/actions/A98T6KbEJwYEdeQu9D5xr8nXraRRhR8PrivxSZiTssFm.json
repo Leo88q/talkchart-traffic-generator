@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BRUME_+227.png",
+  "title": "TalkChart: BRUME (+227.1%) — Solana On-Chain Radar",
+  "description": "BRUME разрывает: +227.1% за 24ч. давление продаж нарастает. объём $1.45M больше капы в 23.7× — бумага в огне. ликвидность тонкая ($17.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.45M · Ликвидность: $17.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BRUME (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=A98T6KbEJwYEdeQu9D5xr8nXraRRhR8PrivxSZiTssFm"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

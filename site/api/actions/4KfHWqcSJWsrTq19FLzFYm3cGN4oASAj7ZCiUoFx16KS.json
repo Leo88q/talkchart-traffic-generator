@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/snowball_+953.png",
+  "title": "TalkChart: snowball (+953.2%) — Solana On-Chain Radar",
+  "description": "snowball разрывает: +953.2% за 24ч. давление продаж нарастает. покупатели доминируют (62% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $832.7K больше капы в 1.9× — бумага в огне. ликвидность тонкая ($108.7K) — движения будут резкими. крупная сделка на фоне ленты: купил $1.2K (208× медианы, 1ч назад). нетто китов за сутки −$537.89.\n\nОбъём: $832.7K · Ликвидность: $108.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп snowball (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

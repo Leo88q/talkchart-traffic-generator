@@ -1,11 +1,11 @@
-# Solana Top Gainers (24h) — 2026-12-13
+# Solana Top Gainers (24h) — 2026-12-14
 
-> Automated on-chain leaderboard from TalkChart. Updated 2026-12-13 08:43 UTC.
+> Automated on-chain leaderboard from TalkChart. Updated 2026-12-14 03:52 UTC.
 
 | # | Symbol | 24h Change | 24h Volume | On-Chain Narrative |
 |---|--------|------------|------------|-------------------|
-| 1 | [MINELIUS](https://leo88q.github.io/content-/site/pools/7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ.md) | +4813.8% | $5.18M | MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад) |
-| 2 | [ELYSION](https://leo88q.github.io/content-/site/pools/HjxaEDvdje644vhUmE3VpjpteWLBmWgSsgvYhf6LVw2L.md) | +4377.3% | $3.83M | ELYSION разрывает: +4377.3% за 24ч. объём $3.83M больше капы в 1.7× — бумага в огне |
+| 1 | [BROK](https://leo88q.github.io/content-/site/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4.md) | +7490.4% | $3.52M | BROK разрывает: +7490.4% за 24ч. объём $3.52M больше капы в 4.0× — бумага в огне |
+| 2 | [MINELIUS](https://leo88q.github.io/content-/site/pools/7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ.md) | +4813.8% | $5.18M | MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад) |
 | 3 | [DSP](https://leo88q.github.io/content-/site/pools/8b79cMtRTCS7NxJ3zLnHxaq156GygzeDxVmWJDN2idsX.md) | +3537.7% | $441.3K | DSP разрывает: +3537.7% за 24ч. давление продаж нарастает |
 | 4 | [CatBoy](https://leo88q.github.io/content-/site/pools/EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b.md) | +1864.9% | $2.20M | CatBoy разрывает: +1864.9% за 24ч. ликвидность тонкая ($101.0K) — движения будут резкими |
 | 5 | [HOLD](https://leo88q.github.io/content-/site/pools/GUsid5mPW6KiExjQDDggoTHrFv4ecGqqAgYwiHa4Ujbb.md) | +1769.1% | $4.17M | HOLD разрывает: +1769.1% за 24ч. объём $4.17M больше капы в 6.1× — бумага в огне |
