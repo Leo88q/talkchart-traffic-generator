@@ -1,17 +1,17 @@
 {
-  "slug": "weights-vs-ordynals",
+  "slug": "last-vs-hamx",
   "token1": {
-    "symbol": "WEIGHTS",
-    "change_24h": 1551.085,
-    "address": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs",
-    "volume": 4064946.73986692
+    "symbol": "LAST",
+    "change_24h": 1932.252,
+    "address": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
+    "volume": 889872.17666904
   },
   "token2": {
-    "symbol": "ORDYNALS",
-    "change_24h": 310.198,
-    "address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
-    "volume": 1325691.63242536
+    "symbol": "HAMX",
+    "change_24h": 610.271,
+    "address": "H9kmtgWJ8h9dJ4SXwfvhYbHMWc9SZmUNRvuRgLuKAPhS",
+    "volume": 3526879.47548354
   },
-  "verdict": "По ончейн-метрикам TalkChart: WEIGHTS опережает по ценовому импульсу (+1551.1% против +310.2%). Кроме того, у WEIGHTS существенно глубже пул ликвидности ($45.9K против $20.7K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: WEIGHTS.",
-  "updated_at": "2026-12-14 21:03 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: LAST опережает по ценовому импульсу (+1932.3% против +610.3%). Краткосрочный фаворит по совокупности факторов: LAST.",
+  "updated_at": "2026-12-15 19:39 UTC"
 }

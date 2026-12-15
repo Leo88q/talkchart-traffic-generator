@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Pikku_+55.png",
+  "title": "TalkChart: Pikku (+55.2%) — Solana On-Chain Radar",
+  "description": "Pikku разрывает: +55.2% за 24ч. ликвидность тонкая ($58.8K) — движения будут резкими. пулу 8 дн., история короткая. крупная сделка на фоне ленты: купил $998.67 (112× медианы, 0ч назад). нетто китов за сутки −$322.74.\n\nОбъём: $708.4K · Ликвидность: $58.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Pikku (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

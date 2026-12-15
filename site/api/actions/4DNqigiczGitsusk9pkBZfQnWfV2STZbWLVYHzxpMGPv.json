@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/NOVA_+95.png",
+  "title": "TalkChart: NOVA (+95.5%) — Solana On-Chain Radar",
+  "description": "NOVA разрывает: +95.5% за 24ч. ликвидность тонкая ($48.8K) — движения будут резкими. пулу 5 дн., история короткая. крупная сделка на фоне ленты: продал $1.9K (129× медианы, 0ч назад). нетто китов за сутки −$4.6K.\n\nОбъём: $627.5K · Ликвидность: $48.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп NOVA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

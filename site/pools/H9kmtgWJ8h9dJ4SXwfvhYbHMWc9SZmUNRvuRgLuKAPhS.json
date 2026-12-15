@@ -1,0 +1,68 @@
+{
+  "pool": {
+    "address": "H9kmtgWJ8h9dJ4SXwfvhYbHMWc9SZmUNRvuRgLuKAPhS",
+    "name": "HAMX / SOL",
+    "base_symbol": "HAMX",
+    "base_name": "HAMX",
+    "base_address": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
+    "dex": "pumpswap",
+    "price_usd": 0.00014864347038387452,
+    "created_at": "2026-12-14T22:03:19Z",
+    "fdv_usd": 150552.73482637,
+    "reserve_usd": 28911.9825,
+    "volume_h24": 3526879.47548354,
+    "change": {
+      "h1": -2.269,
+      "h6": 1.902,
+      "h24": 610.271
+    },
+    "tx_h1": {
+      "buys": 523,
+      "sells": 484
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 918.58,
+        "mult": 179.0,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "33WnXKXq"
+      },
+      {
+        "kind": "sell",
+        "usd": 377.84,
+        "mult": 73.6,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "EC3LzjFR"
+      },
+      {
+        "kind": "sell",
+        "usd": 267.65,
+        "mult": 52.2,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "DVPeby5h"
+      },
+      {
+        "kind": "sell",
+        "usd": 252.06,
+        "mult": 49.1,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "CV7vF2oa"
+      }
+    ],
+    "first_seen": "2026-12-15T19:39:16+00:00",
+    "last_seen": "2026-12-15T19:39:16+00:00"
+  },
+  "narrative": "HAMX разрывает: +610.3% за 24ч. объём $3.53M больше капы в 23.4× — бумага в огне. ликвидность тонкая ($28.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $918.58 (179× медианы, 0ч назад). нетто китов за сутки +$21.03.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 4 (1 покупок, 3 продаж). Крупнейшая: покупка на $918.58 (179× медианы). Нетто-поток китов: +$21.03.",
+  "updated_at": "2026-12-15T19:39:16Z"
+}

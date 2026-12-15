@@ -1,0 +1,32 @@
+{
+  "pool": {
+    "address": "6tgpinsu1Mj5tr6c3HE8BXCGa1jfTtX86jGWYouKwrtV",
+    "name": "GTR / USDC",
+    "base_symbol": "GTR",
+    "base_name": "GTR",
+    "base_address": "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp",
+    "dex": "raydium-clmm",
+    "price_usd": 0.07703047898940196,
+    "created_at": "2026-09-09T13:28:01Z",
+    "fdv_usd": 737951988.481842,
+    "reserve_usd": 1068592.6984,
+    "volume_h24": 273827.952269624,
+    "change": {
+      "h1": 4.743,
+      "h6": -4.438,
+      "h24": -15.158
+    },
+    "tx_h1": {
+      "buys": 36,
+      "sells": 102
+    },
+    "first_seen": "2026-12-15T19:39:16+00:00",
+    "last_seen": "2026-12-15T19:39:16+00:00"
+  },
+  "narrative": "GTR теряет -15.2% за сутки. продают в рынок (74% сделок за час).",
+  "flags": [
+    "давление продаж"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-15T19:39:16Z"
+}

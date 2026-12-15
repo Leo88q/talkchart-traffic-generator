@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/GTR_-15.png",
+  "title": "TalkChart: GTR (-15.2%) — Solana On-Chain Radar",
+  "description": "GTR теряет -15.2% за сутки. продают в рынок (74% сделок за час).\n\nОбъём: $273.8K · Ликвидность: $1.07M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп GTR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6tgpinsu1Mj5tr6c3HE8BXCGa1jfTtX86jGWYouKwrtV"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

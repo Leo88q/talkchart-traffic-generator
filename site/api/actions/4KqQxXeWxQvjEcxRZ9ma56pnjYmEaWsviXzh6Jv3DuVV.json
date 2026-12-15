@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LAST_+1932.png",
+  "title": "TalkChart: LAST (+1932.3%) — Solana On-Chain Radar",
+  "description": "LAST разрывает: +1932.3% за 24ч. ускорение в последнем часе. объём $889.9K больше капы в 1.9× — бумага в огне. ликвидность тонкая ($45.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $641.84 (66× медианы, 0ч назад). нетто китов за сутки −$1.7K.\n\nОбъём: $889.9K · Ликвидность: $45.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LAST (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

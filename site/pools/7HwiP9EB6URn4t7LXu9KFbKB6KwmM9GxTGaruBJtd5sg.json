@@ -1,0 +1,75 @@
+{
+  "pool": {
+    "address": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
+    "name": "Pikku / SOL",
+    "base_symbol": "Pikku",
+    "base_name": "Pikku",
+    "base_address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+    "dex": "pumpswap",
+    "price_usd": 0.000570126618611838,
+    "created_at": "2026-12-07T18:04:10Z",
+    "fdv_usd": 556497.61457984,
+    "reserve_usd": 58810.6143,
+    "volume_h24": 708424.337374186,
+    "change": {
+      "h1": -12.142,
+      "h6": 33.295,
+      "h24": 55.199
+    },
+    "tx_h1": {
+      "buys": 276,
+      "sells": 269
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 998.67,
+        "mult": 112.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "AgmLJBMD"
+      },
+      {
+        "kind": "sell",
+        "usd": 703.89,
+        "mult": 79.3,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "FVKvtcTh"
+      },
+      {
+        "kind": "sell",
+        "usd": 605.42,
+        "mult": 68.2,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "8E2XdKRK"
+      },
+      {
+        "kind": "sell",
+        "usd": 545.32,
+        "mult": 61.4,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "5Nh6novq"
+      },
+      {
+        "kind": "buy",
+        "usd": 533.22,
+        "mult": 60.1,
+        "whale": false,
+        "hours_ago": 0.8,
+        "addr8": "FHpcNSe6"
+      }
+    ],
+    "first_seen": "2026-12-15T19:39:16+00:00",
+    "last_seen": "2026-12-15T19:39:16+00:00"
+  },
+  "narrative": "Pikku разрывает: +55.2% за 24ч. ликвидность тонкая ($58.8K) — движения будут резкими. пулу 8 дн., история короткая. крупная сделка на фоне ленты: купил $998.67 (112× медианы, 0ч назад). нетто китов за сутки −$322.74.",
+  "flags": [
+    "тонкая ликвидность",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $998.67 (112× медианы). Нетто-поток китов: $-322.74.",
+  "updated_at": "2026-12-15T19:39:16Z"
+}
