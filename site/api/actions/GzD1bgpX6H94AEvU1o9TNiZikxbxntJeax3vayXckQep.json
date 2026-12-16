@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/BROK_+4108.png",
+  "title": "TalkChart: BROK (+4108.5%) — Solana On-Chain Radar",
+  "description": "BROK разрывает: +4108.5% за 24ч. давление продаж нарастает. продают в рынок (77% сделок за час). суточный памп остывает. объём $3.59M больше капы в 4.7× — бумага в огне. ликвидность тонкая ($119.1K) — движения будут резкими. пулу 3 дн. — чистая рулетка.\n\nОбъём: $3.59M · Ликвидность: $119.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп BROK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

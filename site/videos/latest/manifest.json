@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-16T09:16:26+00:00",
+ "generated_at": "2026-12-16T21:13:07+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-16/DMR.mp4",
-   "latest_file": "videos/latest/DMR.mp4",
-   "symbol": "DMR",
-   "chg_h24": 4147.824
+   "file": "videos/2026-12-16/BROK.mp4",
+   "latest_file": "videos/latest/BROK.mp4",
+   "symbol": "BROK",
+   "chg_h24": 4108.486
   },
   {
    "file": "videos/2026-12-16/Achi.mp4",
    "latest_file": "videos/latest/Achi.mp4",
    "symbol": "Achi",
-   "chg_h24": 2679.669
+   "chg_h24": 944.059
   },
   {
-   "file": "videos/2026-12-16/ULTIMA.mp4",
-   "latest_file": "videos/latest/ULTIMA.mp4",
-   "symbol": "ULTIMA",
-   "chg_h24": 820.826
+   "file": "videos/2026-12-16/NBC.mp4",
+   "latest_file": "videos/latest/NBC.mp4",
+   "symbol": "NBC",
+   "chg_h24": 165.767
   }
  ]
 }

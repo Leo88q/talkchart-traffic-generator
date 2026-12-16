@@ -1,17 +1,17 @@
 {
-  "slug": "dmr-vs-achi",
+  "slug": "brok-vs-achi",
   "token1": {
-    "symbol": "DMR",
-    "change_24h": 4147.824,
-    "address": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-    "volume": 5942199.40887313
+    "symbol": "BROK",
+    "change_24h": 4108.486,
+    "address": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
+    "volume": 3593833.17775371
   },
   "token2": {
     "symbol": "Achi",
-    "change_24h": 2679.669,
+    "change_24h": 944.059,
     "address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
-    "volume": 2795387.20991708
+    "volume": 4178343.74537104
   },
-  "verdict": "По ончейн-метрикам TalkChart: DMR опережает по ценовому импульсу (+4147.8% против +2679.7%). Краткосрочный фаворит по совокупности факторов: DMR.",
-  "updated_at": "2026-12-16 09:16 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: BROK опережает по ценовому импульсу (+4108.5% против +944.1%). Кроме того, у BROK существенно глубже пул ликвидности ($119.1K против $36.8K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: BROK.",
+  "updated_at": "2026-12-16 21:13 UTC"
 }

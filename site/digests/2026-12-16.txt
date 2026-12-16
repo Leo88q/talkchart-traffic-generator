@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-16
-1. DMR +4147.8% — DMR разрывает: +4147.8% за 24ч. давление продаж нарастает
-2. Achi +2679.7% — Achi разрывает: +2679.7% за 24ч. ускорение в последнем часе
-3. ULTIMA +820.8% — ULTIMA разрывает: +820.8% за 24ч. объём $961.0K больше капы в 4.1× — бумага в огне
-4. BROK +181.7% — BROK разрывает: +181.7% за 24ч. ликвидность тонкая ($200.0K) — движения будут резкими
-5. LAST +95.6% — LAST разрывает: +95.6% за 24ч. давление продаж нарастает
+1. BROK +4108.5% — BROK разрывает: +4108.5% за 24ч. давление продаж нарастает
+2. Achi +944.1% — Achi разрывает: +944.1% за 24ч. объём $4.18M больше капы в 16.9× — бумага в огне
+3. NBC +165.8% — NBC разрывает: +165.8% за 24ч. покупатели доминируют (71% сделок за час)
+4. SKYNET +105.8% — SKYNET разрывает: +105.8% за 24ч. ускорение в последнем часе
+5. SKYNET +95.5% — SKYNET разрывает: +95.5% за 24ч. ускорение в последнем часе
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
+    "name": "SKYNET / SOL",
+    "base_symbol": "SKYNET",
+    "base_name": "SKYNET",
+    "base_address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+    "dex": "meteora",
+    "price_usd": 0.001794877954366571,
+    "created_at": "2026-12-14T23:02:00Z",
+    "fdv_usd": 1880535.75439295,
+    "reserve_usd": 70578.8593,
+    "volume_h24": 480513.314428117,
+    "change": {
+      "h1": 16.378,
+      "h6": 46.122,
+      "h24": 105.821
+    },
+    "tx_h1": {
+      "buys": 60,
+      "sells": 69
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 7753.14,
+        "mult": 378.3,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "Em8J3gBW"
+      },
+      {
+        "kind": "sell",
+        "usd": 2527.88,
+        "mult": 123.3,
+        "whale": false,
+        "hours_ago": 2.0,
+        "addr8": "CNpsvLkk"
+      },
+      {
+        "kind": "buy",
+        "usd": 1597.49,
+        "mult": 77.9,
+        "whale": false,
+        "hours_ago": 1.8,
+        "addr8": "Cr1n5ZTc"
+      },
+      {
+        "kind": "buy",
+        "usd": 1507.41,
+        "mult": 73.6,
+        "whale": false,
+        "hours_ago": 1.7,
+        "addr8": "Cr1n5ZTc"
+      },
+      {
+        "kind": "sell",
+        "usd": 1422.87,
+        "mult": 69.4,
+        "whale": false,
+        "hours_ago": 2.0,
+        "addr8": "2Y5kuFFC"
+      }
+    ],
+    "first_seen": "2026-12-16T21:12:51+00:00",
+    "last_seen": "2026-12-16T21:12:51+00:00"
+  },
+  "narrative": "SKYNET разрывает: +105.8% за 24ч. ускорение в последнем часе. ликвидность тонкая ($70.6K) — движения будут резкими. пулу 2 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $7.8K (378× медианы, 0ч назад). нетто китов за сутки +$6.9K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $7.8K (378× медианы). Нетто-поток китов: +$6.9K.",
+  "updated_at": "2026-12-16T21:12:51Z"
+}

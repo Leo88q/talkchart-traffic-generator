@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/NBC_+166.png",
+  "title": "TalkChart: NBC (+165.8%) — Solana On-Chain Radar",
+  "description": "NBC разрывает: +165.8% за 24ч. покупатели доминируют (71% сделок за час). пулу 1 дн. — чистая рулетка.\n\nОбъём: $567.6K · Ликвидность: $1.07M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп NBC (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=9ptwDcy43tZiBLKBNKZaTgFMYwywTxfB7ia7GGinKitw"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
