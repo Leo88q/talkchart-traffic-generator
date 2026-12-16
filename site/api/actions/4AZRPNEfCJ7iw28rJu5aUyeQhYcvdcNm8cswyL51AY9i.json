@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Pnut_-55.png",
+  "title": "TalkChart: Pnut (-54.6%) — Solana On-Chain Radar",
+  "description": "Pnut в обвале: -54.6% за 24ч. давление продаж нарастает. крупная сделка на фоне ленты: продал $1.3K (91× медианы, 0ч назад). нетто китов за сутки −$1.4K.\n\nОбъём: $2.79M · Ликвидность: $1.09M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Pnut (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pool": {
+    "address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+    "name": "Pnut / SOL",
+    "base_symbol": "Pnut",
+    "base_name": "Pnut",
+    "base_address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+    "dex": "raydium",
+    "price_usd": 0.009671246687188719,
+    "created_at": "2024-10-31T15:06:47Z",
+    "fdv_usd": 9668289.6949264,
+    "reserve_usd": 1086269.5534,
+    "volume_h24": 2794712.57605871,
+    "change": {
+      "h1": -5.342,
+      "h6": -27.059,
+      "h24": -54.641
+    },
+    "tx_h1": {
+      "buys": 686,
+      "sells": 598
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 1309.03,
+        "mult": 91.3,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "5g1mPDQM"
+      },
+      {
+        "kind": "sell",
+        "usd": 737.34,
+        "mult": 51.4,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "EwnHg8KW"
+      },
+      {
+        "kind": "buy",
+        "usd": 570.41,
+        "mult": 39.8,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "HYe4vSaE"
+      },
+      {
+        "kind": "buy",
+        "usd": 551.25,
+        "mult": 38.4,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "GCysdUFC"
+      },
+      {
+        "kind": "sell",
+        "usd": 503.31,
+        "mult": 35.1,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "5g1mPDQM"
+      }
+    ],
+    "first_seen": "2026-12-16T09:16:15+00:00",
+    "last_seen": "2026-12-16T09:16:15+00:00"
+  },
+  "narrative": "Pnut в обвале: -54.6% за 24ч. давление продаж нарастает. крупная сделка на фоне ленты: продал $1.3K (91× медианы, 0ч назад). нетто китов за сутки −$1.4K.",
+  "flags": [],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $1.3K (91× медианы). Нетто-поток китов: $-1.4K.",
+  "updated_at": "2026-12-16T09:16:15Z"
+}

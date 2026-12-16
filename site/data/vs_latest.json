@@ -1,17 +1,17 @@
 {
-  "slug": "last-vs-hamx",
+  "slug": "dmr-vs-achi",
   "token1": {
-    "symbol": "LAST",
-    "change_24h": 1932.252,
-    "address": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-    "volume": 889872.17666904
+    "symbol": "DMR",
+    "change_24h": 4147.824,
+    "address": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
+    "volume": 5942199.40887313
   },
   "token2": {
-    "symbol": "HAMX",
-    "change_24h": 610.271,
-    "address": "H9kmtgWJ8h9dJ4SXwfvhYbHMWc9SZmUNRvuRgLuKAPhS",
-    "volume": 3526879.47548354
+    "symbol": "Achi",
+    "change_24h": 2679.669,
+    "address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
+    "volume": 2795387.20991708
   },
-  "verdict": "По ончейн-метрикам TalkChart: LAST опережает по ценовому импульсу (+1932.3% против +610.3%). Краткосрочный фаворит по совокупности факторов: LAST.",
-  "updated_at": "2026-12-15 19:39 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: DMR опережает по ценовому импульсу (+4147.8% против +2679.7%). Краткосрочный фаворит по совокупности факторов: DMR.",
+  "updated_at": "2026-12-16 09:16 UTC"
 }
