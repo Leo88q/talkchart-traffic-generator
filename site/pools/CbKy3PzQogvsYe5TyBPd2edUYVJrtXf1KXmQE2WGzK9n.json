@@ -1,0 +1,34 @@
+{
+  "pool": {
+    "address": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
+    "name": "NOAH / SOL",
+    "base_symbol": "NOAH",
+    "base_name": "NOAH",
+    "base_address": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+    "dex": "raydium",
+    "price_usd": 0.0022250270274724775,
+    "created_at": "2026-12-16T18:41:21Z",
+    "fdv_usd": 2139225.766,
+    "reserve_usd": 140861.2253,
+    "volume_h24": 2315227.7326984,
+    "change": {
+      "h1": -10.756,
+      "h6": 41.292,
+      "h24": 9436.738
+    },
+    "tx_h1": {
+      "buys": 235,
+      "sells": 181
+    },
+    "first_seen": "2026-12-17T06:03:02+00:00",
+    "last_seen": "2026-12-17T06:03:02+00:00"
+  },
+  "narrative": "NOAH разрывает: +9436.7% за 24ч. ликвидность тонкая ($140.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-17T06:03:03Z"
+}

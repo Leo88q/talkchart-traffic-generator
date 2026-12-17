@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Calla_-77.png",
+  "title": "TalkChart: Calla (-77.4%) — Solana On-Chain Radar",
+  "description": "Calla в обвале: -77.4% за 24ч. ускорение в последнем часе. объём $609.1K больше капы в 117.2× — бумага в огне. ликвидность тонкая ($3.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $609.1K · Ликвидность: $3.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Calla (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4jwsRw7NjXPvkuS9912EpkTRPsaRjCZyMEV2pxXuwFUU"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

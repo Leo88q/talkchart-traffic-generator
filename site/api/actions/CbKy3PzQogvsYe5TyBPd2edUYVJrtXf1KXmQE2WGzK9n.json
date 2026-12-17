@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/NOAH_+9437.png",
+  "title": "TalkChart: NOAH (+9436.7%) — Solana On-Chain Radar",
+  "description": "NOAH разрывает: +9436.7% за 24ч. ликвидность тонкая ($140.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $2.32M · Ликвидность: $140.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп NOAH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
