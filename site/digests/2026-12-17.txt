@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-17
-1. NOAH +10436.3% — NOAH разрывает: +10436.3% за 24ч. ликвидность тонкая ($151.4K) — движения будут резкими
-2. Blanda +899.1% — Blanda разрывает: +899.1% за 24ч. ускорение в последнем часе
-3. JIMMY +148.8% — JIMMY разрывает: +148.8% за 24ч. объём $298.6K больше капы в 1.7× — бумага в огне
-4. SKYNET +103.4% — SKYNET разрывает: +103.4% за 24ч. покупатели доминируют (80% сделок за час)
-5. SKYNET +98.2% — SKYNET разрывает: +98.2% за 24ч. покупатели доминируют (75% сделок за час)
+1. Blanda +186.0% — Blanda разрывает: +186.0% за 24ч. давление продаж нарастает
+2. NOAH +184.1% — NOAH разрывает: +184.1% за 24ч. ликвидность тонкая ($154.1K) — движения будут резкими
+3. Achi -63.8% — Achi в обвале: -63.8% за 24ч. давление продаж нарастает
+4. PINO +62.4% — PINO разрывает: +62.4% за 24ч. ликвидность тонкая ($145.4K) — движения будут резкими.
+5. LAURA +59.8% — LAURA разрывает: +59.8% за 24ч. ускорение в последнем часе
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site
