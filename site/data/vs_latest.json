@@ -1,17 +1,17 @@
 {
-  "slug": "noah-vs-matrioshka",
+  "slug": "noah-vs-blanda",
   "token1": {
     "symbol": "NOAH",
-    "change_24h": 9436.738,
+    "change_24h": 10436.277,
     "address": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-    "volume": 2315227.7326984
+    "volume": 2515339.13462078
   },
   "token2": {
-    "symbol": "Matrioshka",
-    "change_24h": 5922.271,
-    "address": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq",
-    "volume": 1321836.40550015
+    "symbol": "Blanda",
+    "change_24h": 899.129,
+    "address": "8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u",
+    "volume": 1084948.63543013
   },
-  "verdict": "По ончейн-метрикам TalkChart: NOAH опережает по ценовому импульсу (+9436.7% против +5922.3%). Кроме того, у NOAH существенно глубже пул ликвидности ($140.9K против $28.6K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: NOAH.",
-  "updated_at": "2026-12-17 06:03 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: NOAH опережает по ценовому импульсу (+10436.3% против +899.1%). Кроме того, у NOAH существенно глубже пул ликвидности ($151.4K против $30.0K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: NOAH.",
+  "updated_at": "2026-12-17 15:12 UTC"
 }

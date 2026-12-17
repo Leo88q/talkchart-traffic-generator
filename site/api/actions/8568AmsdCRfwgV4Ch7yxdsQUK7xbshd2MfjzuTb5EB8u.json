@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Blanda_+899.png",
+  "title": "TalkChart: Blanda (+899.1%) — Solana On-Chain Radar",
+  "description": "Blanda разрывает: +899.1% за 24ч. ускорение в последнем часе. объём $1.08M больше капы в 4.9× — бумага в огне. ликвидность тонкая ($30.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $570.79 (54× медианы, 0ч назад). нетто китов за сутки +$730.42.\n\nОбъём: $1.08M · Ликвидность: $30.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Blanda (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

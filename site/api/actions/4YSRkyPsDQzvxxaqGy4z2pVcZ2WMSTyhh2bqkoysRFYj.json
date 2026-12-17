@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/DRKT_-4.png",
+  "title": "TalkChart: DRKT (-4.1%) — Solana On-Chain Radar",
+  "description": "DRKT в боковике: -4.1% за сутки. объём $121.8K больше капы в 2.2× — бумага в огне. ликвидность тонкая ($16.4K) — движения будут резкими. пулу 3 дн. — чистая рулетка.\n\nОбъём: $121.8K · Ликвидность: $16.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп DRKT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
