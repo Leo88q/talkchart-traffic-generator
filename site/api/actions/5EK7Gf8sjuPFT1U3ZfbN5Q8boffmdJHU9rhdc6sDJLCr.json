@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/KATAKANA_+9.png",
+  "title": "TalkChart: KATAKANA (+9.1%) — Solana On-Chain Radar",
+  "description": "KATAKANA растёт на +9.1% за сутки. давление продаж нарастает. объём $1.98M больше капы в 80.9× — бумага в огне. ликвидность тонкая ($11.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.98M · Ликвидность: $11.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп KATAKANA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5EK7Gf8sjuPFT1U3ZfbN5Q8boffmdJHU9rhdc6sDJLCr"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

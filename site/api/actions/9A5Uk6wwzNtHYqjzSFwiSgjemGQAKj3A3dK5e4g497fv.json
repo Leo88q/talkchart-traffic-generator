@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/katakana_+50.png",
+  "title": "TalkChart: katakana (+49.9%) — Solana On-Chain Radar",
+  "description": "katakana разрывает: +49.9% за 24ч. объём $1.24M больше капы в 37.9× — бумага в огне. ликвидность тонкая ($12.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $332.23 (33× медианы, 0ч назад). нетто китов за сутки +$297.22.\n\nОбъём: $1.24M · Ликвидность: $12.3K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп katakana (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

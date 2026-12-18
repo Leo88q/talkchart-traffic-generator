@@ -1,17 +1,17 @@
 {
-  "slug": "sakura-vs-ollie",
+  "slug": "catfi-vs-sakura",
   "token1": {
-    "symbol": "SAKURA",
-    "change_24h": 373.217,
-    "address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
-    "volume": 1327232.1740592
+    "symbol": "CatFi",
+    "change_24h": 7799.375,
+    "address": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
+    "volume": 1865640.32190237
   },
   "token2": {
-    "symbol": "Ollie",
-    "change_24h": 174.368,
-    "address": "AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu",
-    "volume": 1927649.50194838
+    "symbol": "SAKURA",
+    "change_24h": 450.561,
+    "address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+    "volume": 2180610.26597268
   },
-  "verdict": "По ончейн-метрикам TalkChart: SAKURA опережает по ценовому импульсу (+373.2% против +174.4%). Кроме того, у SAKURA существенно глубже пул ликвидности ($75.8K против $17.8K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: SAKURA.",
-  "updated_at": "2026-12-18 05:33 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: CatFi опережает по ценовому импульсу (+7799.4% против +450.6%). Кроме того, у SAKURA более надёжная ликвидность ($91.9K против $37.9K). Краткосрочный фаворит по совокупности факторов: CatFi.",
+  "updated_at": "2026-12-18 15:07 UTC"
 }

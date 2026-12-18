@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-18
-1. SAKURA +373.2% — SAKURA разрывает: +373.2% за 24ч. объём $1.33M больше капы в 2.1× — бумага в огне
-2. Ollie +174.4% — Ollie разрывает: +174.4% за 24ч. объём $1.93M больше капы в 30.3× — бумага в огне
-3. LAURA +149.8% — LAURA разрывает: +149.8% за 24ч. ликвидность тонкая ($128.9K) — движения будут резкими
-4. George -71.2% — George в обвале: -71.2% за 24ч. давление продаж нарастает
-5. ALPHA -61.8% — ALPHA в обвале: -61.8% за 24ч. объём $120.6K больше капы в 11.5× — бумага в огне
+1. CatFi +7799.4% — CatFi разрывает: +7799.4% за 24ч. объём $1.87M больше капы в 9.7× — бумага в огне
+2. SAKURA +450.6% — SAKURA разрывает: +450.6% за 24ч. покупатели доминируют (63% сделок за час)
+3. George -81.3% — George в обвале: -81.3% за 24ч. давление продаж нарастает
+4. LAURA +78.5% — LAURA разрывает: +78.5% за 24ч. давление продаж нарастает
+5. katakana +49.9% — katakana разрывает: +49.9% за 24ч. объём $1.24M больше капы в 37.9× — бумага в огне
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

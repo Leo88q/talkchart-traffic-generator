@@ -1,0 +1,59 @@
+{
+  "pool": {
+    "address": "9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv",
+    "name": "katakana / SOL",
+    "base_symbol": "katakana",
+    "base_name": "katakana",
+    "base_address": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
+    "dex": "pumpswap",
+    "price_usd": 3.4410081363094096e-05,
+    "created_at": "2026-12-17T21:33:15Z",
+    "fdv_usd": 32589.3140178966,
+    "reserve_usd": 12268.3561,
+    "volume_h24": 1236705.96285046,
+    "change": {
+      "h1": 2.999,
+      "h6": -47.744,
+      "h24": 49.889
+    },
+    "tx_h1": {
+      "buys": 116,
+      "sells": 96
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 332.23,
+        "mult": 33.3,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "4zpmBB4J"
+      },
+      {
+        "kind": "sell",
+        "usd": 309.05,
+        "mult": 31.0,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "AgmLJBMD"
+      },
+      {
+        "kind": "buy",
+        "usd": 274.04,
+        "mult": 27.5,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "3ozh9xsM"
+      }
+    ],
+    "first_seen": "2026-12-18T15:07:16+00:00",
+    "last_seen": "2026-12-18T15:07:16+00:00"
+  },
+  "narrative": "katakana разрывает: +49.9% за 24ч. объём $1.24M больше капы в 37.9× — бумага в огне. ликвидность тонкая ($12.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $332.23 (33× медианы, 0ч назад). нетто китов за сутки +$297.22.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 3 (2 покупок, 1 продаж). Крупнейшая: покупка на $332.23 (33× медианы). Нетто-поток китов: +$297.22.",
+  "updated_at": "2026-12-18T15:07:16Z"
+}

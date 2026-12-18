@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CatFi_+7799.png",
+  "title": "TalkChart: CatFi (+7799.4%) — Solana On-Chain Radar",
+  "description": "CatFi разрывает: +7799.4% за 24ч. объём $1.87M больше капы в 9.7× — бумага в огне. ликвидность тонкая ($37.9K) — движения будут резкими.\n\nОбъём: $1.87M · Ликвидность: $37.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CatFi (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
