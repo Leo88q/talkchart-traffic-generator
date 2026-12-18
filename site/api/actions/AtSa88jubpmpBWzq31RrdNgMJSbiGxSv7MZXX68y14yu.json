@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Ollie_+174.png",
+  "title": "TalkChart: Ollie (+174.4%) — Solana On-Chain Radar",
+  "description": "Ollie разрывает: +174.4% за 24ч. объём $1.93M больше капы в 30.3× — бумага в огне. ликвидность тонкая ($17.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.93M · Ликвидность: $17.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Ollie (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

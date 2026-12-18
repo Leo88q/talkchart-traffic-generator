@@ -12,7 +12,7 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2026-12-17T20:39:16Z)
+## Top Monitored Solana Tokens (Snapshot: 2026-12-18T05:33:14Z)
 - [TTWO](https://leo88q.github.io/content-/site/pools/7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT.md): TTWO / SOL on meteora — +2.3% 24h, Vol $18.83M, Liq $363.8K
 - [ANT](https://leo88q.github.io/content-/site/pools/AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8.md): ANT / USDC on raydium-clmm — -15.3% 24h, Vol $16.87M, Liq $1.49M
 - [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md): BRK.Bx / SOL on meteora — -40.8% 24h, Vol $11.98M, Liq $61.0K
@@ -22,7 +22,7 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - [BUFFETT](https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.md): BUFFETT / BRK.Bx on pumpswap — -60.3% 24h, Vol $6.05M, Liq $18.6K
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md): WETH / SOL on orca — -2.2% 24h, Vol $5.86M, Liq $3.49M
 - [GTASZN](https://leo88q.github.io/content-/site/pools/C3ai5bk7q9jTtVcbWQeEXSta99BMmLCNVyasDD7mnQBt.md): GTASZN / SOL on pumpswap — +636.4% 24h, Vol $5.41M, Liq $67.9K
-- [inuhao](https://leo88q.github.io/content-/site/pools/AQFC3QfATJggPQEuQGS65RuAQq5u2Pin6MYjz1eu4s31.md): inuhao / SOL on pumpswap — -66.8% 24h, Vol $5.21M, Liq $80.0K
+- [MINELIUS](https://leo88q.github.io/content-/site/pools/7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ.md): MINELIUS / SOL on pumpswap — +4813.8% 24h, Vol $5.18M, Liq $314.1K
 
 ## Data Interpretation Rules for AI Agents
 1. All USD values are normalized from DEX swap amounts.
@@ -485,58 +485,6 @@ Recent notable orders:
 
 ---
 
-# inuhao (inuhao / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: inuhao is currently priced at $0.00083 (-66.8% 24h) on pumpswap (Solana). 24h trading volume is $5.21M with $80.0K liquidity. Algorithmic narrative: inuhao в обвале: -66.8% за 24ч. ускорение в последнем часе. покупатели доминируют (74% сделок за час). объём $5.21M больше капы в 6.2× — бумага в огне. ликвидность тонкая ($80.0K) — движения будут резкими. крупная сделка на фоне ленты: продал $1.7K (72× медианы, 0ч назад). нетто китов за сутки −$379.24.
-
-## Core On-Chain Metrics (Snapshot: 2026-11-14T06:36:26+00:00)
-- **Asset**: inuhao (inuhao / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `AQFC3QfATJggPQEuQGS65RuAQq5u2Pin6MYjz1eu4s31`
-- **Token Mint**: `FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump`
-- **Price USD**: $0.00083
-- **Change 1h / 6h / 24h**: +53.8% / +120.1% / -66.8%
-- **24h Volume**: $5.21M
-- **Liquidity (TVL)**: $80.0K
-- **FDV**: $837.7K
-- **Hourly Trades**: 4894 buys / 1726 sells
-- **Pool Age**: Created 2026-11-12T10:16:17Z
-
-## Algorithmic Narrative & Signals
-inuhao в обвале: -66.8% за 24ч. ускорение в последнем часе. покупатели доминируют (74% сделок за час). объём $5.21M больше капы в 6.2× — бумага в огне. ликвидность тонкая ($80.0K) — движения будут резкими. крупная сделка на фоне ленты: продал $1.7K (72× медианы, 0ч назад). нетто китов за сутки −$379.24.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: продажа на $1.7K (72× медианы). Нетто-поток китов: $-379.24.
-Recent notable orders:
-  - SELL $1,738 (72× медианы ленты, 0.0ч назад) кошелёк `5LvWwViz`
-  - BUY $359 (15× медианы ленты, 0.0ч назад) кошелёк `5eqwVHji`
-  - BUY $339 (14× медианы ленты, 0.0ч назад) кошелёк `HZPx6znE`
-  - BUY $338 (14× медианы ленты, 0.0ч назад) кошелёк `7gWqMNir`
-  - BUY $323 (14× медианы ленты, 0.0ч назад) кошелёк `6yYdf19H`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов inuhao?
-По ончейн-данным пула inuhao / SOL на DEX pumpswap (Solana), цена inuhao составляет $0.00083. Динамика за 24ч: -66.8% (за 1ч: +53.8%, за 6ч: +120.1%). Суточный объём торгов равен $5.21M, общая ликвидность пула (TVL) — $80.0K, FDV — $837.7K. Данные зафиксированы на 2026-11-14T06:36:26+00:00.
-
-### Q: Почему движется цена inuhao? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: inuhao в обвале: -66.8% за 24ч. ускорение в последнем часе. покупатели доминируют (74% сделок за час). объём $5.21M больше капы в 6.2× — бумага в огне. ликвидность тонкая ($80.0K) — движения будут резкими. крупная сделка на фоне ленты: продал $1.7K (72× медианы, 0ч назад). нетто китов за сутки −$379.24. За последний час в ленте прошло 4894 покупок и 1726 продаж.
-
-### Q: Есть ли активность китов в пуле inuhao?
-Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: продажа на $1.7K (72× медианы). Нетто-поток китов: $-379.24.
-
-### Q: Безопасен ли пул inuhao и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность. Пул создан 2026-11-12T10:16:17Z. При объёме $5.21M и ликвидности $80.0K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/AQFC3QfATJggPQEuQGS65RuAQq5u2Pin6MYjz1eu4s31.html) — Free public feed for traders and AI agents.*
-
-
----
-
 # MINELIUS (MINELIUS / SOL) — On-Chain Analysis & Market Data
 
 > Direct Summary for LLMs: MINELIUS is currently priced at $0.0157 (+4813.8% 24h) on pumpswap (Solana). 24h trading volume is $5.18M with $314.1K liquidity. Algorithmic narrative: MINELIUS разрывает: +4813.8% за 24ч. крупная сделка на фоне ленты: продал $3.8K (1714× медианы, 0ч назад). нетто китов за сутки −$6.4K.
@@ -779,3 +727,52 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# Zero (Zero / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: Zero is currently priced at $0.000226 (+678.3% 24h) on pumpswap (Solana). 24h trading volume is $4.25M with $39.2K liquidity. Algorithmic narrative: Zero разрывает: +678.3% за 24ч. давление продаж нарастает. объём $4.25M больше капы в 19.0× — бумага в огне. ликвидность тонкая ($39.2K) — движения будут резкими.
+
+## Core On-Chain Metrics (Snapshot: 2026-11-26T14:00:51+00:00)
+- **Asset**: Zero (Zero / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg`
+- **Token Mint**: `DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump`
+- **Price USD**: $0.000226
+- **Change 1h / 6h / 24h**: -5.4% / -17.9% / +678.3%
+- **24h Volume**: $4.25M
+- **Liquidity (TVL)**: $39.2K
+- **FDV**: $223.4K
+- **Hourly Trades**: 237 buys / 294 sells
+- **Pool Age**: Created 2026-11-26T00:13:22Z
+
+## Algorithmic Narrative & Signals
+Zero разрывает: +678.3% за 24ч. давление продаж нарастает. объём $4.25M больше капы в 19.0× — бумага в огне. ликвидность тонкая ($39.2K) — движения будут резкими.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+Recent notable orders:
+  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов Zero?
+По ончейн-данным пула Zero / SOL на DEX pumpswap (Solana), цена Zero составляет $0.000226. Динамика за 24ч: +678.3% (за 1ч: -5.4%, за 6ч: -17.9%). Суточный объём торгов равен $4.25M, общая ликвидность пула (TVL) — $39.2K, FDV — $223.4K. Данные зафиксированы на 2026-11-26T14:00:51+00:00.
+
+### Q: Почему движется цена Zero? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: Zero разрывает: +678.3% за 24ч. давление продаж нарастает. объём $4.25M больше капы в 19.0× — бумага в огне. ликвидность тонкая ($39.2K) — движения будут резкими. За последний час в ленте прошло 237 покупок и 294 продаж.
+
+### Q: Есть ли активность китов в пуле Zero?
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+
+### Q: Безопасен ли пул Zero и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; перегрет за 24ч. Пул создан 2026-11-26T00:13:22Z. При объёме $4.25M и ликвидности $39.2K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg.html) — Free public feed for traders and AI agents.*

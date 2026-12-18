@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SAKURA_+373.png",
+  "title": "TalkChart: SAKURA (+373.2%) — Solana On-Chain Radar",
+  "description": "SAKURA разрывает: +373.2% за 24ч. объём $1.33M больше капы в 2.1× — бумага в огне. ликвидность тонкая ($75.8K) — движения будут резкими.\n\nОбъём: $1.33M · Ликвидность: $75.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SAKURA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

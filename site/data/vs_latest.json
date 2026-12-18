@@ -1,17 +1,17 @@
 {
-  "slug": "blanda-vs-noah",
+  "slug": "sakura-vs-ollie",
   "token1": {
-    "symbol": "Blanda",
-    "change_24h": 186.015,
-    "address": "8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u",
-    "volume": 1122303.27510109
+    "symbol": "SAKURA",
+    "change_24h": 373.217,
+    "address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+    "volume": 1327232.1740592
   },
   "token2": {
-    "symbol": "NOAH",
-    "change_24h": 184.058,
-    "address": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-    "volume": 933969.587640935
+    "symbol": "Ollie",
+    "change_24h": 174.368,
+    "address": "AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu",
+    "volume": 1927649.50194838
   },
-  "verdict": "По ончейн-метрикам TalkChart: Blanda опережает по ценовому импульсу (+186.0% против +184.1%). Кроме того, у NOAH более надёжная ликвидность ($154.1K против $26.7K). Кроме того, у Blanda объём превышает ликвидность в 42.0× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: NOAH.",
-  "updated_at": "2026-12-17 20:39 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SAKURA опережает по ценовому импульсу (+373.2% против +174.4%). Кроме того, у SAKURA существенно глубже пул ликвидности ($75.8K против $17.8K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: SAKURA.",
+  "updated_at": "2026-12-18 05:33 UTC"
 }
