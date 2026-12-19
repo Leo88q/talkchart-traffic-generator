@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/gitworth_-29.png",
+  "title": "TalkChart: gitworth (-29.0%) — Solana On-Chain Radar",
+  "description": "gitworth в обвале: -29.0% за 24ч. давление продаж нарастает. объём $607.8K больше капы в 38.9× — бумага в огне. ликвидность тонкая ($7.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $607.8K · Ликвидность: $7.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп gitworth (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

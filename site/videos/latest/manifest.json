@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-18T20:37:29+00:00",
+ "generated_at": "2026-12-19T05:25:05+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-18/CatFi.mp4",
+   "file": "videos/2026-12-19/CatFi.mp4",
    "latest_file": "videos/latest/CatFi.mp4",
    "symbol": "CatFi",
-   "chg_h24": 5889.713
+   "chg_h24": 4004.257
   },
   {
-   "file": "videos/2026-12-18/pixel.mp4",
+   "file": "videos/2026-12-19/EARTH.mp4",
+   "latest_file": "videos/latest/EARTH.mp4",
+   "symbol": "EARTH",
+   "chg_h24": 759.078
+  },
+  {
+   "file": "videos/2026-12-19/pixel.mp4",
    "latest_file": "videos/latest/pixel.mp4",
    "symbol": "pixel",
-   "chg_h24": 1722.991
-  },
-  {
-   "file": "videos/2026-12-18/BITCAT.mp4",
-   "latest_file": "videos/latest/BITCAT.mp4",
-   "symbol": "BITCAT",
-   "chg_h24": -93.068
+   "chg_h24": 622.537
   }
  ]
 }

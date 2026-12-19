@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/EARTH_+759.png",
+  "title": "TalkChart: EARTH (+759.1%) — Solana On-Chain Radar",
+  "description": "EARTH разрывает: +759.1% за 24ч. давление продаж нарастает. объём $1.28M больше капы в 10.2× — бумага в огне. ликвидность тонкая ($25.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.28M · Ликвидность: $25.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп EARTH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

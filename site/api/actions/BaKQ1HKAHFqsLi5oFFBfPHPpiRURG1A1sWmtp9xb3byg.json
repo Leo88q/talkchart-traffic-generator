@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/USFF_+143.png",
+  "title": "TalkChart: USFF (+143.1%) — Solana On-Chain Radar",
+  "description": "USFF разрывает: +143.1% за 24ч. покупатели доминируют (93% сделок за час). пулу 1 дн. — чистая рулетка.\n\nОбъём: $288.6K · Ликвидность: $1.44M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп USFF (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BaKQ1HKAHFqsLi5oFFBfPHPpiRURG1A1sWmtp9xb3byg"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "pool": {
+    "address": "BaKQ1HKAHFqsLi5oFFBfPHPpiRURG1A1sWmtp9xb3byg",
+    "name": "USFF / SOL",
+    "base_symbol": "USFF",
+    "base_name": "USFF",
+    "base_address": "aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump",
+    "dex": "pumpswap",
+    "price_usd": 0.489287753788669,
+    "created_at": "2026-12-17T22:53:50Z",
+    "fdv_usd": 489057463.067897,
+    "reserve_usd": 1437163.2946,
+    "volume_h24": 288620.303624235,
+    "change": {
+      "h1": 0.826,
+      "h6": 6.994,
+      "h24": 143.119
+    },
+    "tx_h1": {
+      "buys": 775,
+      "sells": 60
+    },
+    "first_seen": "2026-12-19T05:24:53+00:00",
+    "last_seen": "2026-12-19T05:24:53+00:00"
+  },
+  "narrative": "USFF разрывает: +143.1% за 24ч. покупатели доминируют (93% сделок за час). пулу 1 дн. — чистая рулетка.",
+  "flags": [
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-19T05:24:53Z"
+}
