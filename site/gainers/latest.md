@@ -1,6 +1,6 @@
 # Solana Top Gainers (24h) — 2026-12-19
 
-> Automated on-chain leaderboard from TalkChart. Updated 2026-12-19 14:18 UTC.
+> Automated on-chain leaderboard from TalkChart. Updated 2026-12-19 19:54 UTC.
 
 | # | Symbol | 24h Change | 24h Volume | On-Chain Narrative |
 |---|--------|------------|------------|-------------------|
@@ -13,4 +13,4 @@
 | 7 | [QNTS](https://leo88q.github.io/content-/site/pools/GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1.md) | +1163.0% | $1.68M | QNTS разрывает: +1163.0% за 24ч. ускорение в последнем часе |
 | 8 | [GTAVI](https://leo88q.github.io/content-/site/pools/2YP3Bw83YQHdnd9H2TqX77ZW6zVFqUjta9CHbBsvRJAJ.md) | +1023.7% | $2.21M | GTAVI разрывает: +1023.7% за 24ч. давление продаж нарастает |
 | 9 | [GTA](https://leo88q.github.io/content-/site/pools/7TiCdhJE5YHWgrAs8v1EXxxvAJy9eTbzVq97nFgqDhYt.md) | +986.6% | $1.41M | GTA разрывает: +986.6% за 24ч. ускорение в последнем часе |
-| 10 | [OpenIndex](https://leo88q.github.io/content-/site/pools/4X1SAtTgzqfyRDu237HxJLtSfTosMHe9EuXNPvRfFbjc.md) | +916.0% | $3.27M | OpenIndex разрывает: +916.0% за 24ч. давление продаж нарастает |
+| 10 | [RATTLE](https://leo88q.github.io/content-/site/pools/AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA.md) | +918.0% | $1.22M | RATTLE разрывает: +918.0% за 24ч. давление продаж нарастает |

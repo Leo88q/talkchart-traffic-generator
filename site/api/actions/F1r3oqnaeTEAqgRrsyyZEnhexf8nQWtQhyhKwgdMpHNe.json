@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CLANKER_+11.png",
+  "title": "TalkChart: CLANKER (+11.2%) — Solana On-Chain Radar",
+  "description": "CLANKER растёт на +11.2% за сутки. ускорение в последнем часе. ликвидность тонкая ($55.2K) — движения будут резкими. пулу 5 дн., история короткая.\n\nОбъём: $216.1K · Ликвидность: $55.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CLANKER (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

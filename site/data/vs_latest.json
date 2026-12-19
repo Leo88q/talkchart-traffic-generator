@@ -1,17 +1,17 @@
 {
-  "slug": "santa-vs-three",
+  "slug": "rattle-vs-santa",
   "token1": {
-    "symbol": "Santa",
-    "change_24h": 615.192,
-    "address": "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od",
-    "volume": 1802571.40887827
+    "symbol": "RATTLE",
+    "change_24h": 918.043,
+    "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+    "volume": 1222373.99808772
   },
   "token2": {
-    "symbol": "three",
-    "change_24h": 237.747,
-    "address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
-    "volume": 837598.603769284
+    "symbol": "Santa",
+    "change_24h": 434.804,
+    "address": "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od",
+    "volume": 2130845.61434603
   },
-  "verdict": "По ончейн-метрикам TalkChart: Santa опережает по ценовому импульсу (+615.2% против +237.7%). Кроме того, у three более надёжная ликвидность ($183.1K против $29.5K). Кроме того, у Santa объём превышает ликвидность в 61.0× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: three.",
-  "updated_at": "2026-12-19 14:19 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: RATTLE опережает по ценовому импульсу (+918.0% против +434.8%). Краткосрочный фаворит по совокупности факторов: RATTLE.",
+  "updated_at": "2026-12-19 19:55 UTC"
 }
