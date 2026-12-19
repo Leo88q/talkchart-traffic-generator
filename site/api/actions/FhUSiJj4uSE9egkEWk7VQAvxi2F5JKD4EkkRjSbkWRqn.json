@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/WHOSRIGHT_+301.png",
+  "title": "TalkChart: WHOSRIGHT (+300.6%) — Solana On-Chain Radar",
+  "description": "WHOSRIGHT разрывает: +300.6% за 24ч. давление продаж нарастает. объём $1.19M больше капы в 12.4× — бумага в огне. ликвидность тонкая ($20.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $500.97 (52× медианы, 1ч назад). нетто китов за сутки −$441.23.\n\nОбъём: $1.19M · Ликвидность: $20.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп WHOSRIGHT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

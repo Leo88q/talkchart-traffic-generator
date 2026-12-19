@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LAMPORT_+251.png",
+  "title": "TalkChart: LAMPORT (+250.7%) — Solana On-Chain Radar",
+  "description": "LAMPORT разрывает: +250.7% за 24ч. объём $475.6K больше капы в 2.2× — бумага в огне. ликвидность тонкая ($38.5K) — движения будут резкими. крупная сделка на фоне ленты: продал $1.1K (85× медианы, 0ч назад). нетто китов за сутки −$4.1K.\n\nОбъём: $475.6K · Ликвидность: $38.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LAMPORT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

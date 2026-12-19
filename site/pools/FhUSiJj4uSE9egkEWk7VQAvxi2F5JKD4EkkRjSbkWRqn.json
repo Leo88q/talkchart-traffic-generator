@@ -1,0 +1,60 @@
+{
+  "pool": {
+    "address": "FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn",
+    "name": "WHOSRIGHT / SOL",
+    "base_symbol": "WHOSRIGHT",
+    "base_name": "WHOSRIGHT",
+    "base_address": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
+    "dex": "pumpswap",
+    "price_usd": 9.618248640924458e-05,
+    "created_at": "2026-12-19T10:35:50Z",
+    "fdv_usd": 95761.27979,
+    "reserve_usd": 20916.7275,
+    "volume_h24": 1186955.20242463,
+    "change": {
+      "h1": -6.342,
+      "h6": -35.875,
+      "h24": 300.594
+    },
+    "tx_h1": {
+      "buys": 244,
+      "sells": 160
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 500.97,
+        "mult": 51.5,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "3NAC555j"
+      },
+      {
+        "kind": "buy",
+        "usd": 396.62,
+        "mult": 40.8,
+        "whale": false,
+        "hours_ago": 0.8,
+        "addr8": "9omRg1hQ"
+      },
+      {
+        "kind": "sell",
+        "usd": 336.88,
+        "mult": 34.7,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "EuXpajAb"
+      }
+    ],
+    "first_seen": "2026-12-19T23:10:15+00:00",
+    "last_seen": "2026-12-19T23:10:15+00:00"
+  },
+  "narrative": "WHOSRIGHT разрывает: +300.6% за 24ч. давление продаж нарастает. объём $1.19M больше капы в 12.4× — бумага в огне. ликвидность тонкая ($20.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $500.97 (52× медианы, 1ч назад). нетто китов за сутки −$441.23.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 3 (1 покупок, 2 продаж). Крупнейшая: продажа на $500.97 (52× медианы). Нетто-поток китов: $-441.23.",
+  "updated_at": "2026-12-19T23:10:15Z"
+}

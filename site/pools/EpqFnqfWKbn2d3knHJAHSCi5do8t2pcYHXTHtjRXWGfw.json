@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+    "name": "INSTAR / SOL",
+    "base_symbol": "INSTAR",
+    "base_name": "INSTAR",
+    "base_address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+    "dex": "pumpswap",
+    "price_usd": 0.0004201214996438051,
+    "created_at": "2026-12-19T18:47:45Z",
+    "fdv_usd": 419131.080046625,
+    "reserve_usd": 46755.5118,
+    "volume_h24": 2108844.30981141,
+    "change": {
+      "h1": -6.958,
+      "h6": 1714.821,
+      "h24": 1714.821
+    },
+    "tx_h1": {
+      "buys": 3578,
+      "sells": 2580
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 889.06,
+        "mult": 99.0,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "5Wya6wtW"
+      },
+      {
+        "kind": "buy",
+        "usd": 596.41,
+        "mult": 66.4,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "BShMWZFe"
+      },
+      {
+        "kind": "buy",
+        "usd": 596.37,
+        "mult": 66.4,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "BShMWZFe"
+      },
+      {
+        "kind": "buy",
+        "usd": 485.68,
+        "mult": 54.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "4nYcDca5"
+      },
+      {
+        "kind": "buy",
+        "usd": 435.92,
+        "mult": 48.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "2yDEStr5"
+      }
+    ],
+    "first_seen": "2026-12-19T23:10:15+00:00",
+    "last_seen": "2026-12-19T23:10:15+00:00"
+  },
+  "narrative": "INSTAR разрывает: +1714.8% за 24ч. объём $2.11M больше капы в 5.0× — бумага в огне. ликвидность тонкая ($46.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $889.06 (99× медианы, 0ч назад). нетто китов за сутки +$1.2K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: продажа на $889.06 (99× медианы). Нетто-поток китов: +$1.2K.",
+  "updated_at": "2026-12-19T23:10:15Z"
+}

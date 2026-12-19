@@ -1,17 +1,17 @@
 {
-  "slug": "rattle-vs-santa",
+  "slug": "instar-vs-rattle",
   "token1": {
-    "symbol": "RATTLE",
-    "change_24h": 918.043,
-    "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-    "volume": 1222373.99808772
+    "symbol": "INSTAR",
+    "change_24h": 1714.821,
+    "address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+    "volume": 2108844.30981141
   },
   "token2": {
-    "symbol": "Santa",
-    "change_24h": 434.804,
-    "address": "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od",
-    "volume": 2130845.61434603
+    "symbol": "RATTLE",
+    "change_24h": 817.906,
+    "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+    "volume": 1283758.00775333
   },
-  "verdict": "По ончейн-метрикам TalkChart: RATTLE опережает по ценовому импульсу (+918.0% против +434.8%). Краткосрочный фаворит по совокупности факторов: RATTLE.",
-  "updated_at": "2026-12-19 19:55 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: INSTAR опережает по ценовому импульсу (+1714.8% против +817.9%). Краткосрочный фаворит по совокупности факторов: INSTAR.",
+  "updated_at": "2026-12-19 23:10 UTC"
 }
