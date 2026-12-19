@@ -1,17 +1,17 @@
 {
-  "slug": "catfi-vs-earth",
+  "slug": "santa-vs-three",
   "token1": {
-    "symbol": "CatFi",
-    "change_24h": 4004.257,
-    "address": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
-    "volume": 2166210.60375611
+    "symbol": "Santa",
+    "change_24h": 615.192,
+    "address": "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od",
+    "volume": 1802571.40887827
   },
   "token2": {
-    "symbol": "EARTH",
-    "change_24h": 759.078,
-    "address": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa",
-    "volume": 1281207.63409813
+    "symbol": "three",
+    "change_24h": 237.747,
+    "address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+    "volume": 837598.603769284
   },
-  "verdict": "По ончейн-метрикам TalkChart: CatFi опережает по ценовому импульсу (+4004.3% против +759.1%). Краткосрочный фаворит по совокупности факторов: CatFi.",
-  "updated_at": "2026-12-19 05:25 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Santa опережает по ценовому импульсу (+615.2% против +237.7%). Кроме того, у three более надёжная ликвидность ($183.1K против $29.5K). Кроме того, у Santa объём превышает ликвидность в 61.0× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: three.",
+  "updated_at": "2026-12-19 14:19 UTC"
 }

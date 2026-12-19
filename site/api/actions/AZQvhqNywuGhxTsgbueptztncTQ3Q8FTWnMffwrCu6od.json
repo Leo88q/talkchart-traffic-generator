@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Santa_+615.png",
+  "title": "TalkChart: Santa (+615.2%) — Solana On-Chain Radar",
+  "description": "Santa разрывает: +615.2% за 24ч. ускорение в последнем часе. объём $1.80M больше капы в 10.8× — бумага в огне. ликвидность тонкая ($29.5K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.4K (228× медианы, 0ч назад). нетто китов за сутки −$94.99.\n\nОбъём: $1.80M · Ликвидность: $29.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Santa (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

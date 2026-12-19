@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-19
-1. CatFi +4004.3% — CatFi разрывает: +4004.3% за 24ч. продают в рынок (66% сделок за час)
-2. EARTH +759.1% — EARTH разрывает: +759.1% за 24ч. давление продаж нарастает
-3. pixel +622.5% — pixel разрывает: +622.5% за 24ч. ускорение в последнем часе
-4. USFF +143.1% — USFF разрывает: +143.1% за 24ч. покупатели доминируют (93% сделок за час)
-5. CHEPE +86.6% — CHEPE разрывает: +86.6% за 24ч. объём $610.0K больше капы в 14.2× — бумага в огне
+1. Santa +615.2% — Santa разрывает: +615.2% за 24ч. ускорение в последнем часе
+2. three +237.7% — three разрывает: +237.7% за 24ч. ускорение в последнем часе
+3. gitworth -92.5% — gitworth в обвале: -92.5% за 24ч. давление продаж нарастает
+4. USFF +78.7% — USFF разрывает: +78.7% за 24ч. ускорение в последнем часе
+5. EARTH -73.8% — EARTH в обвале: -73.8% за 24ч. ускорение в последнем часе
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

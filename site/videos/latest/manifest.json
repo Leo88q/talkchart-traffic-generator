@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-19T05:25:05+00:00",
+ "generated_at": "2026-12-19T14:19:05+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-19/CatFi.mp4",
-   "latest_file": "videos/latest/CatFi.mp4",
-   "symbol": "CatFi",
-   "chg_h24": 4004.257
+   "file": "videos/2026-12-19/Santa.mp4",
+   "latest_file": "videos/latest/Santa.mp4",
+   "symbol": "Santa",
+   "chg_h24": 615.192
   },
   {
-   "file": "videos/2026-12-19/EARTH.mp4",
-   "latest_file": "videos/latest/EARTH.mp4",
-   "symbol": "EARTH",
-   "chg_h24": 759.078
+   "file": "videos/2026-12-19/three.mp4",
+   "latest_file": "videos/latest/three.mp4",
+   "symbol": "three",
+   "chg_h24": 237.747
   },
   {
-   "file": "videos/2026-12-19/pixel.mp4",
-   "latest_file": "videos/latest/pixel.mp4",
-   "symbol": "pixel",
-   "chg_h24": 622.537
+   "file": "videos/2026-12-19/gitworth.mp4",
+   "latest_file": "videos/latest/gitworth.mp4",
+   "symbol": "gitworth",
+   "chg_h24": -92.457
   }
  ]
 }
