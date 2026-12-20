@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-20
-1. INSTAR +3398.5% — INSTAR разрывает: +3398.5% за 24ч. объём $4.10M больше капы в 5.1× — бумага в огне
-2. LAMPORT +1024.7% — LAMPORT разрывает: +1024.7% за 24ч. объём $1.81M больше капы в 2.0× — бумага в огне
-3. PEPEMAS +635.5% — PEPEMAS разрывает: +635.5% за 24ч. ускорение в последнем часе
-4. OSTR +481.2% — OSTR разрывает: +481.2% за 24ч. объём $1.43M больше капы в 9.5× — бумага в огне
-5. NIKUMARU +95.5% — NIKUMARU разрывает: +95.5% за 24ч. давление продаж нарастает
+1. PEPEMAS +432.5% — PEPEMAS разрывает: +432.5% за 24ч. ликвидность тонкая ($51.9K) — движения будут резкими
+2. KIN3TIQ +399.9% — KIN3TIQ разрывает: +399.9% за 24ч. объём $663.6K больше капы в 5.3× — бумага в огне
+3. OSTR +399.0% — OSTR разрывает: +399.0% за 24ч. давление продаж нарастает
+4. LAMPORT +259.5% — LAMPORT разрывает: +259.5% за 24ч. объём $1.97M больше капы в 2.2× — бумага в огне
+5. INSTAR +194.5% — INSTAR разрывает: +194.5% за 24ч. объём $3.73M больше капы в 4.1× — бумага в огне
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
+    "name": "KIN3TIQ / SOL",
+    "base_symbol": "KIN3TIQ",
+    "base_name": "KIN3TIQ",
+    "base_address": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+    "dex": "raydium",
+    "price_usd": 0.00012923894919420357,
+    "created_at": "2026-12-20T13:51:53Z",
+    "fdv_usd": 125127.76860865,
+    "reserve_usd": 23192.6286,
+    "volume_h24": 663586.307920718,
+    "change": {
+      "h1": -1.511,
+      "h6": 11.183,
+      "h24": 399.903
+    },
+    "tx_h1": {
+      "buys": 750,
+      "sells": 547
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 617.59,
+        "mult": 54.4,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "FHpcNSe6"
+      },
+      {
+        "kind": "sell",
+        "usd": 430.25,
+        "mult": 37.9,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "BupRcX9b"
+      },
+      {
+        "kind": "sell",
+        "usd": 412.87,
+        "mult": 36.4,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "DMnzr8DD"
+      },
+      {
+        "kind": "sell",
+        "usd": 410.96,
+        "mult": 36.2,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "3TZu3FJR"
+      },
+      {
+        "kind": "sell",
+        "usd": 410.9,
+        "mult": 36.2,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "78TmDnrK"
+      }
+    ],
+    "first_seen": "2026-12-20T20:12:03+00:00",
+    "last_seen": "2026-12-20T20:12:03+00:00"
+  },
+  "narrative": "KIN3TIQ разрывает: +399.9% за 24ч. объём $663.6K больше капы в 5.3× — бумага в огне. ликвидность тонкая ($23.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $617.59 (54× медианы, 0ч назад). нетто китов за сутки −$1.0K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: покупка на $617.59 (54× медианы). Нетто-поток китов: $-1.0K.",
+  "updated_at": "2026-12-20T20:12:03Z"
+}
