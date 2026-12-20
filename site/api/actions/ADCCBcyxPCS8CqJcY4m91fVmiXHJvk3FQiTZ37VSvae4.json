@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PEPEMAS_+609.png",
+  "title": "TalkChart: PEPEMAS (+608.7%) — Solana On-Chain Radar",
+  "description": "PEPEMAS разрывает: +608.7% за 24ч. ликвидность тонкая ($31.9K) — движения будут резкими. пулу 2 дн. — чистая рулетка.\n\nОбъём: $266.6K · Ликвидность: $31.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PEPEMAS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

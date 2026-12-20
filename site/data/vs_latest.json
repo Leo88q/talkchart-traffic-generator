@@ -1,17 +1,17 @@
 {
-  "slug": "instar-vs-rattle",
+  "slug": "rattle-vs-instar",
   "token1": {
-    "symbol": "INSTAR",
-    "change_24h": 1714.821,
-    "address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
-    "volume": 2108844.30981141
+    "symbol": "RATTLE",
+    "change_24h": 4702.017,
+    "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+    "volume": 1478773.25338922
   },
   "token2": {
-    "symbol": "RATTLE",
-    "change_24h": 817.906,
-    "address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-    "volume": 1283758.00775333
+    "symbol": "INSTAR",
+    "change_24h": 3911.459,
+    "address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+    "volume": 3449641.23667087
   },
-  "verdict": "По ончейн-метрикам TalkChart: INSTAR опережает по ценовому импульсу (+1714.8% против +817.9%). Краткосрочный фаворит по совокупности факторов: INSTAR.",
-  "updated_at": "2026-12-19 23:10 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: RATTLE опережает по ценовому импульсу (+4702.0% против +3911.5%). Кроме того, у INSTAR более надёжная ликвидность ($75.3K против $33.4K). Краткосрочный фаворит по совокупности факторов: RATTLE.",
+  "updated_at": "2026-12-20 05:14 UTC"
 }
