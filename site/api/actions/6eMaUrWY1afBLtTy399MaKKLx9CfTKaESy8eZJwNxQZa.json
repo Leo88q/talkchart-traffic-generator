@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/NIKUMARU_+95.png",
+  "title": "TalkChart: NIKUMARU (+95.5%) — Solana On-Chain Radar",
+  "description": "NIKUMARU разрывает: +95.5% за 24ч. давление продаж нарастает. объём $208.6K больше капы в 5.3× — бумага в огне. ликвидность тонкая ($12.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $579.99 (33× медианы, 3ч назад). нетто китов за сутки +$1.4K.\n\nОбъём: $208.6K · Ликвидность: $12.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп NIKUMARU (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6eMaUrWY1afBLtTy399MaKKLx9CfTKaESy8eZJwNxQZa"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

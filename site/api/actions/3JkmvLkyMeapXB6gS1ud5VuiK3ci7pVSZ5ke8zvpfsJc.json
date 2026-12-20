@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/OSTR_+481.png",
+  "title": "TalkChart: OSTR (+481.2%) — Solana On-Chain Radar",
+  "description": "OSTR разрывает: +481.2% за 24ч. объём $1.43M больше капы в 9.5× — бумага в огне. ликвидность тонкая ($27.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.43M · Ликвидность: $27.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп OSTR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

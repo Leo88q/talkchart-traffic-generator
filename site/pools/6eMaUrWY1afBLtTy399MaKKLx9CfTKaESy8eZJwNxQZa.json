@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "6eMaUrWY1afBLtTy399MaKKLx9CfTKaESy8eZJwNxQZa",
+    "name": "NIKUMARU / SOL",
+    "base_symbol": "NIKUMARU",
+    "base_name": "NIKUMARU",
+    "base_address": "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump",
+    "dex": "pumpswap",
+    "price_usd": 4.069755840980284e-05,
+    "created_at": "2026-12-20T02:17:43Z",
+    "fdv_usd": 39317.3312321154,
+    "reserve_usd": 12561.2115,
+    "volume_h24": 208601.234839766,
+    "change": {
+      "h1": -5.993,
+      "h6": -18.551,
+      "h24": 95.482
+    },
+    "tx_h1": {
+      "buys": 30,
+      "sells": 24
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 579.99,
+        "mult": 32.6,
+        "whale": false,
+        "hours_ago": 2.6,
+        "addr8": "6yfGA1tP"
+      },
+      {
+        "kind": "buy",
+        "usd": 472.12,
+        "mult": 26.5,
+        "whale": false,
+        "hours_ago": 1.8,
+        "addr8": "H5uFMfFq"
+      },
+      {
+        "kind": "buy",
+        "usd": 324.87,
+        "mult": 18.2,
+        "whale": false,
+        "hours_ago": 2.1,
+        "addr8": "9But3XRa"
+      },
+      {
+        "kind": "buy",
+        "usd": 323.25,
+        "mult": 18.2,
+        "whale": false,
+        "hours_ago": 2.4,
+        "addr8": "DsUKTchb"
+      },
+      {
+        "kind": "sell",
+        "usd": 282.83,
+        "mult": 15.9,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "Dke2ajF1"
+      }
+    ],
+    "first_seen": "2026-12-20T14:39:05+00:00",
+    "last_seen": "2026-12-20T14:39:05+00:00"
+  },
+  "narrative": "NIKUMARU разрывает: +95.5% за 24ч. давление продаж нарастает. объём $208.6K больше капы в 5.3× — бумага в огне. ликвидность тонкая ($12.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $579.99 (33× медианы, 3ч назад). нетто китов за сутки +$1.4K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $579.99 (33× медианы). Нетто-поток китов: +$1.4K.",
+  "updated_at": "2026-12-20T14:39:05Z"
+}
