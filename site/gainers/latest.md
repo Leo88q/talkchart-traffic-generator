@@ -1,6 +1,6 @@
 # Solana Top Gainers (24h) — 2026-12-20
 
-> Automated on-chain leaderboard from TalkChart. Updated 2026-12-20 20:12 UTC.
+> Automated on-chain leaderboard from TalkChart. Updated 2026-12-20 23:41 UTC.
 
 | # | Symbol | 24h Change | 24h Volume | On-Chain Narrative |
 |---|--------|------------|------------|-------------------|

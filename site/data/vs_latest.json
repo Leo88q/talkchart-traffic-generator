@@ -2,16 +2,16 @@
   "slug": "pepemas-vs-kin3tiq",
   "token1": {
     "symbol": "PEPEMAS",
-    "change_24h": 432.496,
+    "change_24h": 318.018,
     "address": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
-    "volume": 853926.243363033
+    "volume": 884146.146701063
   },
   "token2": {
     "symbol": "KIN3TIQ",
-    "change_24h": 399.903,
+    "change_24h": 219.327,
     "address": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
-    "volume": 663586.307920718
+    "volume": 751137.364564072
   },
-  "verdict": "По ончейн-метрикам TalkChart: PEPEMAS опережает по ценовому импульсу (+432.5% против +399.9%). Кроме того, у PEPEMAS существенно глубже пул ликвидности ($51.9K против $23.2K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: PEPEMAS.",
-  "updated_at": "2026-12-20 20:12 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: PEPEMAS опережает по ценовому импульсу (+318.0% против +219.3%). Кроме того, у PEPEMAS существенно глубже пул ликвидности ($50.7K против $19.5K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: PEPEMAS.",
+  "updated_at": "2026-12-20 23:42 UTC"
 }
