@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-21
-1. FROGBOY +420.1% — FROGBOY разрывает: +420.1% за 24ч. объём $2.24M больше капы в 18.5× — бумага в огне
-2. SANTAMOUSE +281.4% — SANTAMOUSE разрывает: +281.4% за 24ч. давление продаж нарастает
-3. PEPEMAS -80.1% — PEPEMAS в обвале: -80.1% за 24ч. объём $999.1K больше капы в 22.1× — бумага в огне
-4. LAMPORT -56.5% — LAMPORT в обвале: -56.5% за 24ч. объём $1.29M больше капы в 1.8× — бумага в огне
-5. RATTLE -42.1% — RATTLE в обвале: -42.1% за 24ч. ускорение в последнем часе
+1. Cheese +4955.3% — Cheese разрывает: +4955.3% за 24ч. объём $2.44M больше капы в 2.0× — бумага в огне
+2. SOLC +3969.5% — SOLC разрывает: +3969.5% за 24ч. ускорение в последнем часе
+3. MIRIN +390.4% — MIRIN разрывает: +390.4% за 24ч. ускорение в последнем часе
+4. SPEPE +217.9% — SPEPE разрывает: +217.9% за 24ч. давление продаж нарастает
+5. FROGBOY +211.6% — FROGBOY разрывает: +211.6% за 24ч. давление продаж нарастает
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

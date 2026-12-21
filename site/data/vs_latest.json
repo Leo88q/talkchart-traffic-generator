@@ -1,17 +1,17 @@
 {
-  "slug": "frogboy-vs-santamouse",
+  "slug": "cheese-vs-solc",
   "token1": {
-    "symbol": "FROGBOY",
-    "change_24h": 420.087,
-    "address": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
-    "volume": 2239681.88604793
+    "symbol": "Cheese",
+    "change_24h": 4955.268,
+    "address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+    "volume": 2439470.54887356
   },
   "token2": {
-    "symbol": "SANTAMOUSE",
-    "change_24h": 281.39,
-    "address": "CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH",
-    "volume": 721077.552716436
+    "symbol": "SOLC",
+    "change_24h": 3969.467,
+    "address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+    "volume": 3679441.26409559
   },
-  "verdict": "По ончейн-метрикам TalkChart: FROGBOY опережает по ценовому импульсу (+420.1% против +281.4%). Краткосрочный фаворит по совокупности факторов: FROGBOY.",
-  "updated_at": "2026-12-21 05:51 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Cheese опережает по ценовому импульсу (+4955.3% против +3969.5%). Краткосрочный фаворит по совокупности факторов: Cheese.",
+  "updated_at": "2026-12-21 18:00 UTC"
 }

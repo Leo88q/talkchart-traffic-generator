@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SPEPE_+218.png",
+  "title": "TalkChart: SPEPE (+217.9%) — Solana On-Chain Radar",
+  "description": "SPEPE разрывает: +217.9% за 24ч. давление продаж нарастает. покупатели доминируют (79% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $2.11M больше капы в 7.4× — бумага в огне. ликвидность тонкая ($36.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $2.11M · Ликвидность: $36.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SPEPE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8NN5gZTdtkvkqJPaUpa6m1qSo561iR1pErkyE9GuxTbV"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

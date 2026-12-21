@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SLOP_+192.png",
+  "title": "TalkChart: SLOP (+192.5%) — Solana On-Chain Radar",
+  "description": "SLOP разрывает: +192.5% за 24ч. давление продаж нарастает. объём $752.1K больше капы в 10.9× — бумага в огне. ликвидность тонкая ($17.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $752.1K · Ликвидность: $17.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SLOP (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=CMTGTyBMsny6sxCXsSFmXsL2v4E591xPZRND9uvmXcAu"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
