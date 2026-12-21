@@ -1,17 +1,17 @@
 {
-  "slug": "pepemas-vs-kin3tiq",
+  "slug": "frogboy-vs-santamouse",
   "token1": {
-    "symbol": "PEPEMAS",
-    "change_24h": 318.018,
-    "address": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
-    "volume": 884146.146701063
+    "symbol": "FROGBOY",
+    "change_24h": 420.087,
+    "address": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
+    "volume": 2239681.88604793
   },
   "token2": {
-    "symbol": "KIN3TIQ",
-    "change_24h": 219.327,
-    "address": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
-    "volume": 751137.364564072
+    "symbol": "SANTAMOUSE",
+    "change_24h": 281.39,
+    "address": "CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH",
+    "volume": 721077.552716436
   },
-  "verdict": "По ончейн-метрикам TalkChart: PEPEMAS опережает по ценовому импульсу (+318.0% против +219.3%). Кроме того, у PEPEMAS существенно глубже пул ликвидности ($50.7K против $19.5K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: PEPEMAS.",
-  "updated_at": "2026-12-20 23:42 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: FROGBOY опережает по ценовому импульсу (+420.1% против +281.4%). Краткосрочный фаворит по совокупности факторов: FROGBOY.",
+  "updated_at": "2026-12-21 05:51 UTC"
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FROGBOY_+420.png",
+  "title": "TalkChart: FROGBOY (+420.1%) — Solana On-Chain Radar",
+  "description": "FROGBOY разрывает: +420.1% за 24ч. объём $2.24M больше капы в 18.5× — бумага в огне. ликвидность тонкая ($24.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $457.01 (68× медианы, 0ч назад). нетто китов за сутки −$750.21.\n\nОбъём: $2.24M · Ликвидность: $24.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FROGBOY (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-20T23:42:03+00:00",
+ "generated_at": "2026-12-21T05:51:40+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-20/PEPEMAS.mp4",
+   "file": "videos/2026-12-21/FROGBOY.mp4",
+   "latest_file": "videos/latest/FROGBOY.mp4",
+   "symbol": "FROGBOY",
+   "chg_h24": 420.087
+  },
+  {
+   "file": "videos/2026-12-21/SANTAMOUSE.mp4",
+   "latest_file": "videos/latest/SANTAMOUSE.mp4",
+   "symbol": "SANTAMOUSE",
+   "chg_h24": 281.39
+  },
+  {
+   "file": "videos/2026-12-21/PEPEMAS.mp4",
    "latest_file": "videos/latest/PEPEMAS.mp4",
    "symbol": "PEPEMAS",
-   "chg_h24": 318.018
-  },
-  {
-   "file": "videos/2026-12-20/KIN3TIQ.mp4",
-   "latest_file": "videos/latest/KIN3TIQ.mp4",
-   "symbol": "KIN3TIQ",
-   "chg_h24": 219.327
-  },
-  {
-   "file": "videos/2026-12-20/LAMPORT.mp4",
-   "latest_file": "videos/latest/LAMPORT.mp4",
-   "symbol": "LAMPORT",
-   "chg_h24": 158.345
+   "chg_h24": -80.148
   }
  ]
 }
