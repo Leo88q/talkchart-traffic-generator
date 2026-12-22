@@ -1,17 +1,17 @@
 {
-  "slug": "cheese-vs-solc",
+  "slug": "solc-vs-zol",
   "token1": {
-    "symbol": "Cheese",
-    "change_24h": 4955.268,
-    "address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-    "volume": 2439470.54887356
+    "symbol": "SOLC",
+    "change_24h": 3280.871,
+    "address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+    "volume": 13135823.4753599
   },
   "token2": {
-    "symbol": "SOLC",
-    "change_24h": 3969.467,
-    "address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-    "volume": 3679441.26409559
+    "symbol": "ZOL",
+    "change_24h": 944.595,
+    "address": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
+    "volume": 1010332.71398238
   },
-  "verdict": "По ончейн-метрикам TalkChart: Cheese опережает по ценовому импульсу (+4955.3% против +3969.5%). Краткосрочный фаворит по совокупности факторов: Cheese.",
-  "updated_at": "2026-12-21 18:00 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SOLC опережает по ценовому импульсу (+3280.9% против +944.6%). Кроме того, у SOLC существенно глубже пул ликвидности ($115.3K против $21.4K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: SOLC.",
+  "updated_at": "2026-12-22 02:14 UTC"
 }

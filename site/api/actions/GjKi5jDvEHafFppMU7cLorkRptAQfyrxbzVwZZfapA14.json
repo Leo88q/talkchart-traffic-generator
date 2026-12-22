@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PEARL_+4.png",
+  "title": "TalkChart: PEARL (+4.0%) — Solana On-Chain Radar",
+  "description": "PEARL в боковике: +4.0% за сутки. давление продаж нарастает. покупатели доминируют (66% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. ликвидность тонкая ($46.2K) — движения будут резкими.\n\nОбъём: $597.1K · Ликвидность: $46.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PEARL (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

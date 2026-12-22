@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/testicle_+91.png",
+  "title": "TalkChart: testicle (+90.6%) — Solana On-Chain Radar",
+  "description": "testicle разрывает: +90.6% за 24ч. ускорение в последнем часе. продают в рынок (77% сделок за час). суточный памп остывает. ликвидность тонкая ($153.2K) — движения будут резкими. крупная сделка на фоне ленты: купил $924.32 (479× медианы, 0ч назад). нетто китов за сутки +$1.6K.\n\nОбъём: $291.3K · Ликвидность: $153.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп testicle (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=E616WShkSjxnyToCExYLhNWxyYraFqs1RTQz1gZ9ZDUk"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
