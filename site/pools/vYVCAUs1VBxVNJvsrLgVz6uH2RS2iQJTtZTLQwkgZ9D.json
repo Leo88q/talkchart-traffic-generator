@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+    "name": "Pilly / PUMP",
+    "base_symbol": "Pilly",
+    "base_name": "Pilly",
+    "base_address": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+    "dex": "pumpswap",
+    "price_usd": 0.0008894892911129528,
+    "created_at": "2026-12-21T23:56:47Z",
+    "fdv_usd": 857351.422138104,
+    "reserve_usd": 98094.2186,
+    "volume_h24": 6070718.17895512,
+    "change": {
+      "h1": 17.097,
+      "h6": -3.814,
+      "h24": 1914.287
+    },
+    "tx_h1": {
+      "buys": 738,
+      "sells": 647
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 620.06,
+        "mult": 60.6,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "9f6sJjYY"
+      },
+      {
+        "kind": "buy",
+        "usd": 511.83,
+        "mult": 50.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "7iVCXQn4"
+      },
+      {
+        "kind": "sell",
+        "usd": 502.33,
+        "mult": 49.1,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "ErNbU3XC"
+      },
+      {
+        "kind": "buy",
+        "usd": 353.67,
+        "mult": 34.6,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "87Ure3zx"
+      },
+      {
+        "kind": "sell",
+        "usd": 330.52,
+        "mult": 32.3,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "3vKC1m1C"
+      }
+    ],
+    "first_seen": "2026-12-22T11:45:50+00:00",
+    "last_seen": "2026-12-22T11:45:50+00:00"
+  },
+  "narrative": "Pilly разрывает: +1914.3% за 24ч. объём $6.07M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($98.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $620.06 (61× медианы, 0ч назад). нетто китов за сутки −$587.41.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $620.06 (61× медианы). Нетто-поток китов: $-587.41.",
+  "updated_at": "2026-12-22T11:45:50Z"
+}

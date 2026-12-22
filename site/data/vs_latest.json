@@ -1,17 +1,17 @@
 {
-  "slug": "solc-vs-zol",
+  "slug": "pilly-vs-zol",
   "token1": {
-    "symbol": "SOLC",
-    "change_24h": 3280.871,
-    "address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-    "volume": 13135823.4753599
+    "symbol": "Pilly",
+    "change_24h": 1914.287,
+    "address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+    "volume": 6070718.17895512
   },
   "token2": {
     "symbol": "ZOL",
-    "change_24h": 944.595,
+    "change_24h": 581.9,
     "address": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
-    "volume": 1010332.71398238
+    "volume": 1078885.20972957
   },
-  "verdict": "По ончейн-метрикам TalkChart: SOLC опережает по ценовому импульсу (+3280.9% против +944.6%). Кроме того, у SOLC существенно глубже пул ликвидности ($115.3K против $21.4K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: SOLC.",
-  "updated_at": "2026-12-22 02:14 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Pilly опережает по ценовому импульсу (+1914.3% против +581.9%). Кроме того, у Pilly существенно глубже пул ликвидности ($98.1K против $18.0K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: Pilly.",
+  "updated_at": "2026-12-22 11:46 UTC"
 }

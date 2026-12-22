@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-22
-1. SOLC +3280.9% — SOLC разрывает: +3280.9% за 24ч. ускорение в последнем часе
-2. ZOL +944.6% — ZOL разрывает: +944.6% за 24ч. покупатели доминируют (65% сделок за час)
-3. Cheese +185.6% — Cheese разрывает: +185.6% за 24ч. объём $2.72M больше капы в 3.3× — бумага в огне
-4. CLANKER +99.8% — CLANKER разрывает: +99.8% за 24ч. ликвидность тонкая ($68.3K) — движения будут резкими
-5. testicle +90.6% — testicle разрывает: +90.6% за 24ч. ускорение в последнем часе
+1. Pilly +1914.3% — Pilly разрывает: +1914.3% за 24ч. объём $6.07M больше капы в 7.1× — бумага в огне
+2. ZOL +581.9% — ZOL разрывает: +581.9% за 24ч. ускорение в последнем часе
+3. OBLIT +575.8% — OBLIT разрывает: +575.8% за 24ч. объём $1.86M больше капы в 11.3× — бумага в огне
+4. SOLC +288.3% — SOLC разрывает: +288.3% за 24ч. ускорение в последнем часе
+5. FROGBOY -88.4% — FROGBOY в обвале: -88.4% за 24ч. давление продаж нарастает
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

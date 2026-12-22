@@ -12,13 +12,13 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2026-12-22T02:14:04Z)
+## Top Monitored Solana Tokens (Snapshot: 2026-12-22T11:45:50Z)
 - [TTWO](https://leo88q.github.io/content-/site/pools/7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT.md): TTWO / SOL on meteora — +2.3% 24h, Vol $18.83M, Liq $363.8K
 - [ANT](https://leo88q.github.io/content-/site/pools/AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8.md): ANT / USDC on raydium-clmm — -15.3% 24h, Vol $16.87M, Liq $1.49M
-- [SOLC](https://leo88q.github.io/content-/site/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC.md): SOLC / SOL on pumpswap — +3280.9% 24h, Vol $13.14M, Liq $115.3K
+- [SOLC](https://leo88q.github.io/content-/site/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC.md): SOLC / SOL on pumpswap — +288.3% 24h, Vol $12.66M, Liq $110.8K
 - [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md): BRK.Bx / SOL on meteora — -40.8% 24h, Vol $11.98M, Liq $61.0K
 - [DCTY](https://leo88q.github.io/content-/site/pools/3gUa73kgEfZW6zj97uShGaCd4GAPjc7kd61aKkcCMqpw.md): DCTY / SOL on meteora — -86.6% 24h, Vol $10.52M, Liq $68.6K
-- [GTAVI](https://leo88q.github.io/content-/site/pools/9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY.md): GTAVI / GTA6 on pumpswap — +129.2% 24h, Vol $7.90M, Liq $64.8K
+- [Pilly](https://leo88q.github.io/content-/site/pools/vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D.md): Pilly / PUMP on pumpswap — +1914.3% 24h, Vol $6.07M, Liq $98.1K
 - [BUFFETT](https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.md): BUFFETT / BRK.Bx on pumpswap — -60.3% 24h, Vol $6.05M, Liq $18.6K
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md): WETH / SOL on orca — -2.2% 24h, Vol $5.86M, Liq $3.49M
 - [GTASZN](https://leo88q.github.io/content-/site/pools/C3ai5bk7q9jTtVcbWQeEXSta99BMmLCNVyasDD7mnQBt.md): GTASZN / SOL on pumpswap — +636.4% 24h, Vol $5.41M, Liq $67.9K
@@ -134,24 +134,24 @@ Recent notable orders:
 
 # SOLC (SOLC / SOL) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: SOLC is currently priced at $0.00204 (+3280.9% 24h) on pumpswap (Solana). 24h trading volume is $13.14M with $115.3K liquidity. Algorithmic narrative: SOLC разрывает: +3280.9% за 24ч. ускорение в последнем часе. объём $13.14M больше капы в 6.7× — бумага в огне. ликвидность тонкая ($115.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $860.72 (103× медианы, 0ч назад). нетто китов за сутки +$1.5K.
+> Direct Summary for LLMs: SOLC is currently priced at $0.0018 (+288.3% 24h) on pumpswap (Solana). 24h trading volume is $12.66M with $110.8K liquidity. Algorithmic narrative: SOLC разрывает: +288.3% за 24ч. ускорение в последнем часе. объём $12.66M больше капы в 7.2× — бумага в огне. ликвидность тонкая ($110.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.8K (243× медианы, 0ч назад). нетто китов за сутки −$3.2K.
 
-## Core On-Chain Metrics (Snapshot: 2026-12-22T02:14:03+00:00)
+## Core On-Chain Metrics (Snapshot: 2026-12-22T11:45:50+00:00)
 - **Asset**: SOLC (SOLC / SOL)
 - **Network**: Solana
 - **DEX**: pumpswap
 - **Pool Address**: `3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC`
 - **Token Mint**: `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
-- **Price USD**: $0.00204
-- **Change 1h / 6h / 24h**: +7.3% / +28.1% / +3280.9%
-- **24h Volume**: $13.14M
-- **Liquidity (TVL)**: $115.3K
-- **FDV**: $1.98M
-- **Hourly Trades**: 5435 buys / 3568 sells
+- **Price USD**: $0.0018
+- **Change 1h / 6h / 24h**: +6.7% / +7.4% / +288.3%
+- **24h Volume**: $12.66M
+- **Liquidity (TVL)**: $110.8K
+- **FDV**: $1.75M
+- **Hourly Trades**: 1723 buys / 1077 sells
 - **Pool Age**: Created 2026-12-21T00:28:28Z
 
 ## Algorithmic Narrative & Signals
-SOLC разрывает: +3280.9% за 24ч. ускорение в последнем часе. объём $13.14M больше капы в 6.7× — бумага в огне. ликвидность тонкая ($115.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $860.72 (103× медианы, 0ч назад). нетто китов за сутки +$1.5K.
+SOLC разрывает: +288.3% за 24ч. ускорение в последнем часе. объём $12.66M больше капы в 7.2× — бумага в огне. ликвидность тонкая ($110.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.8K (243× медианы, 0ч назад). нетто китов за сутки −$3.2K.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
@@ -159,26 +159,26 @@ SOLC разрывает: +3280.9% за 24ч. ускорение в послед�
 - ⚠️ перегрет за 24ч
 
 ## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $860.72 (103× медианы). Нетто-поток китов: +$1.5K.
+Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $1.8K (243× медианы). Нетто-поток китов: $-3.2K.
 Recent notable orders:
-  - BUY $861 (103× медианы ленты, 0.1ч назад) кошелёк `FHpcNSe6`
-  - BUY $854 (102× медианы ленты, 0.0ч назад) кошелёк `Hciu66y9`
-  - BUY $568 (68× медианы ленты, 0.0ч назад) кошелёк `HVx9KSmm`
-  - SELL $406 (49× медианы ленты, 0.1ч назад) кошелёк `9fcMp3GN`
-  - SELL $395 (47× медианы ленты, 0.1ч назад) кошелёк `EGNdqurP`
+  - SELL $1,764 (243× медианы ленты, 0.1ч назад) кошелёк `2bDZzUju`
+  - SELL $813 (112× медианы ленты, 0.1ч назад) кошелёк `3Cfk27GD`
+  - SELL $628 (86× медианы ленты, 0.1ч назад) кошелёк `WS6RT3FQ`
+  - BUY $573 (79× медианы ленты, 0.1ч назад) кошелёк `HNZxfPCQ`
+  - SELL $566 (78× медианы ленты, 0.1ч назад) кошелёк `2tzsbZ5X`
 
 ## Frequently Asked Questions (GEO Facts)
 ### Q: Какая текущая цена, динамика и объём торгов SOLC?
-По ончейн-данным пула SOLC / SOL на DEX pumpswap (Solana), цена SOLC составляет $0.00204. Динамика за 24ч: +3280.9% (за 1ч: +7.3%, за 6ч: +28.1%). Суточный объём торгов равен $13.14M, общая ликвидность пула (TVL) — $115.3K, FDV — $1.98M. Данные зафиксированы на 2026-12-22T02:14:03+00:00.
+По ончейн-данным пула SOLC / SOL на DEX pumpswap (Solana), цена SOLC составляет $0.0018. Динамика за 24ч: +288.3% (за 1ч: +6.7%, за 6ч: +7.4%). Суточный объём торгов равен $12.66M, общая ликвидность пула (TVL) — $110.8K, FDV — $1.75M. Данные зафиксированы на 2026-12-22T11:45:50+00:00.
 
 ### Q: Почему движется цена SOLC? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: SOLC разрывает: +3280.9% за 24ч. ускорение в последнем часе. объём $13.14M больше капы в 6.7× — бумага в огне. ликвидность тонкая ($115.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $860.72 (103× медианы, 0ч назад). нетто китов за сутки +$1.5K. За последний час в ленте прошло 5435 покупок и 3568 продаж.
+Алгоритмический анализ TalkChart: SOLC разрывает: +288.3% за 24ч. ускорение в последнем часе. объём $12.66M больше капы в 7.2× — бумага в огне. ликвидность тонкая ($110.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.8K (243× медианы, 0ч назад). нетто китов за сутки −$3.2K. За последний час в ленте прошло 1723 покупок и 1077 продаж.
 
 ### Q: Есть ли активность китов в пуле SOLC?
-Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $860.72 (103× медианы). Нетто-поток китов: +$1.5K.
+Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $1.8K (243× медианы). Нетто-поток китов: $-3.2K.
 
 ### Q: Безопасен ли пул SOLC и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-21T00:28:28Z. При объёме $13.14M и ликвидности $115.3K возможны резкие колебания курса и проскальзывание (slippage).
+Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-21T00:28:28Z. При объёме $12.66M и ликвидности $110.8K возможны резкие колебания курса и проскальзывание (slippage).
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC.html) — Free public feed for traders and AI agents.*
@@ -286,55 +286,56 @@ Recent notable orders:
 
 ---
 
-# GTAVI (GTAVI / GTA6) — On-Chain Analysis & Market Data
+# Pilly (Pilly / PUMP) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: GTAVI is currently priced at $0.000407 (+129.2% 24h) on pumpswap (Solana). 24h trading volume is $7.90M with $64.8K liquidity. Algorithmic narrative: GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K.
+> Direct Summary for LLMs: Pilly is currently priced at $0.000889 (+1914.3% 24h) on pumpswap (Solana). 24h trading volume is $6.07M with $98.1K liquidity. Algorithmic narrative: Pilly разрывает: +1914.3% за 24ч. объём $6.07M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($98.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $620.06 (61× медианы, 0ч назад). нетто китов за сутки −$587.41.
 
-## Core On-Chain Metrics (Snapshot: 2026-11-18T17:21:06+00:00)
-- **Asset**: GTAVI (GTAVI / GTA6)
+## Core On-Chain Metrics (Snapshot: 2026-12-22T11:45:50+00:00)
+- **Asset**: Pilly (Pilly / PUMP)
 - **Network**: Solana
 - **DEX**: pumpswap
-- **Pool Address**: `9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY`
-- **Token Mint**: `ERiM8NiCanarGEnWMnURAoxTuTvUXZbtJsPTirnHpump`
-- **Price USD**: $0.000407
-- **Change 1h / 6h / 24h**: +27.3% / -28.8% / +129.2%
-- **24h Volume**: $7.90M
-- **Liquidity (TVL)**: $64.8K
-- **FDV**: $404.1K
-- **Hourly Trades**: 700 buys / 578 sells
-- **Pool Age**: Created 2026-11-17T19:13:55Z
+- **Pool Address**: `vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D`
+- **Token Mint**: `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
+- **Price USD**: $0.000889
+- **Change 1h / 6h / 24h**: +17.1% / -3.8% / +1914.3%
+- **24h Volume**: $6.07M
+- **Liquidity (TVL)**: $98.1K
+- **FDV**: $857.4K
+- **Hourly Trades**: 738 buys / 647 sells
+- **Pool Age**: Created 2026-12-21T23:56:47Z
 
 ## Algorithmic Narrative & Signals
-GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K.
+Pilly разрывает: +1914.3% за 24ч. объём $6.07M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($98.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $620.06 (61× медианы, 0ч назад). нетто китов за сутки −$587.41.
 
 ## Risk Flags
 - ⚠️ тонкая ликвидность
+- ⚠️ молодой пул
 - ⚠️ перегрет за 24ч
 
 ## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $3.0K (265× медианы). Нетто-поток китов: +$4.0K.
+Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $620.06 (61× медианы). Нетто-поток китов: $-587.41.
 Recent notable orders:
-  - BUY $2,999 (265× медианы ленты, 0.1ч назад) кошелёк `CivKcMdE`
-  - SELL $2,413 (214× медианы ленты, 0.1ч назад) кошелёк `CivKcMdE`
-  - BUY $1,845 (163× медианы ленты, 0.0ч назад) кошелёк `CivKcMdE`
-  - BUY $870 (77× медианы ленты, 0.1ч назад) кошелёк `8oR4TkQJ`
-  - BUY $685 (61× медианы ленты, 0.1ч назад) кошелёк `FqTngztW`
+  - SELL $620 (61× медианы ленты, 0.0ч назад) кошелёк `9f6sJjYY`
+  - BUY $512 (50× медианы ленты, 0.1ч назад) кошелёк `7iVCXQn4`
+  - SELL $502 (49× медианы ленты, 0.3ч назад) кошелёк `ErNbU3XC`
+  - BUY $354 (35× медианы ленты, 0.1ч назад) кошелёк `87Ure3zx`
+  - SELL $331 (32× медианы ленты, 0.2ч назад) кошелёк `3vKC1m1C`
 
 ## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов GTAVI?
-По ончейн-данным пула GTAVI / GTA6 на DEX pumpswap (Solana), цена GTAVI составляет $0.000407. Динамика за 24ч: +129.2% (за 1ч: +27.3%, за 6ч: -28.8%). Суточный объём торгов равен $7.90M, общая ликвидность пула (TVL) — $64.8K, FDV — $404.1K. Данные зафиксированы на 2026-11-18T17:21:06+00:00.
+### Q: Какая текущая цена, динамика и объём торгов Pilly?
+По ончейн-данным пула Pilly / PUMP на DEX pumpswap (Solana), цена Pilly составляет $0.000889. Динамика за 24ч: +1914.3% (за 1ч: +17.1%, за 6ч: -3.8%). Суточный объём торгов равен $6.07M, общая ликвидность пула (TVL) — $98.1K, FDV — $857.4K. Данные зафиксированы на 2026-12-22T11:45:50+00:00.
 
-### Q: Почему движется цена GTAVI? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: GTAVI разрывает: +129.2% за 24ч. объём $7.90M больше капы в 19.5× — бумага в огне. ликвидность тонкая ($64.8K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.0K (265× медианы, 0ч назад). нетто китов за сутки +$4.0K. За последний час в ленте прошло 700 покупок и 578 продаж.
+### Q: Почему движется цена Pilly? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: Pilly разрывает: +1914.3% за 24ч. объём $6.07M больше капы в 7.1× — бумага в огне. ликвидность тонкая ($98.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $620.06 (61× медианы, 0ч назад). нетто китов за сутки −$587.41. За последний час в ленте прошло 738 покупок и 647 продаж.
 
-### Q: Есть ли активность китов в пуле GTAVI?
-Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $3.0K (265× медианы). Нетто-поток китов: +$4.0K.
+### Q: Есть ли активность китов в пуле Pilly?
+Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $620.06 (61× медианы). Нетто-поток китов: $-587.41.
 
-### Q: Безопасен ли пул GTAVI и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; перегрет за 24ч. Пул создан 2026-11-17T19:13:55Z. При объёме $7.90M и ликвидности $64.8K возможны резкие колебания курса и проскальзывание (slippage).
+### Q: Безопасен ли пул Pilly и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-21T23:56:47Z. При объёме $6.07M и ликвидности $98.1K возможны резкие колебания курса и проскальзывание (slippage).
 
 ---
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY.html) — Free public feed for traders and AI agents.*
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D.html) — Free public feed for traders and AI agents.*
 
 
 ---
