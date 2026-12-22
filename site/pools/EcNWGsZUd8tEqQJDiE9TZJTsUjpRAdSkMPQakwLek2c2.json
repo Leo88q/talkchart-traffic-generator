@@ -1,0 +1,33 @@
+{
+  "pool": {
+    "address": "EcNWGsZUd8tEqQJDiE9TZJTsUjpRAdSkMPQakwLek2c2",
+    "name": "BUNK / SOL",
+    "base_symbol": "BUNK",
+    "base_name": "BUNK",
+    "base_address": "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump",
+    "dex": "pumpswap",
+    "price_usd": 1.136079953669679e-05,
+    "created_at": "2026-12-22T11:13:11Z",
+    "fdv_usd": 11019.4728427221,
+    "reserve_usd": 6452.6298,
+    "volume_h24": 1111795.58340394,
+    "change": {
+      "h1": -24.826,
+      "h6": -89.52,
+      "h24": -48.251
+    },
+    "tx_h1": {
+      "buys": 100,
+      "sells": 83
+    },
+    "first_seen": "2026-12-22T19:27:14+00:00",
+    "last_seen": "2026-12-22T19:27:14+00:00"
+  },
+  "narrative": "BUNK в обвале: -48.3% за 24ч. давление продаж нарастает. объём $1.11M больше капы в 100.9× — бумага в огне. ликвидность тонкая ($6.5K) — движения будут резкими. пулу 0 дн. — чистая рулетка.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-22T19:27:14Z"
+}

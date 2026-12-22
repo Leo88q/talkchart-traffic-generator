@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/KESTREL_+516.png",
+  "title": "TalkChart: KESTREL (+515.9%) — Solana On-Chain Radar",
+  "description": "KESTREL разрывает: +515.9% за 24ч. ускорение в последнем часе. покупатели доминируют (66% сделок за час). ликвидность тонкая ($24.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $523.28 (709× медианы, 0ч назад). нетто китов за сутки +$263.93.\n\nОбъём: $120.5K · Ликвидность: $24.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп KESTREL (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

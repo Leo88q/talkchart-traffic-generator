@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-22
-1. Pilly +1914.3% — Pilly разрывает: +1914.3% за 24ч. объём $6.07M больше капы в 7.1× — бумага в огне
-2. ZOL +581.9% — ZOL разрывает: +581.9% за 24ч. ускорение в последнем часе
-3. OBLIT +575.8% — OBLIT разрывает: +575.8% за 24ч. объём $1.86M больше капы в 11.3× — бумага в огне
-4. SOLC +288.3% — SOLC разрывает: +288.3% за 24ч. ускорение в последнем часе
-5. FROGBOY -88.4% — FROGBOY в обвале: -88.4% за 24ч. давление продаж нарастает
+1. Grinch +3806.8% — Grinch разрывает: +3806.8% за 24ч. объём $4.19M больше капы в 4.8× — бумага в огне
+2. OBLIT +1061.3% — OBLIT разрывает: +1061.3% за 24ч. объём $2.31M больше капы в 8.2× — бумага в огне
+3. Pilly +821.0% — Pilly разрывает: +821.0% за 24ч. давление продаж нарастает
+4. RYOSHI +658.6% — RYOSHI разрывает: +658.6% за 24ч. объём $1.52M больше капы в 9.9× — бумага в огне
+5. KESTREL +515.9% — KESTREL разрывает: +515.9% за 24ч. ускорение в последнем часе
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Grinch_+3807.png",
+  "title": "TalkChart: Grinch (+3806.8%) — Solana On-Chain Radar",
+  "description": "Grinch разрывает: +3806.8% за 24ч. объём $4.19M больше капы в 4.8× — бумага в огне. ликвидность тонкая ($69.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $4.19M · Ликвидность: $69.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Grinch (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

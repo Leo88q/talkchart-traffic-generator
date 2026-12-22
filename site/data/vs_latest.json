@@ -1,17 +1,17 @@
 {
-  "slug": "pilly-vs-zol",
+  "slug": "grinch-vs-oblit",
   "token1": {
-    "symbol": "Pilly",
-    "change_24h": 1914.287,
-    "address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
-    "volume": 6070718.17895512
+    "symbol": "Grinch",
+    "change_24h": 3806.806,
+    "address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+    "volume": 4186165.60393511
   },
   "token2": {
-    "symbol": "ZOL",
-    "change_24h": 581.9,
-    "address": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
-    "volume": 1078885.20972957
+    "symbol": "OBLIT",
+    "change_24h": 1061.251,
+    "address": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
+    "volume": 2305397.14435313
   },
-  "verdict": "По ончейн-метрикам TalkChart: Pilly опережает по ценовому импульсу (+1914.3% против +581.9%). Кроме того, у Pilly существенно глубже пул ликвидности ($98.1K против $18.0K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: Pilly.",
-  "updated_at": "2026-12-22 11:46 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Grinch опережает по ценовому импульсу (+3806.8% против +1061.3%). Краткосрочный фаворит по совокупности факторов: Grinch.",
+  "updated_at": "2026-12-22 19:27 UTC"
 }

@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
+    "name": "RYOSHI / SOL",
+    "base_symbol": "RYOSHI",
+    "base_name": "RYOSHI",
+    "base_address": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+    "dex": "pumpswap",
+    "price_usd": 0.00015733615703296364,
+    "created_at": "2026-12-22T06:09:50Z",
+    "fdv_usd": 153954.981602789,
+    "reserve_usd": 27576.4956,
+    "volume_h24": 1517246.90899343,
+    "change": {
+      "h1": 3.05,
+      "h6": -17.438,
+      "h24": 658.587
+    },
+    "tx_h1": {
+      "buys": 273,
+      "sells": 199
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 568.61,
+        "mult": 114.8,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "4VMVpF5Z"
+      },
+      {
+        "kind": "buy",
+        "usd": 506.24,
+        "mult": 102.2,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "7JCe3GHw"
+      },
+      {
+        "kind": "sell",
+        "usd": 477.05,
+        "mult": 96.3,
+        "whale": false,
+        "hours_ago": 0.4,
+        "addr8": "F3Zxtn7b"
+      },
+      {
+        "kind": "buy",
+        "usd": 433.15,
+        "mult": 87.5,
+        "whale": false,
+        "hours_ago": 0.5,
+        "addr8": "6tmsESz5"
+      },
+      {
+        "kind": "sell",
+        "usd": 418.05,
+        "mult": 84.4,
+        "whale": false,
+        "hours_ago": 0.7,
+        "addr8": "GJ5KuGee"
+      }
+    ],
+    "first_seen": "2026-12-22T19:27:14+00:00",
+    "last_seen": "2026-12-22T19:27:14+00:00"
+  },
+  "narrative": "RYOSHI разрывает: +658.6% за 24ч. объём $1.52M больше капы в 9.9× — бумага в огне. ликвидность тонкая ($27.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $568.61 (115× медианы, 1ч назад). нетто китов за сутки +$612.90.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $568.61 (115× медианы). Нетто-поток китов: +$612.90.",
+  "updated_at": "2026-12-22T19:27:14Z"
+}

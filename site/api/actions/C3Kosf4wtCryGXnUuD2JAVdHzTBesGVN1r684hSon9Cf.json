@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/RYOSHI_+659.png",
+  "title": "TalkChart: RYOSHI (+658.6%) — Solana On-Chain Radar",
+  "description": "RYOSHI разрывает: +658.6% за 24ч. объём $1.52M больше капы в 9.9× — бумага в огне. ликвидность тонкая ($27.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $568.61 (115× медианы, 1ч назад). нетто китов за сутки +$612.90.\n\nОбъём: $1.52M · Ликвидность: $27.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп RYOSHI (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
