@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/L2E_-32.png",
+  "title": "TalkChart: L2E (-32.0%) — Solana On-Chain Radar",
+  "description": "L2E в обвале: -32.0% за 24ч. давление продаж нарастает. объём $507.4K больше капы в 30.9× — бумага в огне. ликвидность тонкая ($8.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $507.4K · Ликвидность: $8.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп L2E (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2MwKJFDMozyYN9amTj8wm9nxa5FiL79vfBcmXNCt4pRB"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

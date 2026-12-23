@@ -1,0 +1,60 @@
+{
+  "pool": {
+    "address": "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2",
+    "name": "SOLG / SOL",
+    "base_symbol": "SOLG",
+    "base_name": "SOLG",
+    "base_address": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+    "dex": "pumpswap",
+    "price_usd": 6.614688060477447e-05,
+    "created_at": "2026-12-23T01:59:34Z",
+    "fdv_usd": 62503.221694612,
+    "reserve_usd": 18271.0068,
+    "volume_h24": 2106178.86715404,
+    "change": {
+      "h1": 24.19,
+      "h6": -78.356,
+      "h24": 189.709
+    },
+    "tx_h1": {
+      "buys": 335,
+      "sells": 336
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 318.59,
+        "mult": 41.4,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "BVabVxQn"
+      },
+      {
+        "kind": "sell",
+        "usd": 310.49,
+        "mult": 40.3,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "APSXgDne"
+      },
+      {
+        "kind": "buy",
+        "usd": 296.26,
+        "mult": 38.5,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "66wniJpX"
+      }
+    ],
+    "first_seen": "2026-12-23T11:36:26+00:00",
+    "last_seen": "2026-12-23T11:36:26+00:00"
+  },
+  "narrative": "SOLG разрывает: +189.7% за 24ч. объём $2.11M больше капы в 33.7× — бумага в огне. ликвидность тонкая ($18.3K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $318.59 (41× медианы, 0ч назад). нетто китов за сутки +$304.36.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 3 (2 покупок, 1 продаж). Крупнейшая: покупка на $318.59 (41× медианы). Нетто-поток китов: +$304.36.",
+  "updated_at": "2026-12-23T11:36:26Z"
+}

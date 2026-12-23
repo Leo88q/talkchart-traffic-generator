@@ -1,17 +1,17 @@
 {
-  "slug": "grinch-vs-ryoshi",
+  "slug": "grinch-vs-monkey",
   "token1": {
     "symbol": "Grinch",
-    "change_24h": 1853.104,
+    "change_24h": 1688.27,
     "address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-    "volume": 5288183.92433161
+    "volume": 6046294.34283213
   },
   "token2": {
-    "symbol": "RYOSHI",
-    "change_24h": 606.783,
-    "address": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
-    "volume": 1630832.88843193
+    "symbol": "Monkey",
+    "change_24h": 1527.616,
+    "address": "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe",
+    "volume": 1556742.2939986
   },
-  "verdict": "По ончейн-метрикам TalkChart: Grinch опережает по ценовому импульсу (+1853.1% против +606.8%). Краткосрочный фаворит по совокупности факторов: Grinch.",
-  "updated_at": "2026-12-23 00:34 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Grinch опережает по ценовому импульсу (+1688.3% против +1527.6%). Краткосрочный фаворит по совокупности факторов: Grinch.",
+  "updated_at": "2026-12-23 11:36 UTC"
 }

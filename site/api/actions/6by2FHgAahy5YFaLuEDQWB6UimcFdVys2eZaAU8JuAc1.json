@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/DOUGH_+232.png",
+  "title": "TalkChart: DOUGH (+231.9%) — Solana On-Chain Radar",
+  "description": "DOUGH разрывает: +231.9% за 24ч. ускорение в последнем часе. объём $635.1K больше капы в 9.8× — бумага в огне. ликвидность тонкая ($16.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $635.1K · Ликвидность: $16.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп DOUGH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

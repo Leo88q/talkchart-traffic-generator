@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MEOWI_+140.png",
+  "title": "TalkChart: MEOWI (+139.7%) — Solana On-Chain Radar",
+  "description": "MEOWI разрывает: +139.7% за 24ч. покупатели доминируют (64% сделок за час). ликвидность тонкая ($105.2K) — движения будут резкими.\n\nОбъём: $187.9K · Ликвидность: $105.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MEOWI (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=G7nR24eLFiW1WkTwHbyCYwfnWVyjkfFMMonrrgCzWstG"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
