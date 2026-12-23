@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-23
-1. Grinch +1688.3% — Grinch разрывает: +1688.3% за 24ч. объём $6.05M больше капы в 15.7× — бумага в огне
-2. Monkey +1527.6% — Monkey разрывает: +1527.6% за 24ч. ускорение в последнем часе
-3. Qavvi +1186.4% — Qavvi разрывает: +1186.4% за 24ч. ускорение в последнем часе
-4. SYRUP +497.0% — SYRUP разрывает: +497.0% за 24ч. объём $1.78M больше капы в 12.2× — бумага в огне
-5. 20267 +363.9% — 20267 разрывает: +363.9% за 24ч. ускорение в последнем часе
+1. DOUGH +605.6% — DOUGH разрывает: +605.6% за 24ч. ускорение в последнем часе
+2. Qavvi +540.2% — Qavvi разрывает: +540.2% за 24ч. объём $1.85M больше капы в 3.2× — бумага в огне
+3. ZSHIB +491.6% — ZSHIB разрывает: +491.6% за 24ч. давление продаж нарастает
+4. GRINCH +413.8% — GRINCH разрывает: +413.8% за 24ч. объём $1.30M больше капы в 7.8× — бумага в огне
+5. SYRUP +274.0% — SYRUP разрывает: +274.0% за 24ч. давление продаж нарастает
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

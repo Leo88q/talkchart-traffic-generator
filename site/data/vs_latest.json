@@ -1,17 +1,17 @@
 {
-  "slug": "grinch-vs-monkey",
+  "slug": "dough-vs-qavvi",
   "token1": {
-    "symbol": "Grinch",
-    "change_24h": 1688.27,
-    "address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-    "volume": 6046294.34283213
+    "symbol": "DOUGH",
+    "change_24h": 605.607,
+    "address": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
+    "volume": 821665.69976789
   },
   "token2": {
-    "symbol": "Monkey",
-    "change_24h": 1527.616,
-    "address": "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe",
-    "volume": 1556742.2939986
+    "symbol": "Qavvi",
+    "change_24h": 540.213,
+    "address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+    "volume": 1854729.06078976
   },
-  "verdict": "По ончейн-метрикам TalkChart: Grinch опережает по ценовому импульсу (+1688.3% против +1527.6%). Краткосрочный фаворит по совокупности факторов: Grinch.",
-  "updated_at": "2026-12-23 11:36 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: DOUGH опережает по ценовому импульсу (+605.6% против +540.2%). Кроме того, у Qavvi более надёжная ликвидность ($57.3K против $26.0K). Краткосрочный фаворит по совокупности факторов: DOUGH.",
+  "updated_at": "2026-12-23 19:07 UTC"
 }

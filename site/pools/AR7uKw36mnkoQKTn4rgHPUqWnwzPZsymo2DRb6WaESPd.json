@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
+    "name": "GRINCH / SOL",
+    "base_symbol": "GRINCH",
+    "base_name": "GRINCH",
+    "base_address": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+    "dex": "pumpswap",
+    "price_usd": 0.00017520229065298636,
+    "created_at": "2026-12-22T12:30:47Z",
+    "fdv_usd": 166591.803636798,
+    "reserve_usd": 31196.955,
+    "volume_h24": 1296563.00606175,
+    "change": {
+      "h1": -45.94,
+      "h6": 44.617,
+      "h24": 413.777
+    },
+    "tx_h1": {
+      "buys": 1133,
+      "sells": 782
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 590.76,
+        "mult": 54.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "GoneDvii"
+      },
+      {
+        "kind": "buy",
+        "usd": 584.83,
+        "mult": 53.6,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "BwRZmuEV"
+      },
+      {
+        "kind": "buy",
+        "usd": 418.68,
+        "mult": 38.4,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "Bq31gyQy"
+      },
+      {
+        "kind": "sell",
+        "usd": 398.44,
+        "mult": 36.5,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "AbaBR2Vu"
+      },
+      {
+        "kind": "sell",
+        "usd": 391.02,
+        "mult": 35.8,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "GoneDvii"
+      }
+    ],
+    "first_seen": "2026-12-23T19:07:16+00:00",
+    "last_seen": "2026-12-23T19:07:16+00:00"
+  },
+  "narrative": "GRINCH разрывает: +413.8% за 24ч. объём $1.30M больше капы в 7.8× — бумага в огне. ликвидность тонкая ($31.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $590.76 (54× медианы, 0ч назад). нетто китов за сутки −$376.71.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $590.76 (54× медианы). Нетто-поток китов: $-376.71.",
+  "updated_at": "2026-12-23T19:07:16Z"
+}

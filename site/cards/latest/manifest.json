@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-12-23T11:36:27+00:00",
+ "generated_at": "2026-12-23T19:07:17+00:00",
  "cards": [
   {
-   "file": "cards/2026-12-23/Grinch_+1688.png",
-   "symbol": "Grinch",
-   "chg_h24": 1688.27,
-   "address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.html",
-   "latest_file": "cards/latest/Grinch_+1688.png"
+   "file": "cards/2026-12-23/DOUGH_+605.png",
+   "symbol": "DOUGH",
+   "chg_h24": 605.607,
+   "address": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1.html",
+   "latest_file": "cards/latest/DOUGH_+605.png"
   },
   {
-   "file": "cards/2026-12-23/Monkey_+1527.png",
-   "symbol": "Monkey",
-   "chg_h24": 1527.616,
-   "address": "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe.html",
-   "latest_file": "cards/latest/Monkey_+1527.png"
-  },
-  {
-   "file": "cards/2026-12-23/Qavvi_+1186.png",
+   "file": "cards/2026-12-23/Qavvi_+540.png",
    "symbol": "Qavvi",
-   "chg_h24": 1186.392,
+   "chg_h24": 540.213,
    "address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
    "pool_url": "https://leo88q.github.io/content-/site/pools/9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj.html",
-   "latest_file": "cards/latest/Qavvi_+1186.png"
+   "latest_file": "cards/latest/Qavvi_+540.png"
   },
   {
-   "file": "cards/2026-12-23/SYRUP_+497.png",
+   "file": "cards/2026-12-23/ZSHIB_+491.png",
+   "symbol": "ZSHIB",
+   "chg_h24": 491.577,
+   "address": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy.html",
+   "latest_file": "cards/latest/ZSHIB_+491.png"
+  },
+  {
+   "file": "cards/2026-12-23/GRINCH_+413.png",
+   "symbol": "GRINCH",
+   "chg_h24": 413.777,
+   "address": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd.html"
+  },
+  {
+   "file": "cards/2026-12-23/SYRUP_+273.png",
    "symbol": "SYRUP",
-   "chg_h24": 497.04,
+   "chg_h24": 273.97,
    "address": "Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
    "pool_url": "https://leo88q.github.io/content-/site/pools/Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK.html"
   },
   {
-   "file": "cards/2026-12-23/20267_+363.png",
-   "symbol": "20267",
-   "chg_h24": 363.862,
-   "address": "Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/Ggp7xz31wpVtz2fL74r6NMbWyDJtXkJvjLDdvjfFxMaA.html"
+   "file": "cards/2026-12-23/SAPLING_+106.png",
+   "symbol": "SAPLING",
+   "chg_h24": 106.366,
+   "address": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G.html"
   },
   {
-   "file": "cards/2026-12-23/DOUGH_+231.png",
-   "symbol": "DOUGH",
-   "chg_h24": 231.917,
-   "address": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1.html"
+   "file": "cards/2026-12-23/Grinch_-80.png",
+   "symbol": "Grinch",
+   "chg_h24": -80.506,
+   "address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.html"
   },
   {
-   "file": "cards/2026-12-23/SOLG_+189.png",
-   "symbol": "SOLG",
-   "chg_h24": 189.709,
-   "address": "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2.html"
-  },
-  {
-   "file": "cards/2026-12-23/MEOWI_+139.png",
-   "symbol": "MEOWI",
-   "chg_h24": 139.664,
-   "address": "G7nR24eLFiW1WkTwHbyCYwfnWVyjkfFMMonrrgCzWstG",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/G7nR24eLFiW1WkTwHbyCYwfnWVyjkfFMMonrrgCzWstG.html"
+   "file": "cards/2026-12-23/Pilly_+65.png",
+   "symbol": "Pilly",
+   "chg_h24": 65.415,
+   "address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D.html"
   }
  ]
 }

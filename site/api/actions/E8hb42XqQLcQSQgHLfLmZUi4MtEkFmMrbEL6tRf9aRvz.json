@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Parker_+28.png",
+  "title": "TalkChart: Parker (+28.2%) — Solana On-Chain Radar",
+  "description": "Parker растёт на +28.2% за сутки. объём $626.8K больше капы в 19.7× — бумага в огне. ликвидность тонкая ($11.5K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $626.8K · Ликвидность: $11.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Parker (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=E8hb42XqQLcQSQgHLfLmZUi4MtEkFmMrbEL6tRf9aRvz"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "pool": {
+    "address": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo",
+    "name": "GUAC / USDC",
+    "base_symbol": "GUAC",
+    "base_name": "GUAC",
+    "base_address": "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR",
+    "dex": "raydium",
+    "price_usd": 9.422482553924916e-09,
+    "created_at": "2023-05-03T20:00:03Z",
+    "fdv_usd": 915880.903651663,
+    "reserve_usd": 224157.2121,
+    "volume_h24": 498098.789692826,
+    "change": {
+      "h1": 20.089,
+      "h6": 69.912,
+      "h24": 56.581
+    },
+    "tx_h1": {
+      "buys": 475,
+      "sells": 730
+    },
+    "first_seen": "2026-12-23T19:07:16+00:00",
+    "last_seen": "2026-12-23T19:07:16+00:00"
+  },
+  "narrative": "GUAC разрывает: +56.6% за 24ч. ускорение в последнем часе. ликвидность тонкая ($224.2K) — движения будут резкими.",
+  "flags": [
+    "тонкая ликвидность",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-23T19:07:16Z"
+}

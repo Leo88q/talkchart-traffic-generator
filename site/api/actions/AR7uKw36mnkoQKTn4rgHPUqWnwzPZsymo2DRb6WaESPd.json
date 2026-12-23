@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/GRINCH_+414.png",
+  "title": "TalkChart: GRINCH (+413.8%) — Solana On-Chain Radar",
+  "description": "GRINCH разрывает: +413.8% за 24ч. объём $1.30M больше капы в 7.8× — бумага в огне. ликвидность тонкая ($31.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $590.76 (54× медианы, 0ч назад). нетто китов за сутки −$376.71.\n\nОбъём: $1.30M · Ликвидность: $31.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп GRINCH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

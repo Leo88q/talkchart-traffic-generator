@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/GUAC_+57.png",
+  "title": "TalkChart: GUAC (+56.6%) — Solana On-Chain Radar",
+  "description": "GUAC разрывает: +56.6% за 24ч. ускорение в последнем часе. ликвидность тонкая ($224.2K) — движения будут резкими.\n\nОбъём: $498.1K · Ликвидность: $224.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп GUAC (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

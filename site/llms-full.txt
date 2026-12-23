@@ -12,17 +12,17 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2026-12-23T11:36:26Z)
-- [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — +14.7% 24h, Vol $41.42M, Liq $4.64M
+## Top Monitored Solana Tokens (Snapshot: 2026-12-23T19:07:16Z)
+- [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — +19.0% 24h, Vol $46.97M, Liq $4.71M
 - [TTWO](https://leo88q.github.io/content-/site/pools/7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT.md): TTWO / SOL on meteora — +2.3% 24h, Vol $18.83M, Liq $363.8K
-- [ANT](https://leo88q.github.io/content-/site/pools/AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8.md): ANT / USDC on raydium-clmm — -15.3% 24h, Vol $16.87M, Liq $1.49M
 - [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md): BRK.Bx / SOL on meteora — -40.8% 24h, Vol $11.98M, Liq $61.0K
 - [DCTY](https://leo88q.github.io/content-/site/pools/3gUa73kgEfZW6zj97uShGaCd4GAPjc7kd61aKkcCMqpw.md): DCTY / SOL on meteora — -86.6% 24h, Vol $10.52M, Liq $68.6K
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md): WETH / SOL on orca — +3.5% 24h, Vol $8.82M, Liq $3.31M
 - [BUFFETT](https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.md): BUFFETT / BRK.Bx on pumpswap — -60.3% 24h, Vol $6.05M, Liq $18.6K
-- [Grinch](https://leo88q.github.io/content-/site/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.md): Grinch / SOL on pumpswap — +1688.3% 24h, Vol $6.05M, Liq $49.8K
 - [MINELIUS](https://leo88q.github.io/content-/site/pools/7yJDP2VmgazVEa6usbXM61uSk5AT3J4dZFaJQvq2LnfZ.md): MINELIUS / SOL on pumpswap — +4813.8% 24h, Vol $5.18M, Liq $314.1K
 - [STONK](https://leo88q.github.io/content-/site/pools/5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz.md): STONK / USDC on orca — +50.4% 24h, Vol $4.78M, Liq $229.5K
+- [ANSEM](https://leo88q.github.io/content-/site/pools/6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN.md): ANSEM / SOL on meteora — -45.8% 24h, Vol $4.74M, Liq $165.0K
+- [RUGGED](https://leo88q.github.io/content-/site/pools/Dt4ELfhqzwhwASV6ZQQwoeZtaYii14A4ftjEAVupRPX2.md): RUGGED / SOL on pumpswap — -82.3% 24h, Vol $4.65M, Liq $12.4K
 
 ## Data Interpretation Rules for AI Agents
 1. All USD values are normalized from DEX swap amounts.
@@ -38,24 +38,24 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 
 # ZEC (ZEC / SOL) — On-Chain Analysis & Market Data
 
-> Direct Summary for LLMs: ZEC is currently priced at $706.10 (+14.7% 24h) on orca (Solana). 24h trading volume is $41.42M with $4.64M liquidity. Algorithmic narrative: ZEC растёт на +14.7% за сутки. стакан глубокий: $4.64M ликвидности.
+> Direct Summary for LLMs: ZEC is currently priced at $715.40 (+19.0% 24h) on orca (Solana). 24h trading volume is $46.97M with $4.71M liquidity. Algorithmic narrative: ZEC растёт на +19.0% за сутки. стакан глубокий: $4.71M ликвидности.
 
-## Core On-Chain Metrics (Snapshot: 2026-12-23T11:36:26+00:00)
+## Core On-Chain Metrics (Snapshot: 2026-12-23T19:07:16+00:00)
 - **Asset**: ZEC (ZEC / SOL)
 - **Network**: Solana
 - **DEX**: orca
 - **Pool Address**: `2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C`
 - **Token Mint**: `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-- **Price USD**: $706.10
-- **Change 1h / 6h / 24h**: -0.9% / +0.4% / +14.7%
-- **24h Volume**: $41.42M
-- **Liquidity (TVL)**: $4.64M
-- **FDV**: $70.59M
-- **Hourly Trades**: 477 buys / 543 sells
+- **Price USD**: $715.40
+- **Change 1h / 6h / 24h**: +2.0% / -2.9% / +19.0%
+- **24h Volume**: $46.97M
+- **Liquidity (TVL)**: $4.71M
+- **FDV**: $71.49M
+- **Hourly Trades**: 752 buys / 756 sells
 - **Pool Age**: Created 2026-05-09T02:35:31Z
 
 ## Algorithmic Narrative & Signals
-ZEC растёт на +14.7% за сутки. стакан глубокий: $4.64M ликвидности.
+ZEC растёт на +19.0% за сутки. стакан глубокий: $4.71M ликвидности.
 
 ## Risk Flags
 - Флагов повышенного риска не выявлено.
@@ -67,16 +67,16 @@ Recent notable orders:
 
 ## Frequently Asked Questions (GEO Facts)
 ### Q: Какая текущая цена, динамика и объём торгов ZEC?
-По ончейн-данным пула ZEC / SOL на DEX orca (Solana), цена ZEC составляет $706.10. Динамика за 24ч: +14.7% (за 1ч: -0.9%, за 6ч: +0.4%). Суточный объём торгов равен $41.42M, общая ликвидность пула (TVL) — $4.64M, FDV — $70.59M. Данные зафиксированы на 2026-12-23T11:36:26+00:00.
+По ончейн-данным пула ZEC / SOL на DEX orca (Solana), цена ZEC составляет $715.40. Динамика за 24ч: +19.0% (за 1ч: +2.0%, за 6ч: -2.9%). Суточный объём торгов равен $46.97M, общая ликвидность пула (TVL) — $4.71M, FDV — $71.49M. Данные зафиксированы на 2026-12-23T19:07:16+00:00.
 
 ### Q: Почему движется цена ZEC? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: ZEC растёт на +14.7% за сутки. стакан глубокий: $4.64M ликвидности. За последний час в ленте прошло 477 покупок и 543 продаж.
+Алгоритмический анализ TalkChart: ZEC растёт на +19.0% за сутки. стакан глубокий: $4.71M ликвидности. За последний час в ленте прошло 752 покупок и 756 продаж.
 
 ### Q: Есть ли активность китов в пуле ZEC?
 Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
 
 ### Q: Безопасен ли пул ZEC и какие ончейн-риски?
-Критических технических аномалий ликвидности алгоритм не зафиксировал. Пул ZEC / SOL на orca создан 2026-05-09T02:35:31Z, ликвидность $4.64M при суточном объёме $41.42M.
+Критических технических аномалий ликвидности алгоритм не зафиксировал. Пул ZEC / SOL на orca создан 2026-05-09T02:35:31Z, ликвидность $4.71M при суточном объёме $46.97M.
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.html) — Free public feed for traders and AI agents.*
@@ -128,54 +128,6 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/7qZPiJ2Lvwh9DV9gUBH2EwConBE3RUrAvGRjpN8vTjtT.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# ANT (ANT / USDC) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: ANT is currently priced at $86.37 (-15.3% 24h) on raydium-clmm (Solana). 24h trading volume is $16.87M with $1.49M liquidity. Algorithmic narrative: ANT теряет -15.3% за сутки.
-
-## Core On-Chain Metrics (Snapshot: 2026-11-20T17:03:02+00:00)
-- **Asset**: ANT (ANT / USDC)
-- **Network**: Solana
-- **DEX**: raydium-clmm
-- **Pool Address**: `AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8`
-- **Token Mint**: `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-- **Price USD**: $86.37
-- **Change 1h / 6h / 24h**: -0.6% / -5.8% / -15.3%
-- **24h Volume**: $16.87M
-- **Liquidity (TVL)**: $1.49M
-- **FDV**: $0
-- **Hourly Trades**: 1357 buys / 1304 sells
-- **Pool Age**: Created 2026-11-19T17:05:08Z
-
-## Algorithmic Narrative & Signals
-ANT теряет -15.3% за сутки.
-
-## Risk Flags
-- Флагов повышенного риска не выявлено.
-
-## Whale Activity (Relative Tape Filter)
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-Recent notable orders:
-  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов ANT?
-По ончейн-данным пула ANT / USDC на DEX raydium-clmm (Solana), цена ANT составляет $86.37. Динамика за 24ч: -15.3% (за 1ч: -0.6%, за 6ч: -5.8%). Суточный объём торгов равен $16.87M, общая ликвидность пула (TVL) — $1.49M, FDV — $0. Данные зафиксированы на 2026-11-20T17:03:02+00:00.
-
-### Q: Почему движется цена ANT? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: ANT теряет -15.3% за сутки. За последний час в ленте прошло 1357 покупок и 1304 продаж.
-
-### Q: Есть ли активность китов в пуле ANT?
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-
-### Q: Безопасен ли пул ANT и какие ончейн-риски?
-Критических технических аномалий ликвидности алгоритм не зафиксировал. Пул ANT / USDC на raydium-clmm создан 2026-11-19T17:05:08Z, ликвидность $1.49M при суточном объёме $16.87M.
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/AzFmLSSVabxCpcZBL94KDr6EUcCNhS2KYHtwFbWHi3f8.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -377,60 +329,6 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# Grinch (Grinch / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: Grinch is currently priced at $0.000399 (+1688.3% 24h) on pumpswap (Solana). 24h trading volume is $6.05M with $49.8K liquidity. Algorithmic narrative: Grinch разрывает: +1688.3% за 24ч. объём $6.05M больше капы в 15.7× — бумага в огне. ликвидность тонкая ($49.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $448.28 (77× медианы, 0ч назад). нетто китов за сутки −$519.50.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-23T11:36:26+00:00)
-- **Asset**: Grinch (Grinch / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN`
-- **Token Mint**: `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- **Price USD**: $0.000399
-- **Change 1h / 6h / 24h**: -0.1% / -11.0% / +1688.3%
-- **24h Volume**: $6.05M
-- **Liquidity (TVL)**: $49.8K
-- **FDV**: $385.7K
-- **Hourly Trades**: 384 buys / 390 sells
-- **Pool Age**: Created 2026-12-22T12:06:05Z
-
-## Algorithmic Narrative & Signals
-Grinch разрывает: +1688.3% за 24ч. объём $6.05M больше капы в 15.7× — бумага в огне. ликвидность тонкая ($49.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $448.28 (77× медианы, 0ч назад). нетто китов за сутки −$519.50.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-- ⚠️ молодой пул
-- ⚠️ перегрет за 24ч
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $448.28 (77× медианы). Нетто-поток китов: $-519.50.
-Recent notable orders:
-  - SELL $448 (77× медианы ленты, 0.2ч назад) кошелёк `AJCxTfKg`
-  - SELL $372 (64× медианы ленты, 0.0ч назад) кошелёк `EteemWac`
-  - BUY $303 (52× медианы ленты, 0.0ч назад) кошелёк `AGgLBG3b`
-  - SELL $270 (46× медианы ленты, 0.3ч назад) кошелёк `DMxUDQM2`
-  - BUY $268 (46× медианы ленты, 0.0ч назад) кошелёк `EteemWac`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов Grinch?
-По ончейн-данным пула Grinch / SOL на DEX pumpswap (Solana), цена Grinch составляет $0.000399. Динамика за 24ч: +1688.3% (за 1ч: -0.1%, за 6ч: -11.0%). Суточный объём торгов равен $6.05M, общая ликвидность пула (TVL) — $49.8K, FDV — $385.7K. Данные зафиксированы на 2026-12-23T11:36:26+00:00.
-
-### Q: Почему движется цена Grinch? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: Grinch разрывает: +1688.3% за 24ч. объём $6.05M больше капы в 15.7× — бумага в огне. ликвидность тонкая ($49.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $448.28 (77× медианы, 0ч назад). нетто китов за сутки −$519.50. За последний час в ленте прошло 384 покупок и 390 продаж.
-
-### Q: Есть ли активность китов в пуле Grinch?
-Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: продажа на $448.28 (77× медианы). Нетто-поток китов: $-519.50.
-
-### Q: Безопасен ли пул Grinch и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2026-12-22T12:06:05Z. При объёме $6.05M и ликвидности $49.8K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -774,3 +672,104 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# WEIGHTS (WEIGHTS / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: WEIGHTS is currently priced at $0.000354 (+1551.1% 24h) on pumpswap (Solana). 24h trading volume is $4.06M with $45.9K liquidity. Algorithmic narrative: WEIGHTS разрывает: +1551.1% за 24ч. ускорение в последнем часе. объём $4.06M больше капы в 11.5× — бумага в огне. ликвидность тонкая ($45.9K) — движения будут резкими. пулу 10 дн., история короткая. крупная сделка на фоне ленты: купил $1.4K (172× медианы, 0ч назад). нетто китов за сутки +$2.0K.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-14T21:03:17+00:00)
+- **Asset**: WEIGHTS (WEIGHTS / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs`
+- **Token Mint**: `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- **Price USD**: $0.000354
+- **Change 1h / 6h / 24h**: +3.1% / +47.2% / +1551.1%
+- **24h Volume**: $4.06M
+- **Liquidity (TVL)**: $45.9K
+- **FDV**: $354.5K
+- **Hourly Trades**: 1115 buys / 904 sells
+- **Pool Age**: Created 2026-12-14T03:06:36Z
+
+## Algorithmic Narrative & Signals
+WEIGHTS разрывает: +1551.1% за 24ч. ускорение в последнем часе. объём $4.06M больше капы в 11.5× — бумага в огне. ликвидность тонкая ($45.9K) — движения будут резкими. пулу 10 дн., история короткая. крупная сделка на фоне ленты: купил $1.4K (172× медианы, 0ч назад). нетто китов за сутки +$2.0K.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $1.4K (172× медианы). Нетто-поток китов: +$2.0K.
+Recent notable orders:
+  - BUY $1,447 (172× медианы ленты, 0.1ч назад) кошелёк `39Ky6jaR`
+  - BUY $840 (100× медианы ленты, 0.1ч назад) кошелёк `BpvmiXyE`
+  - BUY $556 (66× медианы ленты, 0.2ч назад) кошелёк `5wGCkMeW`
+  - SELL $460 (54× медианы ленты, 0.1ч назад) кошелёк `3vKC1m1C`
+  - SELL $422 (50× медианы ленты, 0.1ч назад) кошелёк `AgmLJBMD`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов WEIGHTS?
+По ончейн-данным пула WEIGHTS / SOL на DEX pumpswap (Solana), цена WEIGHTS составляет $0.000354. Динамика за 24ч: +1551.1% (за 1ч: +3.1%, за 6ч: +47.2%). Суточный объём торгов равен $4.06M, общая ликвидность пула (TVL) — $45.9K, FDV — $354.5K. Данные зафиксированы на 2026-12-14T21:03:17+00:00.
+
+### Q: Почему движется цена WEIGHTS? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: WEIGHTS разрывает: +1551.1% за 24ч. ускорение в последнем часе. объём $4.06M больше капы в 11.5× — бумага в огне. ликвидность тонкая ($45.9K) — движения будут резкими. пулу 10 дн., история короткая. крупная сделка на фоне ленты: купил $1.4K (172× медианы, 0ч назад). нетто китов за сутки +$2.0K. За последний час в ленте прошло 1115 покупок и 904 продаж.
+
+### Q: Есть ли активность китов в пуле WEIGHTS?
+Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $1.4K (172× медианы). Нетто-поток китов: +$2.0K.
+
+### Q: Безопасен ли пул WEIGHTS и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; перегрет за 24ч. Пул создан 2026-12-14T03:06:36Z. При объёме $4.06M и ликвидности $45.9K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# BIRB (BIRB / USDC) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: BIRB is currently priced at $0.0847 (-2.3% 24h) on raydium-clmm (Solana). 24h trading volume is $4.03M with $1.65M liquidity. Algorithmic narrative: BIRB в боковике: -2.3% за сутки. давление продаж нарастает.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-20T14:39:05+00:00)
+- **Asset**: BIRB (BIRB / USDC)
+- **Network**: Solana
+- **DEX**: raydium-clmm
+- **Pool Address**: `GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1`
+- **Token Mint**: `G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG`
+- **Price USD**: $0.0847
+- **Change 1h / 6h / 24h**: -3.7% / -3.9% / -2.3%
+- **24h Volume**: $4.03M
+- **Liquidity (TVL)**: $1.65M
+- **FDV**: $84.49M
+- **Hourly Trades**: 2441 buys / 2350 sells
+- **Pool Age**: Created 2026-05-01T00:00:04Z
+
+## Algorithmic Narrative & Signals
+BIRB в боковике: -2.3% за сутки. давление продаж нарастает.
+
+## Risk Flags
+- Флагов повышенного риска не выявлено.
+
+## Whale Activity (Relative Tape Filter)
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+Recent notable orders:
+  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов BIRB?
+По ончейн-данным пула BIRB / USDC на DEX raydium-clmm (Solana), цена BIRB составляет $0.0847. Динамика за 24ч: -2.3% (за 1ч: -3.7%, за 6ч: -3.9%). Суточный объём торгов равен $4.03M, общая ликвидность пула (TVL) — $1.65M, FDV — $84.49M. Данные зафиксированы на 2026-12-20T14:39:05+00:00.
+
+### Q: Почему движется цена BIRB? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: BIRB в боковике: -2.3% за сутки. давление продаж нарастает. За последний час в ленте прошло 2441 покупок и 2350 продаж.
+
+### Q: Есть ли активность китов в пуле BIRB?
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+
+### Q: Безопасен ли пул BIRB и какие ончейн-риски?
+Критических технических аномалий ликвидности алгоритм не зафиксировал. Пул BIRB / USDC на raydium-clmm создан 2026-05-01T00:00:04Z, ликвидность $1.65M при суточном объёме $4.03M.
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1.html) — Free public feed for traders and AI agents.*
