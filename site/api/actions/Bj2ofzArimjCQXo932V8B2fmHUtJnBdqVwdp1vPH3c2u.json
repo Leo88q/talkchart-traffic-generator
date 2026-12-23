@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Light_+181.png",
+  "title": "TalkChart: Light (+181.0%) — Solana On-Chain Radar",
+  "description": "Light разрывает: +181.0% за 24ч. объём $983.2K больше капы в 15.6× — бумага в огне. ликвидность тонкая ($17.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $983.2K · Ликвидность: $17.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Light (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

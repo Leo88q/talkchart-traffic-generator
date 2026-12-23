@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Qavvi_+489.png",
+  "title": "TalkChart: Qavvi (+489.3%) — Solana On-Chain Radar",
+  "description": "Qavvi разрывает: +489.3% за 24ч. объём $882.9K больше капы в 6.6× — бумага в огне. ликвидность тонкая ($25.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $574.31 (58× медианы, 0ч назад). нетто китов за сутки +$1.3K.\n\nОбъём: $882.9K · Ликвидность: $25.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Qavvi (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+    "name": "Qavvi / SOL",
+    "base_symbol": "Qavvi",
+    "base_name": "Qavvi",
+    "base_address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+    "dex": "pumpswap",
+    "price_usd": 0.00013267563553396504,
+    "created_at": "2026-12-22T17:50:01Z",
+    "fdv_usd": 134183.792501181,
+    "reserve_usd": 25248.3115,
+    "volume_h24": 882881.900919314,
+    "change": {
+      "h1": 98.628,
+      "h6": 14.617,
+      "h24": 489.345
+    },
+    "tx_h1": {
+      "buys": 752,
+      "sells": 610
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 574.31,
+        "mult": 58.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "DRZNL2vU"
+      },
+      {
+        "kind": "buy",
+        "usd": 387.71,
+        "mult": 39.2,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "7iVCXQn4"
+      },
+      {
+        "kind": "buy",
+        "usd": 374.54,
+        "mult": 37.9,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "3DktG1oc"
+      },
+      {
+        "kind": "sell",
+        "usd": 360.32,
+        "mult": 36.5,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "2C53RyEv"
+      },
+      {
+        "kind": "buy",
+        "usd": 291.14,
+        "mult": 29.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "eJoGPPLU"
+      }
+    ],
+    "first_seen": "2026-12-23T00:34:15+00:00",
+    "last_seen": "2026-12-23T00:34:15+00:00"
+  },
+  "narrative": "Qavvi разрывает: +489.3% за 24ч. объём $882.9K больше капы в 6.6× — бумага в огне. ликвидность тонкая ($25.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $574.31 (58× медианы, 0ч назад). нетто китов за сутки +$1.3K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $574.31 (58× медианы). Нетто-поток китов: +$1.3K.",
+  "updated_at": "2026-12-23T00:34:15Z"
+}
