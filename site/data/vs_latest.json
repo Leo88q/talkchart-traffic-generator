@@ -1,17 +1,17 @@
 {
-  "slug": "dough-vs-qavvi",
+  "slug": "monkey-vs-dough",
   "token1": {
-    "symbol": "DOUGH",
-    "change_24h": 605.607,
-    "address": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-    "volume": 821665.69976789
+    "symbol": "Monkey",
+    "change_24h": 2680.252,
+    "address": "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe",
+    "volume": 1771106.46061439
   },
   "token2": {
-    "symbol": "Qavvi",
-    "change_24h": 540.213,
-    "address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-    "volume": 1854729.06078976
+    "symbol": "DOUGH",
+    "change_24h": 782.67,
+    "address": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
+    "volume": 983777.563854634
   },
-  "verdict": "По ончейн-метрикам TalkChart: DOUGH опережает по ценовому импульсу (+605.6% против +540.2%). Кроме того, у Qavvi более надёжная ликвидность ($57.3K против $26.0K). Краткосрочный фаворит по совокупности факторов: DOUGH.",
-  "updated_at": "2026-12-23 19:07 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Monkey опережает по ценовому импульсу (+2680.3% против +782.7%). Краткосрочный фаворит по совокупности факторов: Monkey.",
+  "updated_at": "2026-12-24 00:30 UTC"
 }
