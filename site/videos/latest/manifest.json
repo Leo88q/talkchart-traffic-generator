@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-24T11:39:31+00:00",
+ "generated_at": "2026-12-24T18:54:03+00:00",
  "videos": [
-  {
-   "file": "videos/2026-12-24/PLAY.mp4",
-   "latest_file": "videos/latest/PLAY.mp4",
-   "symbol": "PLAY",
-   "chg_h24": 1120.774
-  },
   {
    "file": "videos/2026-12-24/Ladder.mp4",
    "latest_file": "videos/latest/Ladder.mp4",
    "symbol": "Ladder",
-   "chg_h24": 684.29
+   "chg_h24": 667.189
   },
   {
-   "file": "videos/2026-12-24/DOUGH.mp4",
-   "latest_file": "videos/latest/DOUGH.mp4",
-   "symbol": "DOUGH",
-   "chg_h24": 146.088
+   "file": "videos/2026-12-24/PLAY.mp4",
+   "latest_file": "videos/latest/PLAY.mp4",
+   "symbol": "PLAY",
+   "chg_h24": 185.225
+  },
+  {
+   "file": "videos/2026-12-24/QSOLC.mp4",
+   "latest_file": "videos/latest/QSOLC.mp4",
+   "symbol": "QSOLC",
+   "chg_h24": 82.316
   }
  ]
 }

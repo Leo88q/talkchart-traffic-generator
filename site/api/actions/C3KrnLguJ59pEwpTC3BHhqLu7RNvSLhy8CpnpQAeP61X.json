@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/KM_+62.png",
+  "title": "TalkChart: KM (+61.8%) — Solana On-Chain Radar",
+  "description": "KM разрывает: +61.8% за 24ч. ликвидность тонкая ($82.4K) — движения будут резкими.\n\nОбъём: $364.8K · Ликвидность: $82.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп KM (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
