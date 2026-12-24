@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LEAR_-19.png",
+  "title": "TalkChart: LEAR (-19.4%) — Solana On-Chain Radar",
+  "description": "LEAR теряет -19.4% за сутки. давление продаж нарастает. объём $2.63M больше капы в 22.6× — бумага в огне. ликвидность тонкая ($30.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $2.63M · Ликвидность: $30.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LEAR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

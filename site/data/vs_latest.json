@@ -1,17 +1,17 @@
 {
-  "slug": "monkey-vs-dough",
+  "slug": "play-vs-ladder",
   "token1": {
-    "symbol": "Monkey",
-    "change_24h": 2680.252,
-    "address": "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe",
-    "volume": 1771106.46061439
+    "symbol": "PLAY",
+    "change_24h": 1120.774,
+    "address": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
+    "volume": 1691681.5232851
   },
   "token2": {
-    "symbol": "DOUGH",
-    "change_24h": 782.67,
-    "address": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-    "volume": 983777.563854634
+    "symbol": "Ladder",
+    "change_24h": 684.29,
+    "address": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
+    "volume": 1084905.32814073
   },
-  "verdict": "По ончейн-метрикам TalkChart: Monkey опережает по ценовому импульсу (+2680.3% против +782.7%). Краткосрочный фаворит по совокупности факторов: Monkey.",
-  "updated_at": "2026-12-24 00:30 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: PLAY опережает по ценовому импульсу (+1120.8% против +684.3%). Краткосрочный фаворит по совокупности факторов: PLAY.",
+  "updated_at": "2026-12-24 11:39 UTC"
 }

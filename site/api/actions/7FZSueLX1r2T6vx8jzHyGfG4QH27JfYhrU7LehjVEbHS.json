@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PLAY_+1121.png",
+  "title": "TalkChart: PLAY (+1120.8%) — Solana On-Chain Radar",
+  "description": "PLAY разрывает: +1120.8% за 24ч. давление продаж нарастает. объём $1.69M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($38.8K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.69M · Ликвидность: $38.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PLAY (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

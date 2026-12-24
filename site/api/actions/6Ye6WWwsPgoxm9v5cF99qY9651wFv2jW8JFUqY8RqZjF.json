@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Ladder_+684.png",
+  "title": "TalkChart: Ladder (+684.3%) — Solana On-Chain Radar",
+  "description": "Ladder разрывает: +684.3% за 24ч. объём $1.08M больше капы в 5.7× — бумага в огне. ликвидность тонкая ($31.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.7K (168× медианы, 0ч назад). нетто китов за сутки −$2.5K.\n\nОбъём: $1.08M · Ликвидность: $31.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Ladder (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
