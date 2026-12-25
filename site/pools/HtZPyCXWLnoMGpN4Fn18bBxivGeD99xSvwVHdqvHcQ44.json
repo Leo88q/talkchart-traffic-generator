@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
+    "name": "HELP / SOL",
+    "base_symbol": "HELP",
+    "base_name": "HELP",
+    "base_address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+    "dex": "pumpswap",
+    "price_usd": 0.0026604632951627775,
+    "created_at": "2026-12-25T07:55:21Z",
+    "fdv_usd": 2661245.20840916,
+    "reserve_usd": 117594.7422,
+    "volume_h24": 4555570.1263129,
+    "change": {
+      "h1": -5.492,
+      "h6": 9923.471,
+      "h24": 9923.471
+    },
+    "tx_h1": {
+      "buys": 3834,
+      "sells": 1821
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 4816.91,
+        "mult": 181.0,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "DMnzr8DD"
+      },
+      {
+        "kind": "sell",
+        "usd": 4438.64,
+        "mult": 166.7,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "5pUgxQGg"
+      },
+      {
+        "kind": "buy",
+        "usd": 2363.28,
+        "mult": 88.8,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FpEj6zGE"
+      },
+      {
+        "kind": "buy",
+        "usd": 1799.37,
+        "mult": 67.6,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FSKqeUfr"
+      },
+      {
+        "kind": "buy",
+        "usd": 1036.47,
+        "mult": 38.9,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "GP71ECFH"
+      }
+    ],
+    "first_seen": "2026-12-25T11:39:17+00:00",
+    "last_seen": "2026-12-25T11:39:17+00:00"
+  },
+  "narrative": "HELP разрывает: +9923.5% за 24ч. покупатели доминируют (68% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $4.56M больше капы в 1.7× — бумага в огне. ликвидность тонкая ($117.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $4.8K (181× медианы, 0ч назад). нетто китов за сутки −$4.1K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: продажа на $4.8K (181× медианы). Нетто-поток китов: $-4.1K.",
+  "updated_at": "2026-12-25T11:39:17Z"
+}

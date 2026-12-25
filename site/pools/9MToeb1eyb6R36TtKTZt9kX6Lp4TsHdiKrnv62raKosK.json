@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+    "name": "2099 / SOL",
+    "base_symbol": "2099",
+    "base_name": "2099",
+    "base_address": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+    "dex": "pumpswap",
+    "price_usd": 0.00010273728137662998,
+    "created_at": "2026-12-25T03:28:22Z",
+    "fdv_usd": 100107.912899933,
+    "reserve_usd": 23488.8702,
+    "volume_h24": 2417930.45364566,
+    "change": {
+      "h1": -40.326,
+      "h6": -78.58,
+      "h24": 286.008
+    },
+    "tx_h1": {
+      "buys": 1353,
+      "sells": 1023
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 564.7,
+        "mult": 39.3,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "8aYuDgUb"
+      },
+      {
+        "kind": "sell",
+        "usd": 319.67,
+        "mult": 22.2,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "A16qosov"
+      },
+      {
+        "kind": "sell",
+        "usd": 311.02,
+        "mult": 21.6,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "BzNNTson"
+      },
+      {
+        "kind": "sell",
+        "usd": 279.77,
+        "mult": 19.5,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "6VmHgM8t"
+      },
+      {
+        "kind": "buy",
+        "usd": 274.4,
+        "mult": 19.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "HtQRiGPq"
+      }
+    ],
+    "first_seen": "2026-12-25T11:39:17+00:00",
+    "last_seen": "2026-12-25T11:39:17+00:00"
+  },
+  "narrative": "2099 разрывает: +286.0% за 24ч. давление продаж нарастает. объём $2.42M больше капы в 24.2× — бумага в огне. ликвидность тонкая ($23.5K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $564.70 (39× медианы, 0ч назад). нетто китов за сутки −$71.36.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $564.70 (39× медианы). Нетто-поток китов: $-71.36.",
+  "updated_at": "2026-12-25T11:39:17Z"
+}

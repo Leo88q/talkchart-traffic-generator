@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/2099_+286.png",
+  "title": "TalkChart: 2099 (+286.0%) — Solana On-Chain Radar",
+  "description": "2099 разрывает: +286.0% за 24ч. давление продаж нарастает. объём $2.42M больше капы в 24.2× — бумага в огне. ликвидность тонкая ($23.5K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $564.70 (39× медианы, 0ч назад). нетто китов за сутки −$71.36.\n\nОбъём: $2.42M · Ликвидность: $23.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп 2099 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
