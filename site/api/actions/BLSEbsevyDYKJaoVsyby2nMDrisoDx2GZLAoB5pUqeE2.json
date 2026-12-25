@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SANT_+397.png",
+  "title": "TalkChart: SANT (+396.6%) — Solana On-Chain Radar",
+  "description": "SANT разрывает: +396.6% за 24ч. объём $2.05M больше капы в 2.2× — бумага в огне. ликвидность тонкая ($68.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $2.05M · Ликвидность: $68.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SANT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

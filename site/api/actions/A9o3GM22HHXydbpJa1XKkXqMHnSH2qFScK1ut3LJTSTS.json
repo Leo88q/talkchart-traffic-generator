@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/STAMP_-37.png",
+  "title": "TalkChart: STAMP (-37.4%) — Solana On-Chain Radar",
+  "description": "STAMP в обвале: -37.4% за 24ч. объём $818.3K больше капы в 50.6× — бумага в огне. ликвидность тонкая ($8.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $818.3K · Ликвидность: $8.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп STAMP (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=A9o3GM22HHXydbpJa1XKkXqMHnSH2qFScK1ut3LJTSTS"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
