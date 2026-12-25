@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/ZOGE_+46.png",
+  "title": "TalkChart: ZOGE (+46.4%) — Solana On-Chain Radar",
+  "description": "ZOGE разрывает: +46.4% за 24ч. продают в рынок (94% сделок за час). суточный памп остывает. ликвидность тонкая ($84.4K) — движения будут резкими. крупная сделка на фоне ленты: купил $538.88 (5093× медианы, 1ч назад). нетто китов за сутки +$1.5K.\n\nОбъём: $116.0K · Ликвидность: $84.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп ZOGE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

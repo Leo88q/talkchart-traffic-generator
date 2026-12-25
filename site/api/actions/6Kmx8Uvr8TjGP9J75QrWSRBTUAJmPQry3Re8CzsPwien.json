@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/GOAT_+323.png",
+  "title": "TalkChart: GOAT (+323.1%) — Solana On-Chain Radar",
+  "description": "GOAT разрывает: +323.1% за 24ч. покупатели доминируют (65% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $829.8K больше капы в 7.2× — бумага в огне. ликвидность тонкая ($23.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $756.94 (53× медианы, 1ч назад). нетто китов за сутки −$115.48.\n\nОбъём: $829.8K · Ликвидность: $23.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп GOAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6Kmx8Uvr8TjGP9J75QrWSRBTUAJmPQry3Re8CzsPwien"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

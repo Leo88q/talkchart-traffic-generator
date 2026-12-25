@@ -1,17 +1,17 @@
 {
-  "slug": "ladder-vs-play",
+  "slug": "goat-vs-jesus",
   "token1": {
-    "symbol": "Ladder",
-    "change_24h": 667.189,
-    "address": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
-    "volume": 1320188.64875398
+    "symbol": "GOAT",
+    "change_24h": 323.133,
+    "address": "6Kmx8Uvr8TjGP9J75QrWSRBTUAJmPQry3Re8CzsPwien",
+    "volume": 829756.094879645
   },
   "token2": {
-    "symbol": "PLAY",
-    "change_24h": 185.225,
-    "address": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
-    "volume": 1562015.51326276
+    "symbol": "JESUS",
+    "change_24h": 257.685,
+    "address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
+    "volume": 299925.148957778
   },
-  "verdict": "По ончейн-метрикам TalkChart: Ladder опережает по ценовому импульсу (+667.2% против +185.2%). Краткосрочный фаворит по совокупности факторов: Ladder.",
-  "updated_at": "2026-12-24 18:54 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: GOAT опережает по ценовому импульсу (+323.1% против +257.7%). Краткосрочный фаворит по совокупности факторов: GOAT.",
+  "updated_at": "2026-12-25 00:23 UTC"
 }

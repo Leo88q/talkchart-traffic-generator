@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-24T18:54:03+00:00",
+ "generated_at": "2026-12-25T00:23:14+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-24/Ladder.mp4",
-   "latest_file": "videos/latest/Ladder.mp4",
-   "symbol": "Ladder",
-   "chg_h24": 667.189
+   "file": "videos/2026-12-25/GOAT.mp4",
+   "latest_file": "videos/latest/GOAT.mp4",
+   "symbol": "GOAT",
+   "chg_h24": 323.133
   },
   {
-   "file": "videos/2026-12-24/PLAY.mp4",
-   "latest_file": "videos/latest/PLAY.mp4",
-   "symbol": "PLAY",
-   "chg_h24": 185.225
+   "file": "videos/2026-12-25/JESUS.mp4",
+   "latest_file": "videos/latest/JESUS.mp4",
+   "symbol": "JESUS",
+   "chg_h24": 257.685
   },
   {
-   "file": "videos/2026-12-24/QSOLC.mp4",
-   "latest_file": "videos/latest/QSOLC.mp4",
-   "symbol": "QSOLC",
-   "chg_h24": 82.316
+   "file": "videos/2026-12-25/ZECT.mp4",
+   "latest_file": "videos/latest/ZECT.mp4",
+   "symbol": "ZECT",
+   "chg_h24": 237.225
   }
  ]
 }

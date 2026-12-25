@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PAIR_+36.png",
+  "title": "TalkChart: PAIR (+36.3%) — Solana On-Chain Radar",
+  "description": "PAIR разрывает: +36.3% за 24ч. давление продаж нарастает. объём $1.54M больше капы в 46.9× — бумага в огне. ликвидность тонкая ($12.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.54M · Ликвидность: $12.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PAIR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DLmcggCMbDhkTk7SgQBbvnXMwNboFDXVdWhazzSXNG67"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

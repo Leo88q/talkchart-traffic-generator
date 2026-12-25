@@ -1,0 +1,75 @@
+{
+  "pool": {
+    "address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+    "name": "ZOGE / ZEC",
+    "base_symbol": "ZOGE",
+    "base_name": "ZOGE",
+    "base_address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+    "dex": "raydium",
+    "price_usd": 0.001479461681115277,
+    "created_at": "2026-12-07T22:31:03Z",
+    "fdv_usd": 1479551.42310031,
+    "reserve_usd": 84443.4701,
+    "volume_h24": 115961.776016885,
+    "change": {
+      "h1": 1.99,
+      "h6": 5.268,
+      "h24": 46.394
+    },
+    "tx_h1": {
+      "buys": 25,
+      "sells": 366
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 538.88,
+        "mult": 5092.8,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "DGnUCYvU"
+      },
+      {
+        "kind": "buy",
+        "usd": 468.07,
+        "mult": 4423.6,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "7zQ6SA5E"
+      },
+      {
+        "kind": "buy",
+        "usd": 434.55,
+        "mult": 4106.8,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "GmW1BgP7"
+      },
+      {
+        "kind": "buy",
+        "usd": 350.55,
+        "mult": 3312.9,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "DGnUCYvU"
+      },
+      {
+        "kind": "sell",
+        "usd": 278.31,
+        "mult": 2630.2,
+        "whale": false,
+        "hours_ago": 0.6,
+        "addr8": "FxtHsv8M"
+      }
+    ],
+    "first_seen": "2026-12-25T00:23:03+00:00",
+    "last_seen": "2026-12-25T00:23:03+00:00"
+  },
+  "narrative": "ZOGE разрывает: +46.4% за 24ч. продают в рынок (94% сделок за час). суточный памп остывает. ликвидность тонкая ($84.4K) — движения будут резкими. крупная сделка на фоне ленты: купил $538.88 (5093× медианы, 1ч назад). нетто китов за сутки +$1.5K.",
+  "flags": [
+    "тонкая ликвидность",
+    "давление продаж"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $538.88 (5093× медианы). Нетто-поток китов: +$1.5K.",
+  "updated_at": "2026-12-25T00:23:03Z"
+}
