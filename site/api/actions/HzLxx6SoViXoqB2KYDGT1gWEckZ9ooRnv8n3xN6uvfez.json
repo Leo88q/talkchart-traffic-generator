@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/$1_+7.png",
+  "title": "TalkChart: $1 (+6.8%) — Solana On-Chain Radar",
+  "description": "$1 в боковике: +6.8% за сутки. покупатели доминируют (70% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. ликвидность тонкая ($225.7K) — движения будут резкими.\n\nОбъём: $104.8K · Ликвидность: $225.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп $1 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

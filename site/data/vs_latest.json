@@ -2,16 +2,16 @@
   "slug": "help-vs-tapp",
   "token1": {
     "symbol": "HELP",
-    "change_24h": 7017.77,
+    "change_24h": 6698.014,
     "address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-    "volume": 5703132.74491327
+    "volume": 6020394.18112919
   },
   "token2": {
     "symbol": "TAPP",
-    "change_24h": 4401.347,
+    "change_24h": 2328.999,
     "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-    "volume": 4304738.62295681
+    "volume": 4978082.33775092
   },
-  "verdict": "По ончейн-метрикам TalkChart: HELP опережает по ценовому импульсу (+7017.8% против +4401.3%). Краткосрочный фаворит по совокупности факторов: HELP.",
-  "updated_at": "2026-12-26 00:11 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: HELP опережает по ценовому импульсу (+6698.0% против +2329.0%). Краткосрочный фаворит по совокупности факторов: HELP.",
+  "updated_at": "2026-12-26 06:06 UTC"
 }
