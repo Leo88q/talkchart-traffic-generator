@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-12-26T20:12:51+00:00",
+ "generated_at": "2026-12-26T23:45:53+00:00",
  "cards": [
   {
-   "file": "cards/2026-12-26/Scanny_+321.png",
+   "file": "cards/2026-12-26/ZANT_+1926.png",
+   "symbol": "ZANT",
+   "chg_h24": 1926.931,
+   "address": "4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF.html",
+   "latest_file": "cards/latest/ZANT_+1926.png"
+  },
+  {
+   "file": "cards/2026-12-26/Scanny_+221.png",
    "symbol": "Scanny",
-   "chg_h24": 321.849,
+   "chg_h24": 221.032,
    "address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
    "pool_url": "https://leo88q.github.io/content-/site/pools/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq.html",
-   "latest_file": "cards/latest/Scanny_+321.png"
+   "latest_file": "cards/latest/Scanny_+221.png"
   },
   {
-   "file": "cards/2026-12-26/Freenet_+300.png",
+   "file": "cards/2026-12-26/Freenet_+216.png",
    "symbol": "Freenet",
-   "chg_h24": 300.85,
+   "chg_h24": 216.429,
    "address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
    "pool_url": "https://leo88q.github.io/content-/site/pools/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx.html",
-   "latest_file": "cards/latest/Freenet_+300.png"
+   "latest_file": "cards/latest/Freenet_+216.png"
   },
   {
-   "file": "cards/2026-12-26/$1_+264.png",
-   "symbol": "$1",
-   "chg_h24": 264.745,
-   "address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez.html",
-   "latest_file": "cards/latest/$1_+264.png"
-  },
-  {
-   "file": "cards/2026-12-26/ARRAKEEN_+232.png",
-   "symbol": "ARRAKEEN",
-   "chg_h24": 232.09,
-   "address": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah.html"
-  },
-  {
-   "file": "cards/2026-12-26/DEXDATA_+158.png",
-   "symbol": "DEXDATA",
-   "chg_h24": 158.209,
-   "address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ.html"
-  },
-  {
-   "file": "cards/2026-12-26/FlyTrader_+155.png",
+   "file": "cards/2026-12-26/FlyTrader_+195.png",
    "symbol": "FlyTrader",
-   "chg_h24": 155.839,
+   "chg_h24": 195.022,
    "address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
    "pool_url": "https://leo88q.github.io/content-/site/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz.html"
   },
   {
-   "file": "cards/2026-12-26/JESUS_-95.png",
-   "symbol": "JESUS",
-   "chg_h24": -95.376,
-   "address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN.html"
+   "file": "cards/2026-12-26/$1_+159.png",
+   "symbol": "$1",
+   "chg_h24": 159.825,
+   "address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez.html"
   },
   {
-   "file": "cards/2026-12-26/DEX_+79.png",
+   "file": "cards/2026-12-26/DEX_+146.png",
    "symbol": "DEX",
-   "chg_h24": 79.098,
+   "chg_h24": 146.217,
    "address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
    "pool_url": "https://leo88q.github.io/content-/site/pools/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH.html"
+  },
+  {
+   "file": "cards/2026-12-26/DEXDATA_+124.png",
+   "symbol": "DEXDATA",
+   "chg_h24": 124.608,
+   "address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ.html"
+  },
+  {
+   "file": "cards/2026-12-26/unpaid_-69.png",
+   "symbol": "unpaid",
+   "chg_h24": -69.377,
+   "address": "BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY.html"
   }
  ]
 }

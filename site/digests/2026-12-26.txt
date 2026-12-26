@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-26
-1. Scanny +321.8% — Scanny разрывает: +321.8% за 24ч. объём $1.06M больше капы в 10.2× — бумага в огне
-2. Freenet +300.9% — Freenet разрывает: +300.9% за 24ч. объём $2.78M больше капы в 28.6× — бумага в огне
-3. $1 +264.7% — $1 разрывает: +264.7% за 24ч.
-4. ARRAKEEN +232.1% — ARRAKEEN разрывает: +232.1% за 24ч. давление продаж нарастает
-5. DEXDATA +158.2% — DEXDATA разрывает: +158.2% за 24ч. давление продаж нарастает
+1. ZANT +1926.9% — ZANT разрывает: +1926.9% за 24ч. ускорение в последнем часе
+2. Scanny +221.0% — Scanny разрывает: +221.0% за 24ч. давление продаж нарастает
+3. Freenet +216.4% — Freenet разрывает: +216.4% за 24ч. объём $2.86M больше капы в 37.2× — бумага в огне
+4. FlyTrader +195.0% — FlyTrader разрывает: +195.0% за 24ч. давление продаж нарастает
+5. $1 +159.8% — $1 разрывает: +159.8% за 24ч. покупатели доминируют (63% сделок за час)
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site
