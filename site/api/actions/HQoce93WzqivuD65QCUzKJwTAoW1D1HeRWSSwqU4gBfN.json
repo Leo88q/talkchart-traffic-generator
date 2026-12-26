@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/TAPP_+4401.png",
+  "title": "TalkChart: TAPP (+4401.3%) — Solana On-Chain Radar",
+  "description": "TAPP разрывает: +4401.3% за 24ч. ускорение в последнем часе. объём $4.30M больше капы в 3.7× — бумага в огне. ликвидность тонкая ($83.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $4.30M · Ликвидность: $83.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп TAPP (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

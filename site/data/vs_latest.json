@@ -1,17 +1,17 @@
 {
-  "slug": "help-vs-jellyt",
+  "slug": "help-vs-tapp",
   "token1": {
     "symbol": "HELP",
-    "change_24h": 7510.328,
+    "change_24h": 7017.77,
     "address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-    "volume": 5415512.39343268
+    "volume": 5703132.74491327
   },
   "token2": {
-    "symbol": "JELLYT",
-    "change_24h": 2690.733,
-    "address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-    "volume": 4549639.54909474
+    "symbol": "TAPP",
+    "change_24h": 4401.347,
+    "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+    "volume": 4304738.62295681
   },
-  "verdict": "По ончейн-метрикам TalkChart: HELP опережает по ценовому импульсу (+7510.3% против +2690.7%). Краткосрочный фаворит по совокупности факторов: HELP.",
-  "updated_at": "2026-12-25 18:48 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: HELP опережает по ценовому импульсу (+7017.8% против +4401.3%). Краткосрочный фаворит по совокупности факторов: HELP.",
+  "updated_at": "2026-12-26 00:11 UTC"
 }
