@@ -1,17 +1,17 @@
 {
-  "slug": "tapp-vs-freenet",
+  "slug": "scanny-vs-freenet",
   "token1": {
-    "symbol": "TAPP",
-    "change_24h": 3146.007,
-    "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-    "volume": 5493334.30230131
+    "symbol": "Scanny",
+    "change_24h": 321.849,
+    "address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+    "volume": 1064313.19991885
   },
   "token2": {
     "symbol": "Freenet",
-    "change_24h": 638.083,
+    "change_24h": 300.85,
     "address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
-    "volume": 2531658.60864554
+    "volume": 2784142.43271677
   },
-  "verdict": "По ончейн-метрикам TalkChart: TAPP опережает по ценовому импульсу (+3146.0% против +638.1%). Кроме того, у TAPP существенно глубже пул ликвидности ($73.0K против $32.0K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: TAPP.",
-  "updated_at": "2026-12-26 14:59 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Scanny опережает по ценовому импульсу (+321.8% против +300.9%). Краткосрочный фаворит по совокупности факторов: Scanny.",
+  "updated_at": "2026-12-26 20:13 UTC"
 }

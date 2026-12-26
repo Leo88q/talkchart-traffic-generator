@@ -1,10 +1,10 @@
 Solana · история дня · 2026-12-26
-1. TAPP +3146.0% — TAPP разрывает: +3146.0% за 24ч. давление продаж нарастает
-2. Freenet +638.1% — Freenet разрывает: +638.1% за 24ч. объём $2.53M больше капы в 14.1× — бумага в огне
-3. ARRAKEEN +578.4% — ARRAKEEN разрывает: +578.4% за 24ч. покупатели доминируют (79% сделок за час)
-4. FlyTrader +556.9% — FlyTrader разрывает: +556.9% за 24ч. объём $1.63M больше капы в 9.8× — бумага в огне
-5. GOAT +543.0% — GOAT разрывает: +543.0% за 24ч. давление продаж нарастает
+1. Scanny +321.8% — Scanny разрывает: +321.8% за 24ч. объём $1.06M больше капы в 10.2× — бумага в огне
+2. Freenet +300.9% — Freenet разрывает: +300.9% за 24ч. объём $2.78M больше капы в 28.6× — бумага в огне
+3. $1 +264.7% — $1 разрывает: +264.7% за 24ч.
+4. ARRAKEEN +232.1% — ARRAKEEN разрывает: +232.1% за 24ч. давление продаж нарастает
+5. DEXDATA +158.2% — DEXDATA разрывает: +158.2% за 24ч. давление продаж нарастает
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site
