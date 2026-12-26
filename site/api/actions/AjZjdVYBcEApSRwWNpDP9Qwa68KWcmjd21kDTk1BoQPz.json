@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FlyTrader_+557.png",
+  "title": "TalkChart: FlyTrader (+556.9%) — Solana On-Chain Radar",
+  "description": "FlyTrader разрывает: +556.9% за 24ч. объём $1.63M больше капы в 9.8× — бумага в огне. ликвидность тонкая ($29.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $410.09 (28× медианы, 0ч назад). нетто китов за сутки −$1.3K.\n\nОбъём: $1.63M · Ликвидность: $29.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FlyTrader (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

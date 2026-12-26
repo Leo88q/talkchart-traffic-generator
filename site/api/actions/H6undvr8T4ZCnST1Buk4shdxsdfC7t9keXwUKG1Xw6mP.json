@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FMM_+79.png",
+  "title": "TalkChart: FMM (+78.9%) — Solana On-Chain Radar",
+  "description": "FMM разрывает: +78.9% за 24ч. давление продаж нарастает. объём $1.92M больше капы в 44.8× — бумага в огне. ликвидность тонкая ($14.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.92M · Ликвидность: $14.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FMM (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-26T06:06:12+00:00",
+ "generated_at": "2026-12-26T14:59:12+00:00",
  "videos": [
-  {
-   "file": "videos/2026-12-26/HELP.mp4",
-   "latest_file": "videos/latest/HELP.mp4",
-   "symbol": "HELP",
-   "chg_h24": 6698.014
-  },
   {
    "file": "videos/2026-12-26/TAPP.mp4",
    "latest_file": "videos/latest/TAPP.mp4",
    "symbol": "TAPP",
-   "chg_h24": 2328.999
+   "chg_h24": 3146.007
   },
   {
-   "file": "videos/2026-12-26/GOAT.mp4",
-   "latest_file": "videos/latest/GOAT.mp4",
-   "symbol": "GOAT",
-   "chg_h24": 675.217
+   "file": "videos/2026-12-26/Freenet.mp4",
+   "latest_file": "videos/latest/Freenet.mp4",
+   "symbol": "Freenet",
+   "chg_h24": 638.083
+  },
+  {
+   "file": "videos/2026-12-26/ARRAKEEN.mp4",
+   "latest_file": "videos/latest/ARRAKEEN.mp4",
+   "symbol": "ARRAKEEN",
+   "chg_h24": 578.441
   }
  ]
 }

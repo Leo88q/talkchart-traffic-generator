@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/ARRAKEEN_+578.png",
+  "title": "TalkChart: ARRAKEEN (+578.4%) — Solana On-Chain Radar",
+  "description": "ARRAKEEN разрывает: +578.4% за 24ч. покупатели доминируют (79% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. ликвидность тонкая ($86.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.65M · Ликвидность: $86.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп ARRAKEEN (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

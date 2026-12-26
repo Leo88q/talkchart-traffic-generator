@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Scanny_+286.png",
+  "title": "TalkChart: Scanny (+286.1%) — Solana On-Chain Radar",
+  "description": "Scanny разрывает: +286.1% за 24ч. объём $949.8K больше капы в 10.0× — бумага в огне. ликвидность тонкая ($21.4K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $493.54 (40× медианы, 0ч назад). нетто китов за сутки +$565.92.\n\nОбъём: $949.8K · Ликвидность: $21.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Scanny (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

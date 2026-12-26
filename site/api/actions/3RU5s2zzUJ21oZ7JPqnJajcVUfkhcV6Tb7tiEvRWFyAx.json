@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Freenet_+638.png",
+  "title": "TalkChart: Freenet (+638.1%) — Solana On-Chain Radar",
+  "description": "Freenet разрывает: +638.1% за 24ч. объём $2.53M больше капы в 14.1× — бумага в огне. ликвидность тонкая ($32.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $399.19 (50× медианы, 0ч назад). нетто китов за сутки −$123.26.\n\nОбъём: $2.53M · Ликвидность: $32.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Freenet (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

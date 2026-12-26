@@ -1,17 +1,17 @@
 {
-  "slug": "help-vs-tapp",
+  "slug": "tapp-vs-freenet",
   "token1": {
-    "symbol": "HELP",
-    "change_24h": 6698.014,
-    "address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-    "volume": 6020394.18112919
+    "symbol": "TAPP",
+    "change_24h": 3146.007,
+    "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+    "volume": 5493334.30230131
   },
   "token2": {
-    "symbol": "TAPP",
-    "change_24h": 2328.999,
-    "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-    "volume": 4978082.33775092
+    "symbol": "Freenet",
+    "change_24h": 638.083,
+    "address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+    "volume": 2531658.60864554
   },
-  "verdict": "По ончейн-метрикам TalkChart: HELP опережает по ценовому импульсу (+6698.0% против +2329.0%). Краткосрочный фаворит по совокупности факторов: HELP.",
-  "updated_at": "2026-12-26 06:06 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: TAPP опережает по ценовому импульсу (+3146.0% против +638.1%). Кроме того, у TAPP существенно глубже пул ликвидности ($73.0K против $32.0K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: TAPP.",
+  "updated_at": "2026-12-26 14:59 UTC"
 }

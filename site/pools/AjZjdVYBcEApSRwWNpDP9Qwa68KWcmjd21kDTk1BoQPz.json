@@ -1,0 +1,68 @@
+{
+  "pool": {
+    "address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+    "name": "FlyTrader / SOL",
+    "base_symbol": "FlyTrader",
+    "base_name": "FlyTrader",
+    "base_address": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+    "dex": "pumpswap",
+    "price_usd": 0.00016906296195920228,
+    "created_at": "2026-12-26T05:26:48Z",
+    "fdv_usd": 166576.027227404,
+    "reserve_usd": 29725.6717,
+    "volume_h24": 1633864.66461405,
+    "change": {
+      "h1": -3.821,
+      "h6": 31.276,
+      "h24": 556.858
+    },
+    "tx_h1": {
+      "buys": 485,
+      "sells": 335
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 410.09,
+        "mult": 28.5,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "316R49Ar"
+      },
+      {
+        "kind": "sell",
+        "usd": 369.07,
+        "mult": 25.6,
+        "whale": false,
+        "hours_ago": 0.4,
+        "addr8": "6aPkndf2"
+      },
+      {
+        "kind": "sell",
+        "usd": 272.08,
+        "mult": 18.9,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "8rCYaBvq"
+      },
+      {
+        "kind": "sell",
+        "usd": 255.37,
+        "mult": 17.7,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "CDbQeL7n"
+      }
+    ],
+    "first_seen": "2026-12-26T14:59:01+00:00",
+    "last_seen": "2026-12-26T14:59:01+00:00"
+  },
+  "narrative": "FlyTrader разрывает: +556.9% за 24ч. объём $1.63M больше капы в 9.8× — бумага в огне. ликвидность тонкая ($29.7K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $410.09 (28× медианы, 0ч назад). нетто китов за сутки −$1.3K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 4 (0 покупок, 4 продаж). Крупнейшая: продажа на $410.09 (28× медианы). Нетто-поток китов: $-1.3K.",
+  "updated_at": "2026-12-26T14:59:01Z"
+}
