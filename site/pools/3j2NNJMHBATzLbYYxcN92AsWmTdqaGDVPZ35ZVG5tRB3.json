@@ -1,0 +1,51 @@
+{
+  "pool": {
+    "address": "3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3",
+    "name": "Cryptokoin / SOL",
+    "base_symbol": "Cryptokoin",
+    "base_name": "Cryptokoin",
+    "base_address": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
+    "dex": "pumpswap",
+    "price_usd": 6.2538081754894434e-06,
+    "created_at": "2026-12-26T23:31:44Z",
+    "fdv_usd": 6186.9108472021,
+    "reserve_usd": 4636.8174,
+    "volume_h24": 1203524.23646907,
+    "change": {
+      "h1": -12.17,
+      "h6": -35.047,
+      "h24": -75.614
+    },
+    "tx_h1": {
+      "buys": 30,
+      "sells": 34
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 321.93,
+        "mult": 86.4,
+        "whale": false,
+        "hours_ago": 2.0,
+        "addr8": "6HRXKEeH"
+      },
+      {
+        "kind": "buy",
+        "usd": 276.95,
+        "mult": 74.3,
+        "whale": false,
+        "hours_ago": 2.0,
+        "addr8": "6HRXKEeH"
+      }
+    ],
+    "first_seen": "2026-12-27T15:27:15+00:00",
+    "last_seen": "2026-12-27T15:27:15+00:00"
+  },
+  "narrative": "Cryptokoin в обвале: -75.6% за 24ч. давление продаж нарастает. объём $1.20M больше капы в 194.5× — бумага в огне. ликвидность тонкая ($4.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $321.93 (86× медианы, 2ч назад). нетто китов за сутки −$44.98.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 2 (1 покупок, 1 продаж). Крупнейшая: продажа на $321.93 (86× медианы). Нетто-поток китов: $-44.98.",
+  "updated_at": "2026-12-27T15:27:15Z"
+}

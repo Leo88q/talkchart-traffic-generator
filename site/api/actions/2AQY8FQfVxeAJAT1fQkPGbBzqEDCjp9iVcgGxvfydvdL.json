@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/OpiumBird_+102.png",
+  "title": "TalkChart: OpiumBird (+102.1%) — Solana On-Chain Radar",
+  "description": "OpiumBird разрывает: +102.1% за 24ч. ускорение в последнем часе. ликвидность тонкая ($98.5K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.7K (378× медианы, 0ч назад). нетто китов за сутки −$185.83.\n\nОбъём: $501.0K · Ликвидность: $98.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп OpiumBird (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

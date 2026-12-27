@@ -1,0 +1,75 @@
+{
+  "pool": {
+    "address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+    "name": "OpiumBird / SOL",
+    "base_symbol": "OpiumBird",
+    "base_name": "OpiumBird",
+    "base_address": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
+    "dex": "pumpswap",
+    "price_usd": 0.0009966122223867748,
+    "created_at": "2026-01-23T21:17:03Z",
+    "fdv_usd": 1005401.92727156,
+    "reserve_usd": 98532.7293,
+    "volume_h24": 500967.717246452,
+    "change": {
+      "h1": 7.806,
+      "h6": 22.256,
+      "h24": 102.128
+    },
+    "tx_h1": {
+      "buys": 557,
+      "sells": 436
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 3739.25,
+        "mult": 377.8,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "6eUrvaEk"
+      },
+      {
+        "kind": "sell",
+        "usd": 3229.53,
+        "mult": 326.3,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "B2Xufwpn"
+      },
+      {
+        "kind": "sell",
+        "usd": 1026.4,
+        "mult": 103.7,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "EekowcBi"
+      },
+      {
+        "kind": "buy",
+        "usd": 945.85,
+        "mult": 95.6,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "ABiDvGC5"
+      },
+      {
+        "kind": "sell",
+        "usd": 615.0,
+        "mult": 62.1,
+        "whale": false,
+        "hours_ago": 0.3,
+        "addr8": "BGwCEJi1"
+      }
+    ],
+    "first_seen": "2026-12-27T15:27:15+00:00",
+    "last_seen": "2026-12-27T15:27:15+00:00"
+  },
+  "narrative": "OpiumBird разрывает: +102.1% за 24ч. ускорение в последнем часе. ликвидность тонкая ($98.5K) — движения будут резкими. крупная сделка на фоне ленты: купил $3.7K (378× медианы, 0ч назад). нетто китов за сутки −$185.83.",
+  "flags": [
+    "тонкая ликвидность",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $3.7K (378× медианы). Нетто-поток китов: $-185.83.",
+  "updated_at": "2026-12-27T15:27:15Z"
+}

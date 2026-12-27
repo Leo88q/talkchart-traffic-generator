@@ -1,17 +1,17 @@
 {
-  "slug": "486-vs-dex",
+  "slug": "hedwig-vs-486",
   "token1": {
-    "symbol": "486",
-    "change_24h": 294.018,
-    "address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-    "volume": 153717.079543381
+    "symbol": "Hedwig",
+    "change_24h": 2574.018,
+    "address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
+    "volume": 2392830.62319694
   },
   "token2": {
-    "symbol": "DEX",
-    "change_24h": 190.421,
-    "address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
-    "volume": 1017769.734661
+    "symbol": "486",
+    "change_24h": 161.488,
+    "address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+    "volume": 248799.164298346
   },
-  "verdict": "По ончейн-метрикам TalkChart: 486 опережает по ценовому импульсу (+294.0% против +190.4%). Кроме того, у 486 существенно глубже пул ликвидности ($43.4K против $18.7K), что снижает риск проскальзывания. Кроме того, у DEX соотношение объёма к TVL 54.5× указывает на повышенный спекулятивный накал. Краткосрочный фаворит по совокупности факторов: 486.",
-  "updated_at": "2026-12-27 05:57 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Hedwig опережает по ценовому импульсу (+2574.0% против +161.5%). Кроме того, у Hedwig объём превышает ликвидность в 39.5× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: Hedwig.",
+  "updated_at": "2026-12-27 15:27 UTC"
 }

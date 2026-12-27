@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Hedwig_+2574.png",
+  "title": "TalkChart: Hedwig (+2574.0%) — Solana On-Chain Radar",
+  "description": "Hedwig разрывает: +2574.0% за 24ч. покупатели доминируют (63% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $2.39M больше капы в 3.5× — бумага в огне. ликвидность тонкая ($60.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $729.77 (108× медианы, 0ч назад). нетто китов за сутки +$1.0K.\n\nОбъём: $2.39M · Ликвидность: $60.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Hedwig (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

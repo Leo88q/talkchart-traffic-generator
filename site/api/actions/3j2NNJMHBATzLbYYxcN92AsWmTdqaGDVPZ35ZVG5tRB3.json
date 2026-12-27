@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Cryptokoin_-76.png",
+  "title": "TalkChart: Cryptokoin (-75.6%) — Solana On-Chain Radar",
+  "description": "Cryptokoin в обвале: -75.6% за 24ч. давление продаж нарастает. объём $1.20M больше капы в 194.5× — бумага в огне. ликвидность тонкая ($4.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $321.93 (86× медианы, 2ч назад). нетто китов за сутки −$44.98.\n\nОбъём: $1.20M · Ликвидность: $4.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Cryptokoin (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
