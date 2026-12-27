@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
+    "name": "TESTNET / SOL",
+    "base_symbol": "TESTNET",
+    "base_name": "TESTNET",
+    "base_address": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
+    "dex": "pumpswap",
+    "price_usd": 0.00013231223307360923,
+    "created_at": "2026-12-27T06:15:04Z",
+    "fdv_usd": 131621.284853452,
+    "reserve_usd": 25046.3621,
+    "volume_h24": 782672.675098814,
+    "change": {
+      "h1": 58.458,
+      "h6": 3.287,
+      "h24": 499.307
+    },
+    "tx_h1": {
+      "buys": 502,
+      "sells": 403
+    },
+    "whales": [
+      {
+        "kind": "sell",
+        "usd": 895.03,
+        "mult": 89.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "FwcqFgwp"
+      },
+      {
+        "kind": "sell",
+        "usd": 378.34,
+        "mult": 37.7,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "6bzAN53b"
+      },
+      {
+        "kind": "sell",
+        "usd": 365.09,
+        "mult": 36.4,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "9zCoV9oo"
+      },
+      {
+        "kind": "sell",
+        "usd": 324.1,
+        "mult": 32.3,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "3qphao9q"
+      },
+      {
+        "kind": "buy",
+        "usd": 302.37,
+        "mult": 30.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "E7gozEiA"
+      }
+    ],
+    "first_seen": "2026-12-27T20:45:27+00:00",
+    "last_seen": "2026-12-27T20:45:27+00:00"
+  },
+  "narrative": "TESTNET разрывает: +499.3% за 24ч. объём $782.7K больше капы в 5.9× — бумага в огне. ликвидность тонкая ($25.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $895.03 (89× медианы, 0ч назад). нетто китов за сутки −$1.7K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (1 покупок, 4 продаж). Крупнейшая: продажа на $895.03 (89× медианы). Нетто-поток китов: $-1.7K.",
+  "updated_at": "2026-12-27T20:45:27Z"
+}

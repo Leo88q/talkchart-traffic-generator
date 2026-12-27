@@ -1,17 +1,17 @@
 {
-  "slug": "hedwig-vs-486",
+  "slug": "hedwig-vs-testnet",
   "token1": {
     "symbol": "Hedwig",
-    "change_24h": 2574.018,
+    "change_24h": 1368.001,
     "address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
-    "volume": 2392830.62319694
+    "volume": 3432390.84920792
   },
   "token2": {
-    "symbol": "486",
-    "change_24h": 161.488,
-    "address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-    "volume": 248799.164298346
+    "symbol": "TESTNET",
+    "change_24h": 499.307,
+    "address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
+    "volume": 782672.675098814
   },
-  "verdict": "По ончейн-метрикам TalkChart: Hedwig опережает по ценовому импульсу (+2574.0% против +161.5%). Кроме того, у Hedwig объём превышает ликвидность в 39.5× — признак экстремального хайпа и волатильности. Краткосрочный фаворит по совокупности факторов: Hedwig.",
-  "updated_at": "2026-12-27 15:27 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Hedwig опережает по ценовому импульсу (+1368.0% против +499.3%). Краткосрочный фаворит по совокупности факторов: Hedwig.",
+  "updated_at": "2026-12-27 20:45 UTC"
 }

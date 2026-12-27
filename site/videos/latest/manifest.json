@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-27T15:27:27+00:00",
+ "generated_at": "2026-12-27T20:45:39+00:00",
  "videos": [
   {
    "file": "videos/2026-12-27/Hedwig.mp4",
    "latest_file": "videos/latest/Hedwig.mp4",
    "symbol": "Hedwig",
-   "chg_h24": 2574.018
+   "chg_h24": 1368.001
   },
   {
-   "file": "videos/2026-12-27/486.mp4",
-   "latest_file": "videos/latest/486.mp4",
-   "symbol": "486",
-   "chg_h24": 161.488
+   "file": "videos/2026-12-27/TESTNET.mp4",
+   "latest_file": "videos/latest/TESTNET.mp4",
+   "symbol": "TESTNET",
+   "chg_h24": 499.307
   },
   {
    "file": "videos/2026-12-27/OpiumBird.mp4",
    "latest_file": "videos/latest/OpiumBird.mp4",
    "symbol": "OpiumBird",
-   "chg_h24": 102.128
+   "chg_h24": 115.738
   }
  ]
 }

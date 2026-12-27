@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-12-27T15:27:16+00:00",
+ "generated_at": "2026-12-27T20:45:28+00:00",
  "cards": [
   {
-   "file": "cards/2026-12-27/Hedwig_+2574.png",
+   "file": "cards/2026-12-27/Hedwig_+1368.png",
    "symbol": "Hedwig",
-   "chg_h24": 2574.018,
+   "chg_h24": 1368.001,
    "address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
    "pool_url": "https://leo88q.github.io/content-/site/pools/B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q.html",
-   "latest_file": "cards/latest/Hedwig_+2574.png"
+   "latest_file": "cards/latest/Hedwig_+1368.png"
   },
   {
-   "file": "cards/2026-12-27/486_+161.png",
-   "symbol": "486",
-   "chg_h24": 161.488,
-   "address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM.html",
-   "latest_file": "cards/latest/486_+161.png"
+   "file": "cards/2026-12-27/TESTNET_+499.png",
+   "symbol": "TESTNET",
+   "chg_h24": 499.307,
+   "address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa.html",
+   "latest_file": "cards/latest/TESTNET_+499.png"
   },
   {
-   "file": "cards/2026-12-27/OpiumBird_+102.png",
+   "file": "cards/2026-12-27/OpiumBird_+115.png",
    "symbol": "OpiumBird",
-   "chg_h24": 102.128,
+   "chg_h24": 115.738,
    "address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
    "pool_url": "https://leo88q.github.io/content-/site/pools/2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL.html",
-   "latest_file": "cards/latest/OpiumBird_+102.png"
+   "latest_file": "cards/latest/OpiumBird_+115.png"
+  },
+  {
+   "file": "cards/2026-12-27/486_+108.png",
+   "symbol": "486",
+   "chg_h24": 108.804,
+   "address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM.html"
   },
   {
    "file": "cards/2026-12-27/1SOL_-99.png",
    "symbol": "1SOL",
-   "chg_h24": -99.154,
+   "chg_h24": -99.131,
    "address": "7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg",
    "pool_url": "https://leo88q.github.io/content-/site/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg.html"
   },
   {
-   "file": "cards/2026-12-27/Happyfeet_-82.png",
-   "symbol": "Happyfeet",
-   "chg_h24": -82.43,
-   "address": "372ipPQNciizt1d6kPAiAmUFNMng61wLM79nCMmTxydJ",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/372ipPQNciizt1d6kPAiAmUFNMng61wLM79nCMmTxydJ.html"
-  },
-  {
-   "file": "cards/2026-12-27/BLASTED_-80.png",
-   "symbol": "BLASTED",
-   "chg_h24": -80.058,
-   "address": "E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ.html"
-  },
-  {
-   "file": "cards/2026-12-27/Cryptokoin_-75.png",
+   "file": "cards/2026-12-27/Cryptokoin_-77.png",
    "symbol": "Cryptokoin",
-   "chg_h24": -75.614,
+   "chg_h24": -77.232,
    "address": "3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3",
    "pool_url": "https://leo88q.github.io/content-/site/pools/3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3.html"
   },
   {
-   "file": "cards/2026-12-27/$1_+73.png",
-   "symbol": "$1",
-   "chg_h24": 73.27,
-   "address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez.html"
+   "file": "cards/2026-12-27/TAPP_-69.png",
+   "symbol": "TAPP",
+   "chg_h24": -69.492,
+   "address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN.html"
+  },
+  {
+   "file": "cards/2026-12-27/JELLYT_-49.png",
+   "symbol": "JELLYT",
+   "chg_h24": -49.27,
+   "address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv.html"
   }
  ]
 }
