@@ -1,17 +1,17 @@
 {
-  "slug": "zant-vs-scanny",
+  "slug": "486-vs-dex",
   "token1": {
-    "symbol": "ZANT",
-    "change_24h": 1926.931,
-    "address": "4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
-    "volume": 1497988.9502156
+    "symbol": "486",
+    "change_24h": 294.018,
+    "address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+    "volume": 153717.079543381
   },
   "token2": {
-    "symbol": "Scanny",
-    "change_24h": 221.032,
-    "address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
-    "volume": 1157708.42936629
+    "symbol": "DEX",
+    "change_24h": 190.421,
+    "address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
+    "volume": 1017769.734661
   },
-  "verdict": "По ончейн-метрикам TalkChart: ZANT опережает по ценовому импульсу (+1926.9% против +221.0%). Кроме того, у ZANT существенно глубже пул ликвидности ($101.9K против $19.7K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: ZANT.",
-  "updated_at": "2026-12-26 23:46 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: 486 опережает по ценовому импульсу (+294.0% против +190.4%). Кроме того, у 486 существенно глубже пул ликвидности ($43.4K против $18.7K), что снижает риск проскальзывания. Кроме того, у DEX соотношение объёма к TVL 54.5× указывает на повышенный спекулятивный накал. Краткосрочный фаворит по совокупности факторов: 486.",
+  "updated_at": "2026-12-27 05:57 UTC"
 }

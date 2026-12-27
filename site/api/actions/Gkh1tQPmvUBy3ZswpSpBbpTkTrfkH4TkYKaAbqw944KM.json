@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/486_+294.png",
+  "title": "TalkChart: 486 (+294.0%) — Solana On-Chain Radar",
+  "description": "486 разрывает: +294.0% за 24ч. ускорение в последнем часе. покупатели доминируют (66% сделок за час). ликвидность тонкая ($43.4K) — движения будут резкими. крупная сделка на фоне ленты: продал $1.6K (110× медианы, 0ч назад). нетто китов за сутки −$3.9K.\n\nОбъём: $153.7K · Ликвидность: $43.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп 486 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

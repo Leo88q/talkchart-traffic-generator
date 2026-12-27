@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-26T23:46:01+00:00",
+ "generated_at": "2026-12-27T05:57:02+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-26/ZANT.mp4",
-   "latest_file": "videos/latest/ZANT.mp4",
-   "symbol": "ZANT",
-   "chg_h24": 1926.931
+   "file": "videos/2026-12-27/486.mp4",
+   "latest_file": "videos/latest/486.mp4",
+   "symbol": "486",
+   "chg_h24": 294.018
   },
   {
-   "file": "videos/2026-12-26/Scanny.mp4",
-   "latest_file": "videos/latest/Scanny.mp4",
-   "symbol": "Scanny",
-   "chg_h24": 221.032
+   "file": "videos/2026-12-27/DEX.mp4",
+   "latest_file": "videos/latest/DEX.mp4",
+   "symbol": "DEX",
+   "chg_h24": 190.421
   },
   {
-   "file": "videos/2026-12-26/Freenet.mp4",
-   "latest_file": "videos/latest/Freenet.mp4",
-   "symbol": "Freenet",
-   "chg_h24": 216.429
+   "file": "videos/2026-12-27/$1.mp4",
+   "latest_file": "videos/latest/$1.mp4",
+   "symbol": "$1",
+   "chg_h24": 173.027
   }
  ]
 }
