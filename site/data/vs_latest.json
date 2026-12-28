@@ -1,17 +1,17 @@
 {
-  "slug": "hedwig-vs-testnet",
+  "slug": "2027-vs-clavicular",
   "token1": {
-    "symbol": "Hedwig",
-    "change_24h": 1368.001,
-    "address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
-    "volume": 3432390.84920792
+    "symbol": "2027",
+    "change_24h": 2272.023,
+    "address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
+    "volume": 1656519.25313207
   },
   "token2": {
-    "symbol": "TESTNET",
-    "change_24h": 499.307,
-    "address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
-    "volume": 782672.675098814
+    "symbol": "CLAVICULAR",
+    "change_24h": 615.851,
+    "address": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
+    "volume": 1608210.93332643
   },
-  "verdict": "По ончейн-метрикам TalkChart: Hedwig опережает по ценовому импульсу (+1368.0% против +499.3%). Краткосрочный фаворит по совокупности факторов: Hedwig.",
-  "updated_at": "2026-12-27 20:45 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: 2027 опережает по ценовому импульсу (+2272.0% против +615.9%). Краткосрочный фаворит по совокупности факторов: 2027.",
+  "updated_at": "2026-12-28 06:52 UTC"
 }

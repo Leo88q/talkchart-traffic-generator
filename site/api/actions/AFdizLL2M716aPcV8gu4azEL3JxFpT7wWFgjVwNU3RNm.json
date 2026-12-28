@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/RUSH_+68.png",
+  "title": "TalkChart: RUSH (+67.7%) — Solana On-Chain Radar",
+  "description": "RUSH разрывает: +67.7% за 24ч. давление продаж нарастает. продают в рынок (72% сделок за час). суточный памп остывает. крупная сделка на фоне ленты: продал $358.00 (33× медианы, 1ч назад). нетто китов за сутки −$358.00.\n\nОбъём: $3.96M · Ликвидность: $409.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп RUSH (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

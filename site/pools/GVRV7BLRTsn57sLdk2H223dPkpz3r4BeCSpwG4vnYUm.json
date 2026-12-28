@@ -1,0 +1,34 @@
+{
+  "pool": {
+    "address": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
+    "name": "CLAVICULAR / SOL",
+    "base_symbol": "CLAVICULAR",
+    "base_name": "CLAVICULAR",
+    "base_address": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
+    "dex": "pumpswap",
+    "price_usd": 0.001360012047932994,
+    "created_at": "2026-12-28T01:01:24Z",
+    "fdv_usd": 1351921.21195552,
+    "reserve_usd": 78889.0067,
+    "volume_h24": 1608210.93332643,
+    "change": {
+      "h1": 15.609,
+      "h6": 615.851,
+      "h24": 615.851
+    },
+    "tx_h1": {
+      "buys": 5053,
+      "sells": 3125
+    },
+    "first_seen": "2026-12-28T06:52:01+00:00",
+    "last_seen": "2026-12-28T06:52:01+00:00"
+  },
+  "narrative": "CLAVICULAR разрывает: +615.9% за 24ч. ускорение в последнем часе. ликвидность тонкая ($78.9K) — движения будут резкими. пулу 0 дн. — чистая рулетка.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-28T06:52:02Z"
+}

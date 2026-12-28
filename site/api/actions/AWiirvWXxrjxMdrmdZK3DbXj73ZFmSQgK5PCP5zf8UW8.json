@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/LOOKSMAX_-23.png",
+  "title": "TalkChart: LOOKSMAX (-22.8%) — Solana On-Chain Radar",
+  "description": "LOOKSMAX теряет -22.8% за сутки. давление продаж нарастает. объём $2.44M больше капы в 9.7× — бумага в огне. ликвидность тонкая ($61.9K) — движения будут резкими.\n\nОбъём: $2.44M · Ликвидность: $61.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп LOOKSMAX (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

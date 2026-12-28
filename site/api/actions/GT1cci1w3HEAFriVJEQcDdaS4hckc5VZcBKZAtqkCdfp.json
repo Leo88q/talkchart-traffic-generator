@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PCT_+457.png",
+  "title": "TalkChart: PCT (+457.1%) — Solana On-Chain Radar",
+  "description": "PCT разрывает: +457.1% за 24ч. ускорение в последнем часе. объём $2.77M больше капы в 17.2× — бумага в огне. ликвидность тонкая ($29.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $579.98 (52× медианы, 0ч назад). нетто китов за сутки −$214.20.\n\nОбъём: $2.77M · Ликвидность: $29.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PCT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "pool": {
+    "address": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8",
+    "name": "LOOKSMAX / SOL",
+    "base_symbol": "LOOKSMAX",
+    "base_name": "LOOKSMAX",
+    "base_address": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+    "dex": "pumpswap",
+    "price_usd": 0.0002635639806995427,
+    "created_at": "2026-08-13T09:19:20Z",
+    "fdv_usd": 251683.883147834,
+    "reserve_usd": 61865.2944,
+    "volume_h24": 2440429.89873469,
+    "change": {
+      "h1": -12.479,
+      "h6": -82.156,
+      "h24": -22.778
+    },
+    "tx_h1": {
+      "buys": 245,
+      "sells": 226
+    },
+    "first_seen": "2026-12-28T06:52:01+00:00",
+    "last_seen": "2026-12-28T06:52:01+00:00"
+  },
+  "narrative": "LOOKSMAX теряет -22.8% за сутки. давление продаж нарастает. объём $2.44M больше капы в 9.7× — бумага в огне. ликвидность тонкая ($61.9K) — движения будут резкими.",
+  "flags": [
+    "тонкая ликвидность"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2026-12-28T06:52:02Z"
+}
