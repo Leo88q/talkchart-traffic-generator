@@ -1,6 +1,6 @@
 # TalkChart Solana Pools Directory
 
-Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
+Total pools monitored: 300. Updated 2026-12-28 19:12 UTC.
 
 - [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md) (BRK.Bx / SOL): -40.8% 24h | Vol $11.98M | Liq $61.0K
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md) (WETH / SOL): +3.5% 24h | Vol $8.82M | Liq $3.31M
@@ -8,11 +8,13 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [STONK](https://leo88q.github.io/content-/site/pools/5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz.md) (STONK / USDC): +50.4% 24h | Vol $4.78M | Liq $229.5K
 - [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md) (ZEC / SOL): +0.2% 24h | Vol $4.76M | Liq $5.24M
 - [BUFFETTCOIN](https://leo88q.github.io/content-/site/pools/BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi.md) (BUFFETTCOIN / SOL): -66.4% 24h | Vol $4.58M | Liq $7.8K
+- [2027](https://leo88q.github.io/content-/site/pools/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN.md) (2027 / SOL): +1653.8% 24h | Vol $4.16M | Liq $49.3K
 - [SPCX](https://leo88q.github.io/content-/site/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza.md) (SPCX / USDC): +2.5% 24h | Vol $4.12M | Liq $2.47M
 - [WEIGHTS](https://leo88q.github.io/content-/site/pools/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs.md) (WEIGHTS / SOL): +1551.1% 24h | Vol $4.06M | Liq $45.9K
-- [RUSH](https://leo88q.github.io/content-/site/pools/AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm.md) (RUSH / USDC): +67.7% 24h | Vol $3.96M | Liq $409.0K
+- [PCT](https://leo88q.github.io/content-/site/pools/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp.md) (PCT / SOL): +1227.6% 24h | Vol $3.95M | Liq $47.3K
 - [QSOLC](https://leo88q.github.io/content-/site/pools/9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV.md) (QSOLC / SOL): -31.4% 24h | Vol $3.62M | Liq $33.5K
 - [Jordglob](https://leo88q.github.io/content-/site/pools/EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR.md) (Jordglob / SOL): -16.9% 24h | Vol $3.61M | Liq $11.0K
+- [RUSH](https://leo88q.github.io/content-/site/pools/AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm.md) (RUSH / USDC): +49.7% 24h | Vol $3.59M | Liq $473.3K
 - [PQC](https://leo88q.github.io/content-/site/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm.md) (PQC / SOL): +170.1% 24h | Vol $3.53M | Liq $21.9K
 - [BIRB](https://leo88q.github.io/content-/site/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1.md) (BIRB / USDC): -13.6% 24h | Vol $3.45M | Liq $1.72M
 - [Punch](https://leo88q.github.io/content-/site/pools/AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss.md) (Punch / SOL): +82.3% 24h | Vol $3.43M | Liq $89.1K
@@ -21,27 +23,26 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [JESUS](https://leo88q.github.io/content-/site/pools/7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP.md) (JESUS / SOL): -65.0% 24h | Vol $3.21M | Liq $24.4K
 - [ALM](https://leo88q.github.io/content-/site/pools/HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad.md) (ALM / SOL): +889.9% 24h | Vol $3.17M | Liq $65.7K
 - [MOONCAT](https://leo88q.github.io/content-/site/pools/1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH.md) (MOONCAT / WBTC): -61.1% 24h | Vol $3.12M | Liq $46.4K
-- [Hedwig](https://leo88q.github.io/content-/site/pools/B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q.md) (Hedwig / SOL): -38.3% 24h | Vol $3.11M | Liq $27.2K
 - [SICLA](https://leo88q.github.io/content-/site/pools/5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm.md) (SICLA / SOL): +401.7% 24h | Vol $3.09M | Liq $99.6K
 - [QEPE](https://leo88q.github.io/content-/site/pools/HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN.md) (QEPE / SOL): +402.9% 24h | Vol $3.07M | Liq $85.7K
 - [STRK](https://leo88q.github.io/content-/site/pools/97U63t3nNboovws4FXwFxLwJzgJPrjHntQUppqR1mEFD.md) (STRK / USDC): +3.5% 24h | Vol $3.04M | Liq $70.1K
 - [GPRO](https://leo88q.github.io/content-/site/pools/BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3.md) (GPRO / GPRO): -22.2% 24h | Vol $3.02M | Liq $33.7K
-- [pippin](https://leo88q.github.io/content-/site/pools/8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt.md) (pippin / SOL): +5.7% 24h | Vol $2.95M | Liq $2.36M
 - [Freenet](https://leo88q.github.io/content-/site/pools/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx.md) (Freenet / SOL): +98.4% 24h | Vol $2.91M | Liq $16.3K
 - [GRIFFAIN](https://leo88q.github.io/content-/site/pools/CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g.md) (GRIFFAIN / SOL): -28.6% 24h | Vol $2.90M | Liq $1.09M
 - [LAURA](https://leo88q.github.io/content-/site/pools/GuQsbRtgjucbFG21wyvHMAC9zTPSdPJsHS96XoLHt2Rt.md) (LAURA / WBTC): +216.5% 24h | Vol $2.84M | Liq $31.8K
 - [Bonk](https://leo88q.github.io/content-/site/pools/31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777.md) (Bonk / USDC): -1.2% 24h | Vol $2.81M | Liq $199.0K
 - [SI-01](https://leo88q.github.io/content-/site/pools/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf.md) (SI-01 / SOL): +139.0% 24h | Vol $2.81M | Liq $63.8K
-- [PCT](https://leo88q.github.io/content-/site/pools/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp.md) (PCT / SOL): +457.1% 24h | Vol $2.77M | Liq $29.0K
-- [BITCOINU](https://leo88q.github.io/content-/site/pools/G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7.md) (BITCOINU / SOL): +249.2% 24h | Vol $2.77M | Liq $25.9K
 - [LEAR](https://leo88q.github.io/content-/site/pools/99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC.md) (LEAR / OPENAI): -40.3% 24h | Vol $2.75M | Liq $26.2K
+- [LOOKSMAX](https://leo88q.github.io/content-/site/pools/AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8.md) (LOOKSMAX / SOL): -34.7% 24h | Vol $2.55M | Liq $55.9K
 - [BRUH](https://leo88q.github.io/content-/site/pools/EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv.md) (BRUH / SOL): +61.8% 24h | Vol $2.55M | Liq $276.4K
 - [パンチ](https://leo88q.github.io/content-/site/pools/8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ.md) (パンチ / SOL): +113.0% 24h | Vol $2.54M | Liq $16.5K
-- [LOOKSMAX](https://leo88q.github.io/content-/site/pools/AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8.md) (LOOKSMAX / SOL): -22.8% 24h | Vol $2.44M | Liq $61.9K
+- [MEOWZILLA](https://leo88q.github.io/content-/site/pools/CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF.md) (MEOWZILLA / SOL): +617.5% 24h | Vol $2.52M | Liq $116.2K
+- [Max](https://leo88q.github.io/content-/site/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ.md) (Max / SOL): +932.6% 24h | Vol $2.33M | Liq $37.0K
 - [ARRAKEEN](https://leo88q.github.io/content-/site/pools/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah.md) (ARRAKEEN / SOL): +232.1% 24h | Vol $2.26M | Liq $61.0K
 - [SOLG](https://leo88q.github.io/content-/site/pools/4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2.md) (SOLG / SOL): +24.7% 24h | Vol $2.24M | Liq $11.9K
 - [MEMESTONK](https://leo88q.github.io/content-/site/pools/3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM.md) (MEMESTONK / SOL): -87.7% 24h | Vol $2.23M | Liq $39.1K
 - [CatBoy](https://leo88q.github.io/content-/site/pools/EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b.md) (CatBoy / SOL): +1864.9% 24h | Vol $2.20M | Liq $101.0K
+- [Ban](https://leo88q.github.io/content-/site/pools/DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha.md) (Ban / SOL): +33.4% 24h | Vol $2.18M | Liq $2.23M
 - [CatFi](https://leo88q.github.io/content-/site/pools/4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238.md) (CatFi / SOL): +4004.3% 24h | Vol $2.17M | Liq $29.1K
 - [ROBO](https://leo88q.github.io/content-/site/pools/7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4.md) (ROBO / SOL): -11.3% 24h | Vol $2.17M | Liq $26.8K
 - [ZK256](https://leo88q.github.io/content-/site/pools/5GrAJNKmA76uMqZJw1Sw8LAQ9T6h5pjJABCGYe6Jsvtc.md) (ZK256 / SOL): -13.6% 24h | Vol $2.12M | Liq $9.8K
@@ -60,7 +61,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [CARDS](https://leo88q.github.io/content-/site/pools/HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD.md) (CARDS / USDC): +0.1% 24h | Vol $1.71M | Liq $2.60M
 - [GROKTIMUS](https://leo88q.github.io/content-/site/pools/2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf.md) (GROKTIMUS / SOL): +196.3% 24h | Vol $1.68M | Liq $103.5K
 - [QNTS](https://leo88q.github.io/content-/site/pools/GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1.md) (QNTS / SOL): +1163.0% 24h | Vol $1.68M | Liq $53.4K
-- [2027](https://leo88q.github.io/content-/site/pools/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN.md) (2027 / SOL): +2272.0% 24h | Vol $1.66M | Liq $53.1K
 - [CLAVICULAR](https://leo88q.github.io/content-/site/pools/GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm.md) (CLAVICULAR / SOL): +615.9% 24h | Vol $1.61M | Liq $78.9K
 - [LMSM](https://leo88q.github.io/content-/site/pools/H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm.md) (LMSM / SOL): -56.2% 24h | Vol $1.61M | Liq $8.0K
 - [QBTC](https://leo88q.github.io/content-/site/pools/2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr.md) (QBTC / SOL): -6.5% 24h | Vol $1.58M | Liq $19.2K
@@ -89,7 +89,9 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [BUFFETT](https://leo88q.github.io/content-/site/pools/H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p.md) (BUFFETT / SOL): -99.3% 24h | Vol $1.24M | Liq $2.2K
 - [OBLIT](https://leo88q.github.io/content-/site/pools/CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa.md) (OBLIT / SOL): +71.8% 24h | Vol $1.24M | Liq $31.0K
 - [TA](https://leo88q.github.io/content-/site/pools/45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX.md) (TA / SOL): +7.3% 24h | Vol $1.23M | Liq $43.3K
+- [pippin](https://leo88q.github.io/content-/site/pools/8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt.md) (pippin / SOL): -9.9% 24h | Vol $1.23M | Liq $2.28M
 - [PUMPCHAN](https://leo88q.github.io/content-/site/pools/DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB.md) (PUMPCHAN / SOL): -94.2% 24h | Vol $1.22M | Liq $89.7K
+- [TROLL](https://leo88q.github.io/content-/site/pools/4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama.md) (TROLL / SOL): +18.4% 24h | Vol $1.22M | Liq $1.92M
 - [RACCT](https://leo88q.github.io/content-/site/pools/HG4WsTzZGcKhVi6SRMAJvzrgPYH9RxDUFBhyFkSt7fnX.md) (RACCT / SOL): +42.3% 24h | Vol $1.22M | Liq $12.9K
 - [Santa](https://leo88q.github.io/content-/site/pools/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od.md) (Santa / SOL): -75.6% 24h | Vol $1.22M | Liq $19.0K
 - [BAWK](https://leo88q.github.io/content-/site/pools/6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2.md) (BAWK / SOL): +11.9% 24h | Vol $1.22M | Liq $38.2K
@@ -107,7 +109,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [ADAM](https://leo88q.github.io/content-/site/pools/AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk.md) (ADAM / WBTC): +304.0% 24h | Vol $1.14M | Liq $50.1K
 - [STONK](https://leo88q.github.io/content-/site/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg.md) (STONK / SOL): -9.8% 24h | Vol $1.12M | Liq $950.7K
 - [SHRINCS](https://leo88q.github.io/content-/site/pools/FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc.md) (SHRINCS / WBTC): -63.4% 24h | Vol $1.12M | Liq $23.1K
-- [PERC](https://leo88q.github.io/content-/site/pools/53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv.md) (PERC / SOL): +265.5% 24h | Vol $1.11M | Liq $21.1K
 - [wobbles](https://leo88q.github.io/content-/site/pools/8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR.md) (wobbles / SOL): -52.3% 24h | Vol $1.10M | Liq $20.3K
 - [NIO](https://leo88q.github.io/content-/site/pools/B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71.md) (NIO / SOL): +74.2% 24h | Vol $1.07M | Liq $145.5K
 - [Vicewire](https://leo88q.github.io/content-/site/pools/88T4NHVEEieMQ4LFxa2Juew2VcnBkzyDueFgsfrR2VLG.md) (Vicewire / SOL): -5.3% 24h | Vol $1.07M | Liq $20.6K
@@ -117,10 +118,9 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [Bully](https://leo88q.github.io/content-/site/pools/2RDD2diB2Wnat4w95etrtRrytTGMueRfd1kFAW78YQuw.md) (Bully / SOL): +604.7% 24h | Vol $1.01M | Liq $34.3K
 - [TESTNET](https://leo88q.github.io/content-/site/pools/7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa.md) (TESTNET / SOL): +0.3% 24h | Vol $1.00M | Liq $18.8K
 - [Light](https://leo88q.github.io/content-/site/pools/Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u.md) (Light / SOL): +181.0% 24h | Vol $983.2K | Liq $17.2K
-- [Fullball](https://leo88q.github.io/content-/site/pools/8ruT8oNcToUbsJz3zQcNNsm5n9mWN99Lf3ZkGpzkqmV7.md) (Fullball / SOL): +11.3% 24h | Vol $954.9K | Liq $14.2K
+- [Hedwig](https://leo88q.github.io/content-/site/pools/B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q.md) (Hedwig / SOL): -67.4% 24h | Vol $954.1K | Liq $27.4K
 - [Krillion](https://leo88q.github.io/content-/site/pools/2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU.md) (Krillion / SOL): +107.8% 24h | Vol $947.1K | Liq $14.6K
 - [SLOP](https://leo88q.github.io/content-/site/pools/CMTGTyBMsny6sxCXsSFmXsL2v4E591xPZRND9uvmXcAu.md) (SLOP / SOL): +14.5% 24h | Vol $944.1K | Liq $17.2K
-- [TROLL](https://leo88q.github.io/content-/site/pools/4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama.md) (TROLL / SOL): +22.2% 24h | Vol $943.2K | Liq $1.90M
 - [BUNK](https://leo88q.github.io/content-/site/pools/EcNWGsZUd8tEqQJDiE9TZJTsUjpRAdSkMPQakwLek2c2.md) (BUNK / SOL): -89.1% 24h | Vol $937.2K | Liq $6.2K
 - [Poppy](https://leo88q.github.io/content-/site/pools/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL.md) (Poppy / SOL): +147.9% 24h | Vol $933.2K | Liq $48.4K
 - [RIKU](https://leo88q.github.io/content-/site/pools/tMoxwiLyD19iefezqDqct9K6HJDgkXaFpVgDb6tv9b2.md) (RIKU / SOL): +67.5% 24h | Vol $891.7K | Liq $16.6K
@@ -132,7 +132,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [KIN3TIQ](https://leo88q.github.io/content-/site/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM.md) (KIN3TIQ / SOL): +15.4% 24h | Vol $853.9K | Liq $11.5K
 - [OPCAT](https://leo88q.github.io/content-/site/pools/8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP.md) (OPCAT / WBTC): -78.7% 24h | Vol $847.4K | Liq $14.3K
 - [Pois](https://leo88q.github.io/content-/site/pools/3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL.md) (Pois / SOL): +2.5% 24h | Vol $844.2K | Liq $121.0K
-- [OpiumBird](https://leo88q.github.io/content-/site/pools/2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL.md) (OpiumBird / SOL): -4.2% 24h | Vol $838.5K | Liq $89.4K
 - [STAMP](https://leo88q.github.io/content-/site/pools/A9o3GM22HHXydbpJa1XKkXqMHnSH2qFScK1ut3LJTSTS.md) (STAMP / SOL): -64.0% 24h | Vol $837.8K | Liq $5.8K
 - [AVA](https://leo88q.github.io/content-/site/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k.md) (AVA / SOL): +2.0% 24h | Vol $837.1K | Liq $969.3K
 - [Happyfeet](https://leo88q.github.io/content-/site/pools/372ipPQNciizt1d6kPAiAmUFNMng61wLM79nCMmTxydJ.md) (Happyfeet / SOL): -82.4% 24h | Vol $836.3K | Liq $3.8K
@@ -143,6 +142,7 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [VINE](https://leo88q.github.io/content-/site/pools/58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9.md) (VINE / SOL): +6.7% 24h | Vol $799.5K | Liq $1.21M
 - [WINSTON](https://leo88q.github.io/content-/site/pools/ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS.md) (WINSTON / SOL): -85.8% 24h | Vol $784.3K | Liq $21.6K
 - [Artcoin](https://leo88q.github.io/content-/site/pools/9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv.md) (Artcoin / SOL): -21.2% 24h | Vol $778.7K | Liq $28.2K
+- [USELESS](https://leo88q.github.io/content-/site/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp.md) (USELESS / SOL): -8.7% 24h | Vol $769.6K | Liq $2.69M
 - [SANTAMOUSE](https://leo88q.github.io/content-/site/pools/CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH.md) (SANTAMOUSE / SOL): +281.4% 24h | Vol $721.1K | Liq $21.5K
 - [LAST](https://leo88q.github.io/content-/site/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV.md) (LAST / SOL): -79.4% 24h | Vol $720.5K | Liq $17.2K
 - [ACT](https://leo88q.github.io/content-/site/pools/B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX.md) (ACT / SOL): +0.7% 24h | Vol $716.8K | Liq $952.2K
@@ -160,6 +160,8 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [INSTAR](https://leo88q.github.io/content-/site/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw.md) (INSTAR / SOL): -50.4% 24h | Vol $652.9K | Liq $39.6K
 - [q/acc](https://leo88q.github.io/content-/site/pools/2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW.md) (q/acc / SOL): -86.7% 24h | Vol $649.4K | Liq $11.5K
 - [BCAT](https://leo88q.github.io/content-/site/pools/D7CrHftnEq3JtXpjYy3LecWYaDp514vEEH7NUUnpxay9.md) (BCAT / WBTC): +86.5% 24h | Vol $646.7K | Liq $26.9K
+- [PERC](https://leo88q.github.io/content-/site/pools/53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv.md) (PERC / SOL): -2.2% 24h | Vol $642.6K | Liq $21.5K
+- [OpiumBird](https://leo88q.github.io/content-/site/pools/2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL.md) (OpiumBird / SOL): -37.7% 24h | Vol $640.3K | Liq $84.4K
 - [ZEC](https://leo88q.github.io/content-/site/pools/BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc.md) (ZEC / ZCAT): -6.9% 24h | Vol $637.7K | Liq $468.8K
 - [NOVA](https://leo88q.github.io/content-/site/pools/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv.md) (NOVA / SOL): -10.7% 24h | Vol $634.7K | Liq $43.8K
 - [RYOSHI](https://leo88q.github.io/content-/site/pools/C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf.md) (RYOSHI / SOL): -58.1% 24h | Vol $633.8K | Liq $20.3K
@@ -177,14 +179,12 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [bob](https://leo88q.github.io/content-/site/pools/AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G.md) (bob / SOL): -73.1% 24h | Vol $568.4K | Liq $14.4K
 - [Koji](https://leo88q.github.io/content-/site/pools/7MhS2vr9PiB1JhAwHUzuesNTrVxmkwVrwyED9YvPPD1K.md) (Koji / SOL): +36.4% 24h | Vol $549.6K | Liq $10.9K
 - [RUMORS](https://leo88q.github.io/content-/site/pools/FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb.md) (RUMORS / SOL): -64.8% 24h | Vol $545.9K | Liq $12.0K
-- [$1](https://leo88q.github.io/content-/site/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez.md) ($1 / SOL): -56.3% 24h | Vol $534.8K | Liq $267.1K
+- [TAPP](https://leo88q.github.io/content-/site/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN.md) (TAPP / SOL): -20.7% 24h | Vol $540.8K | Liq $39.0K
 - [SAKURA](https://leo88q.github.io/content-/site/pools/9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp.md) (SAKURA / SOL): -45.2% 24h | Vol $528.9K | Liq $64.9K
 - [MIRIN](https://leo88q.github.io/content-/site/pools/5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X.md) (MIRIN / SOL): -69.8% 24h | Vol $528.7K | Liq $10.2K
 - [ETCHY](https://leo88q.github.io/content-/site/pools/3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN.md) (ETCHY / SOL): -35.8% 24h | Vol $523.1K | Liq $103.3K
-- [SOLC](https://leo88q.github.io/content-/site/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC.md) (SOLC / SOL): -43.5% 24h | Vol $519.8K | Liq $75.1K
 - [TEST](https://leo88q.github.io/content-/site/pools/5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz.md) (TEST / SOL): -4.0% 24h | Vol $517.3K | Liq $15.0K
 - [neet](https://leo88q.github.io/content-/site/pools/5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy.md) (neet / SOL): -8.8% 24h | Vol $515.8K | Liq $1.50M
-- [USELESS](https://leo88q.github.io/content-/site/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp.md) (USELESS / SOL): -12.0% 24h | Vol $515.4K | Liq $2.67M
 - [MoonBoy](https://leo88q.github.io/content-/site/pools/DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1.md) (MoonBoy / SPCX): +33.3% 24h | Vol $513.5K | Liq $92.0K
 - [L2E](https://leo88q.github.io/content-/site/pools/2MwKJFDMozyYN9amTj8wm9nxa5FiL79vfBcmXNCt4pRB.md) (L2E / SOL): -32.0% 24h | Vol $507.4K | Liq $8.1K
 - [QTC](https://leo88q.github.io/content-/site/pools/EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5.md) (QTC / USDC): -12.7% 24h | Vol $507.4K | Liq $1.14M
@@ -198,23 +198,26 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [PEPEMAS](https://leo88q.github.io/content-/site/pools/ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4.md) (PEPEMAS / SOL): -96.1% 24h | Vol $468.7K | Liq $9.8K
 - [Rizzmas](https://leo88q.github.io/content-/site/pools/HGRvEZF83Hm2x5HoVx9ec2cBiAjTmWFHK6VCUPLH4yDY.md) (Rizzmas / SOL): +50.3% 24h | Vol $467.1K | Liq $173.3K
 - [SANTAHAT](https://leo88q.github.io/content-/site/pools/AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs.md) (SANTAHAT / SOL): -36.4% 24h | Vol $460.0K | Liq $27.8K
-- [TAPP](https://leo88q.github.io/content-/site/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN.md) (TAPP / SOL): -65.6% 24h | Vol $456.1K | Liq $30.6K
 - [Fartcoin](https://leo88q.github.io/content-/site/pools/Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw.md) (Fartcoin / SOL): +0.8% 24h | Vol $455.7K | Liq $3.65M
 - [CASH](https://leo88q.github.io/content-/site/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w.md) (CASH / USDC): +0.1% 24h | Vol $452.6K | Liq $2.66M
 - [FMM](https://leo88q.github.io/content-/site/pools/H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP.md) (FMM / SOL): -89.7% 24h | Vol $446.7K | Liq $9.9K
 - [SOLBRO](https://leo88q.github.io/content-/site/pools/APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac.md) (SOLBRO / SOL): -57.1% 24h | Vol $435.8K | Liq $13.9K
+- [baton](https://leo88q.github.io/content-/site/pools/Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu.md) (baton / PUMP): +23.4% 24h | Vol $425.3K | Liq $381.8K
 - [oli](https://leo88q.github.io/content-/site/pools/8D4rwR74ZX6WrAfj4TdRrGnjmAK3XZtJiUAyjTPkxiDP.md) (oli / SOL): -56.6% 24h | Vol $415.7K | Liq $5.2K
 - [STEADY](https://leo88q.github.io/content-/site/pools/FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA.md) (STEADY / SOL): -9.1% 24h | Vol $415.2K | Liq $106.5K
 - [Ladder](https://leo88q.github.io/content-/site/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF.md) (Ladder / SOL): -52.8% 24h | Vol $413.4K | Liq $22.3K
+- [SOLC](https://leo88q.github.io/content-/site/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC.md) (SOLC / SOL): -56.3% 24h | Vol $406.5K | Liq $71.1K
 - [DMR](https://leo88q.github.io/content-/site/pools/84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7.md) (DMR / SOL): +47.5% 24h | Vol $393.5K | Liq $57.6K
 - [DOUGH](https://leo88q.github.io/content-/site/pools/6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1.md) (DOUGH / SOL): +18.0% 24h | Vol $390.0K | Liq $34.2K
 - [RUNE](https://leo88q.github.io/content-/site/pools/6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ.md) (RUNE / WBTC): +0.9% 24h | Vol $384.8K | Liq $24.9K
 - [gitworth](https://leo88q.github.io/content-/site/pools/CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk.md) (gitworth / SOL): -92.5% 24h | Vol $382.5K | Liq $5.4K
 - [Blanda](https://leo88q.github.io/content-/site/pools/8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u.md) (Blanda / SOL): -36.7% 24h | Vol $379.6K | Liq $17.4K
+- [CLAUDIA](https://leo88q.github.io/content-/site/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr.md) (CLAUDIA / SOL): -6.0% 24h | Vol $369.9K | Liq $397.8K
 - [XORA](https://leo88q.github.io/content-/site/pools/4dtWNYN7uvfBBvUs5LUDtoHyHMAQc9nZKUmBS64GyVju.md) (XORA / SOL): -52.7% 24h | Vol $369.5K | Liq $6.9K
 - [QEPE](https://leo88q.github.io/content-/site/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG.md) (QEPE / WBTC): -39.8% 24h | Vol $360.1K | Liq $46.9K
 - [SIDOOR](https://leo88q.github.io/content-/site/pools/3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR.md) (SIDOOR / SOL): +60.1% 24h | Vol $358.7K | Liq $74.8K
 - [PONKE](https://leo88q.github.io/content-/site/pools/5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE.md) (PONKE / SOL): -9.8% 24h | Vol $354.2K | Liq $844.9K
+- [$1](https://leo88q.github.io/content-/site/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez.md) ($1 / SOL): -37.5% 24h | Vol $352.2K | Liq $255.0K
 - [QST](https://leo88q.github.io/content-/site/pools/CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ.md) (QST / SOL): -14.7% 24h | Vol $344.8K | Liq $160.6K
 - [Jellykit](https://leo88q.github.io/content-/site/pools/uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU.md) (Jellykit / SOL): +1.1% 24h | Vol $344.4K | Liq $39.3K
 - [Blip](https://leo88q.github.io/content-/site/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c.md) (Blip / WBTC): -66.1% 24h | Vol $344.0K | Liq $35.3K
@@ -227,7 +230,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [duh](https://leo88q.github.io/content-/site/pools/3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6.md) (duh / SOL): +46.0% 24h | Vol $322.9K | Liq $28.8K
 - [P=NIS](https://leo88q.github.io/content-/site/pools/HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB.md) (P=NIS / SOL): +185.8% 24h | Vol $319.6K | Liq $28.9K
 - [Grinch](https://leo88q.github.io/content-/site/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN.md) (Grinch / SOL): -17.7% 24h | Vol $316.1K | Liq $32.9K
-- [CLAUDIA](https://leo88q.github.io/content-/site/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr.md) (CLAUDIA / SOL): -12.2% 24h | Vol $316.0K | Liq $397.5K
 - [pixel](https://leo88q.github.io/content-/site/pools/HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT.md) (pixel / SOL): -24.4% 24h | Vol $315.9K | Liq $30.6K
 - [FIONA](https://leo88q.github.io/content-/site/pools/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB.md) (FIONA / SOL): -41.6% 24h | Vol $305.3K | Liq $67.3K
 - [nelson](https://leo88q.github.io/content-/site/pools/FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2.md) (nelson / SOL): -65.7% 24h | Vol $301.4K | Liq $12.8K
@@ -235,7 +237,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [LIANG](https://leo88q.github.io/content-/site/pools/J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi.md) (LIANG / SOL): -41.0% 24h | Vol $290.8K | Liq $27.5K
 - [jellyjelly](https://leo88q.github.io/content-/site/pools/3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq.md) (jellyjelly / SOL): +1.3% 24h | Vol $289.9K | Liq $2.55M
 - [GTR](https://leo88q.github.io/content-/site/pools/6tgpinsu1Mj5tr6c3HE8BXCGa1jfTtX86jGWYouKwrtV.md) (GTR / USDC): -20.1% 24h | Vol $289.5K | Liq $1.01M
-- [Kibo](https://leo88q.github.io/content-/site/pools/HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu.md) (Kibo / SOL): -61.2% 24h | Vol $289.0K | Liq $13.0K
 - [mihao](https://leo88q.github.io/content-/site/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz.md) (mihao / SOL): +25.3% 24h | Vol $283.1K | Liq $262.4K
 - [Qavvi](https://leo88q.github.io/content-/site/pools/9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj.md) (Qavvi / SOL): +1.5% 24h | Vol $282.3K | Liq $49.1K
 - [FlyTrader](https://leo88q.github.io/content-/site/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz.md) (FlyTrader / SOL): -26.9% 24h | Vol $279.8K | Liq $16.4K
@@ -245,6 +246,7 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [NBC](https://leo88q.github.io/content-/site/pools/9ptwDcy43tZiBLKBNKZaTgFMYwywTxfB7ia7GGinKitw.md) (NBC / SOL): +187.7% 24h | Vol $258.2K | Liq $1.17M
 - [testicle](https://leo88q.github.io/content-/site/pools/E616WShkSjxnyToCExYLhNWxyYraFqs1RTQz1gZ9ZDUk.md) (testicle / SOL): -3.8% 24h | Vol $256.9K | Liq $118.2K
 - [FLOAT](https://leo88q.github.io/content-/site/pools/FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A.md) (FLOAT / SOL): -11.6% 24h | Vol $254.9K | Liq $204.6K
+- [Punch](https://leo88q.github.io/content-/site/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq.md) (Punch / SOL): +50.4% 24h | Vol $250.8K | Liq $206.8K
 - [DEX](https://leo88q.github.io/content-/site/pools/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH.md) (DEX / SOL): -3.1% 24h | Vol $248.9K | Liq $13.1K
 - [Snowball](https://leo88q.github.io/content-/site/pools/AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2.md) (Snowball / SOL): -23.6% 24h | Vol $243.3K | Liq $40.7K
 - [LAURA](https://leo88q.github.io/content-/site/pools/8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW.md) (LAURA / WBTC): +27.0% 24h | Vol $236.7K | Liq $102.1K
@@ -252,7 +254,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [USFF](https://leo88q.github.io/content-/site/pools/BaKQ1HKAHFqsLi5oFFBfPHPpiRURG1A1sWmtp9xb3byg.md) (USFF / SOL): +78.7% 24h | Vol $226.3K | Liq $1.54M
 - [Zhaki](https://leo88q.github.io/content-/site/pools/3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv.md) (Zhaki / SOL): -92.3% 24h | Vol $224.6K | Liq $8.3K
 - [XRP1000](https://leo88q.github.io/content-/site/pools/56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY.md) (XRP1000 / SOL): -15.7% 24h | Vol $219.8K | Liq $28.0K
-- [486](https://leo88q.github.io/content-/site/pools/Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM.md) (486 / SOL): -26.4% 24h | Vol $215.6K | Liq $38.0K
 - [DEXDATA](https://leo88q.github.io/content-/site/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ.md) (DEXDATA / SOL): -58.1% 24h | Vol $215.3K | Liq $28.0K
 - [hacked](https://leo88q.github.io/content-/site/pools/BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8.md) (hacked / SOL): -19.4% 24h | Vol $212.6K | Liq $26.4K
 - [SENSE](https://leo88q.github.io/content-/site/pools/GTL872VUMrWnC34AsQLzctih8Co2FcwD9zpkzY2Y1LQc.md) (SENSE / SOL): +32.2% 24h | Vol $196.2K | Liq $64.2K
@@ -261,6 +262,7 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [FROGBOY](https://leo88q.github.io/content-/site/pools/F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n.md) (FROGBOY / SOL): -56.2% 24h | Vol $187.4K | Liq $13.9K
 - [BP](https://leo88q.github.io/content-/site/pools/6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd.md) (BP / USDC): +1.0% 24h | Vol $186.3K | Liq $1.94M
 - [KM](https://leo88q.github.io/content-/site/pools/C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X.md) (KM / SOL): -36.7% 24h | Vol $184.4K | Liq $87.5K
+- [486](https://leo88q.github.io/content-/site/pools/Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM.md) (486 / SOL): -28.1% 24h | Vol $178.4K | Liq $31.5K
 - [PUNCH](https://leo88q.github.io/content-/site/pools/DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM.md) (PUNCH / STONK): +224.9% 24h | Vol $171.9K | Liq $67.15M
 - [NOAH](https://leo88q.github.io/content-/site/pools/CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n.md) (NOAH / SOL): -32.0% 24h | Vol $171.5K | Liq $134.7K
 - [ORDILINK](https://leo88q.github.io/content-/site/pools/52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW.md) (ORDILINK / WBTC): -25.4% 24h | Vol $162.7K | Liq $24.6K
@@ -270,7 +272,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [BITCAT](https://leo88q.github.io/content-/site/pools/BHdg5uGFq8TknjxffQ2DQG2ZZH1Gz68txb7brVyZSwGe.md) (BITCAT / SOL): -93.1% 24h | Vol $157.4K | Liq $6.3K
 - [CLANKER](https://leo88q.github.io/content-/site/pools/F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe.md) (CLANKER / SOL): -54.5% 24h | Vol $152.1K | Liq $24.6K
 - [RATTLE](https://leo88q.github.io/content-/site/pools/AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA.md) (RATTLE / SOL): +10.3% 24h | Vol $149.7K | Liq $28.9K
-- [Punch](https://leo88q.github.io/content-/site/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq.md) (Punch / SOL): -16.9% 24h | Vol $149.2K | Liq $209.6K
 - [MEOWI](https://leo88q.github.io/content-/site/pools/G7nR24eLFiW1WkTwHbyCYwfnWVyjkfFMMonrrgCzWstG.md) (MEOWI / SOL): +33.0% 24h | Vol $144.0K | Liq $104.3K
 - [WOJAK](https://leo88q.github.io/content-/site/pools/FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7.md) (WOJAK / SOL): -7.3% 24h | Vol $142.3K | Liq $224.2K
 - [KESTREL](https://leo88q.github.io/content-/site/pools/3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju.md) (KESTREL / SOL): -84.1% 24h | Vol $140.8K | Liq $3.2K
@@ -297,7 +298,6 @@ Total pools monitored: 300. Updated 2026-12-28 06:52 UTC.
 - [DRKT](https://leo88q.github.io/content-/site/pools/4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj.md) (DRKT / SOL): +62.4% 24h | Vol $48.9K | Liq $14.4K
 - [にくまる](https://leo88q.github.io/content-/site/pools/ASrKL2w883y9oB4XWvhmFcEnQGXwV5WPjEvRe3D7SVBR.md) (にくまる / SOL): -18.8% 24h | Vol $48.1K | Liq $14.0K
 - [ZCAT](https://leo88q.github.io/content-/site/pools/GuPbekwP9MqB23CghhiMQZTaigPdUJooovo1neCErhM8.md) (ZCAT / SOL): +2.4% 24h | Vol $46.0K | Liq $241.6K
-- [baton](https://leo88q.github.io/content-/site/pools/Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu.md) (baton / PUMP): +2.3% 24h | Vol $39.8K | Liq $275.6K
 - [BB84](https://leo88q.github.io/content-/site/pools/JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry.md) (BB84 / SOL): -66.2% 24h | Vol $31.4K | Liq $25.2K
 - [Suzy](https://leo88q.github.io/content-/site/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ.md) (Suzy / SOL): -28.1% 24h | Vol $22.4K | Liq $10.6K
 - [JESUS](https://leo88q.github.io/content-/site/pools/6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN.md) (JESUS / SOL): -95.4% 24h | Vol $18.7K | Liq $1.8K

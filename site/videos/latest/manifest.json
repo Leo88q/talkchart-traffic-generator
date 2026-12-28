@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-28T06:52:12+00:00",
+ "generated_at": "2026-12-28T19:12:28+00:00",
  "videos": [
   {
    "file": "videos/2026-12-28/2027.mp4",
    "latest_file": "videos/latest/2027.mp4",
    "symbol": "2027",
-   "chg_h24": 2272.023
-  },
-  {
-   "file": "videos/2026-12-28/CLAVICULAR.mp4",
-   "latest_file": "videos/latest/CLAVICULAR.mp4",
-   "symbol": "CLAVICULAR",
-   "chg_h24": 615.851
+   "chg_h24": 1653.83
   },
   {
    "file": "videos/2026-12-28/PCT.mp4",
    "latest_file": "videos/latest/PCT.mp4",
    "symbol": "PCT",
-   "chg_h24": 457.066
+   "chg_h24": 1227.563
+  },
+  {
+   "file": "videos/2026-12-28/Max.mp4",
+   "latest_file": "videos/latest/Max.mp4",
+   "symbol": "Max",
+   "chg_h24": 932.599
   }
  ]
 }

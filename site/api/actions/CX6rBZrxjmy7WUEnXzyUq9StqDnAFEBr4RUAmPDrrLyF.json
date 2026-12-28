@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MEOWZILLA_+617.png",
+  "title": "TalkChart: MEOWZILLA (+617.5%) — Solana On-Chain Radar",
+  "description": "MEOWZILLA разрывает: +617.5% за 24ч. ускорение в последнем часе. ликвидность тонкая ($116.2K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $350.29 (1290× медианы, 0ч назад). нетто китов за сутки +$678.08.\n\nОбъём: $2.52M · Ликвидность: $116.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MEOWZILLA (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

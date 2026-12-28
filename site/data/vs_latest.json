@@ -1,17 +1,17 @@
 {
-  "slug": "2027-vs-clavicular",
+  "slug": "2027-vs-pct",
   "token1": {
     "symbol": "2027",
-    "change_24h": 2272.023,
+    "change_24h": 1653.83,
     "address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
-    "volume": 1656519.25313207
+    "volume": 4156629.75384246
   },
   "token2": {
-    "symbol": "CLAVICULAR",
-    "change_24h": 615.851,
-    "address": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
-    "volume": 1608210.93332643
+    "symbol": "PCT",
+    "change_24h": 1227.563,
+    "address": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
+    "volume": 3948540.5301846
   },
-  "verdict": "По ончейн-метрикам TalkChart: 2027 опережает по ценовому импульсу (+2272.0% против +615.9%). Краткосрочный фаворит по совокупности факторов: 2027.",
-  "updated_at": "2026-12-28 06:52 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: 2027 опережает по ценовому импульсу (+1653.8% против +1227.6%). Краткосрочный фаворит по совокупности факторов: 2027.",
+  "updated_at": "2026-12-28 19:12 UTC"
 }

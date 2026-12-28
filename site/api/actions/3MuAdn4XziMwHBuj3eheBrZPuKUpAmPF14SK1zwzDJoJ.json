@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Max_+933.png",
+  "title": "TalkChart: Max (+932.6%) — Solana On-Chain Radar",
+  "description": "Max разрывает: +932.6% за 24ч. объём $2.33M больше капы в 9.2× — бумага в огне. ликвидность тонкая ($37.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $900.50 (109× медианы, 0ч назад). нетто китов за сутки +$1.1K.\n\nОбъём: $2.33M · Ликвидность: $37.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Max (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

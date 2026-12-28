@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Ban_+33.png",
+  "title": "TalkChart: Ban (+33.4%) — Solana On-Chain Radar",
+  "description": "Ban разрывает: +33.4% за 24ч. ускорение в последнем часе.\n\nОбъём: $2.18M · Ликвидность: $2.23M",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Ban (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

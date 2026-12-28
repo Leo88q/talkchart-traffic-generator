@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+    "name": "Max / SOL",
+    "base_symbol": "Max",
+    "base_name": "Max",
+    "base_address": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+    "dex": "pumpswap",
+    "price_usd": 0.00025988629625393493,
+    "created_at": "2026-12-27T20:17:35Z",
+    "fdv_usd": 254518.043043205,
+    "reserve_usd": 36952.5664,
+    "volume_h24": 2330213.6312401,
+    "change": {
+      "h1": 43.817,
+      "h6": -4.65,
+      "h24": 932.599
+    },
+    "tx_h1": {
+      "buys": 946,
+      "sells": 705
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 900.5,
+        "mult": 108.8,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "4rWV8Ncu"
+      },
+      {
+        "kind": "buy",
+        "usd": 700.0,
+        "mult": 84.6,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "GgEXAJgC"
+      },
+      {
+        "kind": "sell",
+        "usd": 524.45,
+        "mult": 63.4,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "2157JZQC"
+      },
+      {
+        "kind": "buy",
+        "usd": 496.66,
+        "mult": 60.0,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "87rRdssF"
+      },
+      {
+        "kind": "sell",
+        "usd": 442.54,
+        "mult": 53.5,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "GRJAmDXr"
+      }
+    ],
+    "first_seen": "2026-12-28T19:12:17+00:00",
+    "last_seen": "2026-12-28T19:12:17+00:00"
+  },
+  "narrative": "Max разрывает: +932.6% за 24ч. объём $2.33M больше капы в 9.2× — бумага в огне. ликвидность тонкая ($37.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $900.50 (109× медианы, 0ч назад). нетто китов за сутки +$1.1K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $900.50 (109× медианы). Нетто-поток китов: +$1.1K.",
+  "updated_at": "2026-12-28T19:12:17Z"
+}
