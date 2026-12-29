@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CTO_+21.png",
+  "title": "TalkChart: CTO (+20.5%) — Solana On-Chain Radar",
+  "description": "CTO растёт на +20.5% за сутки. объём $1.07M больше капы в 18.9× — бумага в огне. ликвидность тонкая ($17.1K) — движения будут резкими.\n\nОбъём: $1.07M · Ликвидность: $17.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CTO (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

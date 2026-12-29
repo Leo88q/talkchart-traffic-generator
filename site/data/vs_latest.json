@@ -1,17 +1,17 @@
 {
-  "slug": "2027-vs-pct",
+  "slug": "2027-vs-max",
   "token1": {
     "symbol": "2027",
-    "change_24h": 1653.83,
+    "change_24h": 4308.05,
     "address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
-    "volume": 4156629.75384246
+    "volume": 6303247.98178806
   },
   "token2": {
-    "symbol": "PCT",
-    "change_24h": 1227.563,
-    "address": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
-    "volume": 3948540.5301846
+    "symbol": "Max",
+    "change_24h": 310.895,
+    "address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+    "volume": 2382462.55000193
   },
-  "verdict": "По ончейн-метрикам TalkChart: 2027 опережает по ценовому импульсу (+1653.8% против +1227.6%). Краткосрочный фаворит по совокупности факторов: 2027.",
-  "updated_at": "2026-12-28 19:12 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: 2027 опережает по ценовому импульсу (+4308.1% против +310.9%). Кроме того, у 2027 существенно глубже пул ликвидности ($81.3K против $36.9K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: 2027.",
+  "updated_at": "2026-12-29 03:04 UTC"
 }

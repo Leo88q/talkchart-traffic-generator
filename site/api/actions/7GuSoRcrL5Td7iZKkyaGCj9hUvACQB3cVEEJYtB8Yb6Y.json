@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Trumpler_-12.png",
+  "title": "TalkChart: Trumpler (-11.9%) — Solana On-Chain Radar",
+  "description": "Trumpler теряет -11.9% за сутки. давление продаж нарастает. объём $1.33M больше капы в 61.3× — бумага в огне. ликвидность тонкая ($9.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.33M · Ликвидность: $9.7K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Trumpler (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=7GuSoRcrL5Td7iZKkyaGCj9hUvACQB3cVEEJYtB8Yb6Y"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
