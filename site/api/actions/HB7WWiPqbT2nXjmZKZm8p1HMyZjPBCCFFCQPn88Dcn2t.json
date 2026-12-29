@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/CLANK_+355.png",
+  "title": "TalkChart: CLANK (+354.7%) — Solana On-Chain Radar",
+  "description": "CLANK разрывает: +354.7% за 24ч. объём $1.11M больше капы в 10.7× — бумага в огне. ликвидность тонкая ($22.4K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.11M · Ликвидность: $22.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп CLANK (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FIDEL_+627.png",
+  "title": "TalkChart: FIDEL (+627.2%) — Solana On-Chain Radar",
+  "description": "FIDEL разрывает: +627.2% за 24ч. давление продаж нарастает. объём $3.25M больше капы в 19.4× — бумага в огне. ликвидность тонкая ($30.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $541.23 (115× медианы, 0ч назад). нетто китов за сутки −$541.23.\n\nОбъём: $3.25M · Ликвидность: $30.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FIDEL (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

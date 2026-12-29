@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/NIFE_-75.png",
+  "title": "TalkChart: NIFE (-75.1%) — Solana On-Chain Radar",
+  "description": "NIFE в обвале: -75.1% за 24ч. давление продаж нарастает. объём $1.79M больше капы в 32.9× — бумага в огне. ликвидность тонкая ($22.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.79M · Ликвидность: $22.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп NIFE (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Dof7Jc8Ms4tLZyUquoDnZUjzvfCJJcoZ9m8gDH3a2wHZ"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

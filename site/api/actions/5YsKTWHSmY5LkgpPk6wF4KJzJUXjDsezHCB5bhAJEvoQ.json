@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/QUANT_+3342.png",
+  "title": "TalkChart: QUANT (+3341.6%) — Solana On-Chain Radar",
+  "description": "QUANT разрывает: +3341.6% за 24ч. ускорение в последнем часе. объём $2.52M больше капы в 4.7× — бумага в огне. ликвидность тонкая ($53.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $520.96 (53× медианы, 0ч назад). нетто китов за сутки +$223.64.\n\nОбъём: $2.52M · Ликвидность: $53.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп QUANT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

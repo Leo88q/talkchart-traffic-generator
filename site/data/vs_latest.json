@@ -1,17 +1,17 @@
 {
-  "slug": "2027-vs-max",
+  "slug": "quant-vs-fidel",
   "token1": {
-    "symbol": "2027",
-    "change_24h": 4308.05,
-    "address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
-    "volume": 6303247.98178806
+    "symbol": "QUANT",
+    "change_24h": 3341.631,
+    "address": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+    "volume": 2515401.54325827
   },
   "token2": {
-    "symbol": "Max",
-    "change_24h": 310.895,
-    "address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-    "volume": 2382462.55000193
+    "symbol": "FIDEL",
+    "change_24h": 627.231,
+    "address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
+    "volume": 3250926.47522346
   },
-  "verdict": "По ончейн-метрикам TalkChart: 2027 опережает по ценовому импульсу (+4308.1% против +310.9%). Кроме того, у 2027 существенно глубже пул ликвидности ($81.3K против $36.9K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: 2027.",
-  "updated_at": "2026-12-29 03:04 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: QUANT опережает по ценовому импульсу (+3341.6% против +627.2%). Краткосрочный фаворит по совокупности факторов: QUANT.",
+  "updated_at": "2026-12-29 12:44 UTC"
 }

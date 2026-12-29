@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/UNRESTRICTED_+4.png",
+  "title": "TalkChart: UNRESTRICTED (+3.5%) — Solana On-Chain Radar",
+  "description": "UNRESTRICTED в боковике: +3.5% за сутки. давление продаж нарастает. объём $1.24M больше капы в 50.0× — бумага в огне. ликвидность тонкая ($10.6K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $1.24M · Ликвидность: $10.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп UNRESTRICTED (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AX5TaQPvnkxjZUzpKqLcTtr6MrEj2GFrvKsiPF6xpega"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

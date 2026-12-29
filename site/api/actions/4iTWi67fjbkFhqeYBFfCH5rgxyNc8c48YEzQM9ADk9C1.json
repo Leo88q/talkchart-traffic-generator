@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MOLLOP_+95.png",
+  "title": "TalkChart: MOLLOP (+95.4%) — Solana On-Chain Radar",
+  "description": "MOLLOP разрывает: +95.4% за 24ч. объём $1.10M больше капы в 24.5× — бумага в огне. ликвидность тонкая ($14.3K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.10M · Ликвидность: $14.3K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MOLLOP (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

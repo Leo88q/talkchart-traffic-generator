@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+    "name": "QUANT / SOL",
+    "base_symbol": "QUANT",
+    "base_name": "QUANT",
+    "base_address": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+    "dex": "pumpswap",
+    "price_usd": 0.0005486232132960416,
+    "created_at": "2026-12-29T06:25:00Z",
+    "fdv_usd": 536017.430665439,
+    "reserve_usd": 53137.0923,
+    "volume_h24": 2515401.54325827,
+    "change": {
+      "h1": 29.429,
+      "h6": 264.322,
+      "h24": 3341.631
+    },
+    "tx_h1": {
+      "buys": 1954,
+      "sells": 1721
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 520.96,
+        "mult": 52.7,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "8zkgFGVZ"
+      },
+      {
+        "kind": "sell",
+        "usd": 452.9,
+        "mult": 45.9,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "6YUmqB8h"
+      },
+      {
+        "kind": "sell",
+        "usd": 446.48,
+        "mult": 45.2,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "ABNWYmWs"
+      },
+      {
+        "kind": "buy",
+        "usd": 310.32,
+        "mult": 31.4,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "DHh1jTc7"
+      },
+      {
+        "kind": "buy",
+        "usd": 291.74,
+        "mult": 29.5,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "2Suh6vEo"
+      }
+    ],
+    "first_seen": "2026-12-29T12:44:05+00:00",
+    "last_seen": "2026-12-29T12:44:05+00:00"
+  },
+  "narrative": "QUANT разрывает: +3341.6% за 24ч. ускорение в последнем часе. объём $2.52M больше капы в 4.7× — бумага в огне. ликвидность тонкая ($53.1K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $520.96 (53× медианы, 0ч назад). нетто китов за сутки +$223.64.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (3 покупок, 2 продаж). Крупнейшая: покупка на $520.96 (53× медианы). Нетто-поток китов: +$223.64.",
+  "updated_at": "2026-12-29T12:44:05Z"
+}
