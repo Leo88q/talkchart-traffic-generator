@@ -1,7 +1,7 @@
 {
-  "icon": "https://leo88q.github.io/content-/site/cards/latest/$1_-6.png",
-  "title": "TalkChart: $1 (-6.4%) — Solana On-Chain Radar",
-  "description": "$1 в боковике: -6.4% за сутки. продают в рынок (64% сделок за час). крупная сделка на фоне ленты: купил $1.2K (401× медианы, 0ч назад). нетто китов за сутки −$2.1K.\n\nОбъём: $188.1K · Ликвидность: $285.1K",
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/$1_+4.png",
+  "title": "TalkChart: $1 (+3.9%) — Solana On-Chain Radar",
+  "description": "$1 в боковике: +3.9% за сутки. крупная сделка на фоне ленты: купил $1.2K (401× медианы, 0ч назад). нетто китов за сутки −$2.1K.\n\nОбъём: $121.6K · Ликвидность: $271.5K",
   "label": "Своп через Jupiter",
   "links": {
     "actions": [

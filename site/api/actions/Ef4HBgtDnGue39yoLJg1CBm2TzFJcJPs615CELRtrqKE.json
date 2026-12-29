@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/2028_+486.png",
+  "title": "TalkChart: 2028 (+485.9%) — Solana On-Chain Radar",
+  "description": "2028 разрывает: +485.9% за 24ч. объём $4.41M больше капы в 28.4× — бумага в огне. ликвидность тонкая ($29.2K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $486.34 (75× медианы, 0ч назад). нетто китов за сутки +$612.68.\n\nОбъём: $4.41M · Ликвидность: $29.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп 2028 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

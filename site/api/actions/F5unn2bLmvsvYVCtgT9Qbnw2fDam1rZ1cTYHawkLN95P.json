@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PRIME_+3.png",
+  "title": "TalkChart: PRIME (+2.7%) — Solana On-Chain Radar",
+  "description": "PRIME в боковике: +2.7% за сутки. покупатели доминируют (83% сделок за час). ликвидность тонкая ($9.4K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $36.5K · Ликвидность: $9.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PRIME (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=F5unn2bLmvsvYVCtgT9Qbnw2fDam1rZ1cTYHawkLN95P"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/FUDEL_-1.png",
+  "title": "TalkChart: FUDEL (-1.4%) — Solana On-Chain Radar",
+  "description": "FUDEL в боковике: -1.4% за сутки. объём $2.08M больше капы в 82.8× — бумага в огне. ликвидность тонкая ($11.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $2.08M · Ликвидность: $11.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп FUDEL (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

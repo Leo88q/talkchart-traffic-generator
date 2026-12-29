@@ -1,17 +1,17 @@
 {
-  "slug": "quant-vs-fidel",
+  "slug": "quant-vs-2028",
   "token1": {
     "symbol": "QUANT",
-    "change_24h": 3341.631,
+    "change_24h": 1140.364,
     "address": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
-    "volume": 2515401.54325827
+    "volume": 3213998.65996002
   },
   "token2": {
-    "symbol": "FIDEL",
-    "change_24h": 627.231,
-    "address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
-    "volume": 3250926.47522346
+    "symbol": "2028",
+    "change_24h": 485.939,
+    "address": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
+    "volume": 4407152.97804536
   },
-  "verdict": "По ончейн-метрикам TalkChart: QUANT опережает по ценовому импульсу (+3341.6% против +627.2%). Краткосрочный фаворит по совокупности факторов: QUANT.",
-  "updated_at": "2026-12-29 12:44 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: QUANT опережает по ценовому импульсу (+1140.4% против +485.9%). Краткосрочный фаворит по совокупности факторов: QUANT.",
+  "updated_at": "2026-12-29 22:18 UTC"
 }

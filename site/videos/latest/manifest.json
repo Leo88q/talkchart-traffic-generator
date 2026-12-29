@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-29T12:44:21+00:00",
+ "generated_at": "2026-12-29T22:18:37+00:00",
  "videos": [
   {
    "file": "videos/2026-12-29/QUANT.mp4",
    "latest_file": "videos/latest/QUANT.mp4",
    "symbol": "QUANT",
-   "chg_h24": 3341.631
+   "chg_h24": 1140.364
   },
   {
-   "file": "videos/2026-12-29/FIDEL.mp4",
-   "latest_file": "videos/latest/FIDEL.mp4",
-   "symbol": "FIDEL",
-   "chg_h24": 627.231
+   "file": "videos/2026-12-29/2028.mp4",
+   "latest_file": "videos/latest/2028.mp4",
+   "symbol": "2028",
+   "chg_h24": 485.939
   },
   {
-   "file": "videos/2026-12-29/2027.mp4",
-   "latest_file": "videos/latest/2027.mp4",
-   "symbol": "2027",
-   "chg_h24": 395.192
+   "file": "videos/2026-12-29/MOLLOP.mp4",
+   "latest_file": "videos/latest/MOLLOP.mp4",
+   "symbol": "MOLLOP",
+   "chg_h24": 467.672
   }
  ]
 }
