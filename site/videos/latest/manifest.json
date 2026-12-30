@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-30T16:16:10+00:00",
+ "generated_at": "2026-12-30T22:15:24+00:00",
  "videos": [
   {
    "file": "videos/2026-12-30/AINN.mp4",
    "latest_file": "videos/latest/AINN.mp4",
    "symbol": "AINN",
-   "chg_h24": 4151.38
+   "chg_h24": 2184.796
   },
   {
-   "file": "videos/2026-12-30/Max.mp4",
-   "latest_file": "videos/latest/Max.mp4",
-   "symbol": "Max",
-   "chg_h24": 724.228
+   "file": "videos/2026-12-30/MM.mp4",
+   "latest_file": "videos/latest/MM.mp4",
+   "symbol": "MM",
+   "chg_h24": 1035.219
   },
   {
-   "file": "videos/2026-12-30/2028.mp4",
-   "latest_file": "videos/latest/2028.mp4",
-   "symbol": "2028",
-   "chg_h24": 622.055
+   "file": "videos/2026-12-30/Imagine.mp4",
+   "latest_file": "videos/latest/Imagine.mp4",
+   "symbol": "Imagine",
+   "chg_h24": 125.918
   }
  ]
 }

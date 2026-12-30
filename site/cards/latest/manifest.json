@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-12-30T16:16:01+00:00",
+ "generated_at": "2026-12-30T22:15:15+00:00",
  "cards": [
   {
-   "file": "cards/2026-12-30/AINN_+4151.png",
+   "file": "cards/2026-12-30/AINN_+2184.png",
    "symbol": "AINN",
-   "chg_h24": 4151.38,
+   "chg_h24": 2184.796,
    "address": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "pool_url": "https://leo88q.github.io/content-/site/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8.html",
-   "latest_file": "cards/latest/AINN_+4151.png"
+   "latest_file": "cards/latest/AINN_+2184.png"
   },
   {
-   "file": "cards/2026-12-30/Max_+724.png",
-   "symbol": "Max",
-   "chg_h24": 724.228,
-   "address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ.html",
-   "latest_file": "cards/latest/Max_+724.png"
+   "file": "cards/2026-12-30/MM_+1035.png",
+   "symbol": "MM",
+   "chg_h24": 1035.219,
+   "address": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH.html",
+   "latest_file": "cards/latest/MM_+1035.png"
   },
   {
-   "file": "cards/2026-12-30/2028_+622.png",
-   "symbol": "2028",
-   "chg_h24": 622.055,
-   "address": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE.html",
-   "latest_file": "cards/latest/2028_+622.png"
-  },
-  {
-   "file": "cards/2026-12-30/Imagine_+142.png",
+   "file": "cards/2026-12-30/Imagine_+125.png",
    "symbol": "Imagine",
-   "chg_h24": 142.208,
+   "chg_h24": 125.918,
    "address": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1.html"
+   "pool_url": "https://leo88q.github.io/content-/site/pools/4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1.html",
+   "latest_file": "cards/latest/Imagine_+125.png"
+  },
+  {
+   "file": "cards/2026-12-30/Max_+101.png",
+   "symbol": "Max",
+   "chg_h24": 101.268,
+   "address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ.html"
   },
   {
    "file": "cards/2026-12-30/2027_-99.png",
    "symbol": "2027",
-   "chg_h24": -99.186,
+   "chg_h24": -99.549,
    "address": "G9sHS1uvujR2vHWG16NHARpmv1hsXmCF9F2JN2ZDBGDE",
    "pool_url": "https://leo88q.github.io/content-/site/pools/G9sHS1uvujR2vHWG16NHARpmv1hsXmCF9F2JN2ZDBGDE.html"
   },
   {
-   "file": "cards/2026-12-30/WHOSRIGHT_+92.png",
-   "symbol": "WHOSRIGHT",
-   "chg_h24": 92.814,
-   "address": "FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn.html"
-  },
-  {
-   "file": "cards/2026-12-30/2027_-65.png",
+   "file": "cards/2026-12-30/2027_-63.png",
    "symbol": "2027",
-   "chg_h24": -65.485,
+   "chg_h24": -63.637,
    "address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
    "pool_url": "https://leo88q.github.io/content-/site/pools/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN.html"
   },
   {
-   "file": "cards/2026-12-30/Claudinator_-57.png",
-   "symbol": "Claudinator",
-   "chg_h24": -57.788,
-   "address": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
-   "pool_url": "https://leo88q.github.io/content-/site/pools/8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym.html"
+   "file": "cards/2026-12-30/AgenC_+56.png",
+   "symbol": "AgenC",
+   "chg_h24": 56.388,
+   "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1.html"
+  },
+  {
+   "file": "cards/2026-12-30/$1_+34.png",
+   "symbol": "$1",
+   "chg_h24": 34.578,
+   "address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+   "pool_url": "https://leo88q.github.io/content-/site/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez.html"
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/MM_+1035.png",
+  "title": "TalkChart: MM (+1035.2%) — Solana On-Chain Radar",
+  "description": "MM разрывает: +1035.2% за 24ч. объём $3.43M больше капы в 12.0× — бумага в огне. ликвидность тонкая ($38.5K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $3.43M · Ликвидность: $38.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп MM (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
