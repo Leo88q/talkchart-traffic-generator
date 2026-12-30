@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/HOGWARTS_-97.png",
+  "title": "TalkChart: HOGWARTS (-96.8%) — Solana On-Chain Radar",
+  "description": "HOGWARTS в обвале: -96.8% за 24ч. покупатели доминируют (69% сделок за час). объём $1.65M больше капы в 645.3× — бумага в огне. ликвидность тонкая ($2.4K) — движения будут резкими. пулу 2 дн. — чистая рулетка.\n\nОбъём: $1.65M · Ликвидность: $2.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп HOGWARTS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=CfunZa8LNqcCNqjm3xJKqmQiQ9qBujwGV3JgWt4wmYLe"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

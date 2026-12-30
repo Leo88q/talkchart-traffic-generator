@@ -1,17 +1,17 @@
 {
-  "slug": "quant-vs-2028",
+  "slug": "max-vs-whosright",
   "token1": {
-    "symbol": "QUANT",
-    "change_24h": 1140.364,
-    "address": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
-    "volume": 3213998.65996002
+    "symbol": "Max",
+    "change_24h": 1157.739,
+    "address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+    "volume": 5118729.16026906
   },
   "token2": {
-    "symbol": "2028",
-    "change_24h": 485.939,
-    "address": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
-    "volume": 4407152.97804536
+    "symbol": "WHOSRIGHT",
+    "change_24h": 517.065,
+    "address": "FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn",
+    "volume": 710835.562091756
   },
-  "verdict": "По ончейн-метрикам TalkChart: QUANT опережает по ценовому импульсу (+1140.4% против +485.9%). Краткосрочный фаворит по совокупности факторов: QUANT.",
-  "updated_at": "2026-12-29 22:18 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: Max опережает по ценовому импульсу (+1157.7% против +517.1%). Кроме того, у Max существенно глубже пул ликвидности ($133.9K против $27.5K), что снижает риск проскальзывания. Краткосрочный фаворит по совокупности факторов: Max.",
+  "updated_at": "2026-12-30 06:43 UTC"
 }

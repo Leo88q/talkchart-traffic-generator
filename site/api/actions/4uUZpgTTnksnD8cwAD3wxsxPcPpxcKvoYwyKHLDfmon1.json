@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Imagine_+108.png",
+  "title": "TalkChart: Imagine (+107.6%) — Solana On-Chain Radar",
+  "description": "Imagine разрывает: +107.6% за 24ч. продают в рынок (67% сделок за час). суточный памп остывает. ликвидность тонкая ($128.2K) — движения будут резкими.\n\nОбъём: $858.9K · Ликвидность: $128.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Imagine (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

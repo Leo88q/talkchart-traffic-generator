@@ -1,6 +1,6 @@
-# Solana Top Gainers (24h) — 2026-12-29
+# Solana Top Gainers (24h) — 2026-12-30
 
-> Automated on-chain leaderboard from TalkChart. Updated 2026-12-29 22:18 UTC.
+> Automated on-chain leaderboard from TalkChart. Updated 2026-12-30 06:43 UTC.
 
 | # | Symbol | 24h Change | 24h Volume | On-Chain Narrative |
 |---|--------|------------|------------|-------------------|
@@ -11,6 +11,6 @@
 | 5 | [CatBoy](https://leo88q.github.io/content-/site/pools/EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b.md) | +1864.9% | $2.20M | CatBoy разрывает: +1864.9% за 24ч. ликвидность тонкая ($101.0K) — движения будут резкими. |
 | 6 | [WEIGHTS](https://leo88q.github.io/content-/site/pools/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs.md) | +1551.1% | $4.06M | WEIGHTS разрывает: +1551.1% за 24ч. ускорение в последнем часе |
 | 7 | [QNTS](https://leo88q.github.io/content-/site/pools/GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1.md) | +1163.0% | $1.68M | QNTS разрывает: +1163.0% за 24ч. ускорение в последнем часе |
-| 8 | [QUANT](https://leo88q.github.io/content-/site/pools/5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ.md) | +1140.4% | $3.21M | QUANT разрывает: +1140.4% за 24ч. объём $3.21M больше капы в 16.6× — бумага в огне |
+| 8 | [Max](https://leo88q.github.io/content-/site/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ.md) | +1157.7% | $5.12M | Max разрывает: +1157.7% за 24ч. покупатели доминируют (63% сделок за час) |
 | 9 | [Punch](https://leo88q.github.io/content-/site/pools/FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT.md) | +901.4% | $1.72M | Punch разрывает: +901.4% за 24ч. объём $1.72M больше капы в 3.9× — бумага в огне |
 | 10 | [ALM](https://leo88q.github.io/content-/site/pools/HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad.md) | +889.9% | $3.17M | ALM разрывает: +889.9% за 24ч. покупатели доминируют (72% сделок за час) |
