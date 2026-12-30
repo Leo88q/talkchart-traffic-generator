@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/AINN_+4151.png",
+  "title": "TalkChart: AINN (+4151.4%) — Solana On-Chain Radar",
+  "description": "AINN разрывает: +4151.4% за 24ч. ускорение в последнем часе. объём $4.60M больше капы в 4.4× — бумага в огне. ликвидность тонкая ($78.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $944.11 (78× медианы, 0ч назад). нетто китов за сутки −$443.81.\n\nОбъём: $4.60M · Ликвидность: $78.6K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп AINN (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

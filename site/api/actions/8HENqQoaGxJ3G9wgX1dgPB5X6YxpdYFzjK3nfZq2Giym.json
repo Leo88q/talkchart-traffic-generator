@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Claudinator_-58.png",
+  "title": "TalkChart: Claudinator (-57.8%) — Solana On-Chain Radar",
+  "description": "Claudinator в обвале: -57.8% за 24ч. давление продаж нарастает. объём $2.77M больше капы в 32.3× — бумага в огне. ликвидность тонкая ($29.5K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $2.77M · Ликвидность: $29.5K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Claudinator (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

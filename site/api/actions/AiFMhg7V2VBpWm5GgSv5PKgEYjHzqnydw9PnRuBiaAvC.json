@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/AI_+16.png",
+  "title": "TalkChart: AI (+15.7%) — Solana On-Chain Radar",
+  "description": "AI растёт на +15.7% за сутки. объём $673.0K больше капы в 10.1× — бумага в огне. ликвидность тонкая ($21.3K) — движения будут резкими. пулу 1 дн. — чистая рулетка.\n\nОбъём: $673.0K · Ликвидность: $21.3K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп AI (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=AiFMhg7V2VBpWm5GgSv5PKgEYjHzqnydw9PnRuBiaAvC"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
