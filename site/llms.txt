@@ -12,15 +12,15 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2026-12-30T22:15:15Z)
+## Top Monitored Solana Tokens (Snapshot: 2026-12-31T06:39:35Z)
 - [BRK.Bx](https://leo88q.github.io/content-/site/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.md): BRK.Bx / SOL on meteora — -40.8% 24h, Vol $11.98M, Liq $61.0K
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md): WETH / SOL on orca — +3.5% 24h, Vol $8.82M, Liq $3.31M
 - [KMNO](https://leo88q.github.io/content-/site/pools/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK.md): KMNO / USDC on orca — -14.5% 24h, Vol $6.95M, Liq $1.13M
-- [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — +11.6% 24h, Vol $6.74M, Liq $5.29M
 - [BUFFETT](https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.md): BUFFETT / BRK.Bx on pumpswap — -60.3% 24h, Vol $6.05M, Liq $18.6K
-- [Max](https://leo88q.github.io/content-/site/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ.md): Max / SOL on pumpswap — +101.3% 24h, Vol $5.95M, Liq $152.9K
-- [AINN](https://leo88q.github.io/content-/site/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8.md): AINN / SOL on pumpswap — +2184.8% 24h, Vol $5.50M, Liq $58.4K
+- [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — +13.3% 24h, Vol $6.04M, Liq $5.40M
+- [AINN](https://leo88q.github.io/content-/site/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8.md): AINN / SOL on pumpswap — +229.7% 24h, Vol $5.78M, Liq $101.9K
 - [STONK](https://leo88q.github.io/content-/site/pools/5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz.md): STONK / USDC on orca — +50.4% 24h, Vol $4.78M, Liq $229.5K
+- [Max](https://leo88q.github.io/content-/site/pools/3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ.md): Max / SOL on pumpswap — +29.8% 24h, Vol $4.73M, Liq $158.2K
 - [BUFFETTCOIN](https://leo88q.github.io/content-/site/pools/BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi.md): BUFFETTCOIN / SOL on pumpswap — -66.4% 24h, Vol $4.58M, Liq $7.8K
 - [SPCX](https://leo88q.github.io/content-/site/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza.md): SPCX / USDC on raydium-clmm — +2.5% 24h, Vol $4.12M, Liq $2.47M
 

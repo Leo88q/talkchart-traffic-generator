@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-30T22:15:24+00:00",
+ "generated_at": "2026-12-31T06:39:45+00:00",
  "videos": [
   {
-   "file": "videos/2026-12-30/AINN.mp4",
-   "latest_file": "videos/latest/AINN.mp4",
-   "symbol": "AINN",
-   "chg_h24": 2184.796
-  },
-  {
-   "file": "videos/2026-12-30/MM.mp4",
+   "file": "videos/2026-12-31/MM.mp4",
    "latest_file": "videos/latest/MM.mp4",
    "symbol": "MM",
-   "chg_h24": 1035.219
+   "chg_h24": 936.258
   },
   {
-   "file": "videos/2026-12-30/Imagine.mp4",
-   "latest_file": "videos/latest/Imagine.mp4",
-   "symbol": "Imagine",
-   "chg_h24": 125.918
+   "file": "videos/2026-12-31/RAT.mp4",
+   "latest_file": "videos/latest/RAT.mp4",
+   "symbol": "RAT",
+   "chg_h24": 293.681
+  },
+  {
+   "file": "videos/2026-12-31/YUTO.mp4",
+   "latest_file": "videos/latest/YUTO.mp4",
+   "symbol": "YUTO",
+   "chg_h24": 274.016
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/PNN_+83.png",
+  "title": "TalkChart: PNN (+82.7%) — Solana On-Chain Radar",
+  "description": "PNN разрывает: +82.7% за 24ч. объём $1.86M больше капы в 42.5× — бумага в огне. ликвидность тонкая ($14.4K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.86M · Ликвидность: $14.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп PNN (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=E4cPVeSHf5c1pbrXuYSHRKrBKybbhyuCSGbEApySz7it"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

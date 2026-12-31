@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/RAT_+294.png",
+  "title": "TalkChart: RAT (+293.7%) — Solana On-Chain Radar",
+  "description": "RAT разрывает: +293.7% за 24ч. давление продаж нарастает. объём $1.89M больше капы в 19.8× — бумага в огне. ликвидность тонкая ($21.4K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $589.95 (105× медианы, 0ч назад). нетто китов за сутки −$589.95.\n\nОбъём: $1.89M · Ликвидность: $21.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп RAT (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4djZKv3F7VKvMV6zuv82s3oaK8FXC86Wan1MZPJFYu95"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

@@ -1,17 +1,17 @@
 {
-  "slug": "ainn-vs-mm",
+  "slug": "mm-vs-rat",
   "token1": {
-    "symbol": "AINN",
-    "change_24h": 2184.796,
-    "address": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-    "volume": 5498194.13471571
+    "symbol": "MM",
+    "change_24h": 936.258,
+    "address": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
+    "volume": 3879559.24462204
   },
   "token2": {
-    "symbol": "MM",
-    "change_24h": 1035.219,
-    "address": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
-    "volume": 3425418.41933969
+    "symbol": "RAT",
+    "change_24h": 293.681,
+    "address": "4djZKv3F7VKvMV6zuv82s3oaK8FXC86Wan1MZPJFYu95",
+    "volume": 1892081.52703417
   },
-  "verdict": "По ончейн-метрикам TalkChart: AINN опережает по ценовому импульсу (+2184.8% против +1035.2%). Краткосрочный фаворит по совокупности факторов: AINN.",
-  "updated_at": "2026-12-30 22:15 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: MM опережает по ценовому импульсу (+936.3% против +293.7%). Краткосрочный фаворит по совокупности факторов: MM.",
+  "updated_at": "2026-12-31 06:39 UTC"
 }

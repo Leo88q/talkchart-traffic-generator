@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/YUTO_+274.png",
+  "title": "TalkChart: YUTO (+274.0%) — Solana On-Chain Radar",
+  "description": "YUTO разрывает: +274.0% за 24ч. объём $2.71M больше капы в 28.2× — бумага в огне. ликвидность тонкая ($21.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $2.71M · Ликвидность: $21.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп YUTO (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5JG3Yg3C2Jk6SURP14Zti4QnBAuPhvPcQjMtok5YeU5W"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
