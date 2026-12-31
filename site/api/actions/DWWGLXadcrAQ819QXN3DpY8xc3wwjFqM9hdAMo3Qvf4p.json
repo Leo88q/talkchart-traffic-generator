@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SIR_+4472.png",
+  "title": "TalkChart: SIR (+4471.9%) — Solana On-Chain Radar",
+  "description": "SIR разрывает: +4471.9% за 24ч. объём $1.81M больше капы в 5.1× — бумага в огне. ликвидность тонкая ($41.2K) — движения будут резкими. пулу 2 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $479.03 (162× медианы, 0ч назад). нетто китов за сутки +$1.2K.\n\nОбъём: $1.81M · Ликвидность: $41.2K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SIR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

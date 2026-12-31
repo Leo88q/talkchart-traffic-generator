@@ -1,17 +1,17 @@
 {
-  "slug": "mm-vs-rat",
+  "slug": "sir-vs-sam",
   "token1": {
-    "symbol": "MM",
-    "change_24h": 936.258,
-    "address": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
-    "volume": 3879559.24462204
+    "symbol": "SIR",
+    "change_24h": 4471.877,
+    "address": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+    "volume": 1814730.03647294
   },
   "token2": {
-    "symbol": "RAT",
-    "change_24h": 293.681,
-    "address": "4djZKv3F7VKvMV6zuv82s3oaK8FXC86Wan1MZPJFYu95",
-    "volume": 1892081.52703417
+    "symbol": "SAM",
+    "change_24h": 1537.906,
+    "address": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
+    "volume": 2114757.42247193
   },
-  "verdict": "По ончейн-метрикам TalkChart: MM опережает по ценовому импульсу (+936.3% против +293.7%). Краткосрочный фаворит по совокупности факторов: MM.",
-  "updated_at": "2026-12-31 06:39 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SIR опережает по ценовому импульсу (+4471.9% против +1537.9%). Краткосрочный фаворит по совокупности факторов: SIR.",
+  "updated_at": "2026-12-31 16:32 UTC"
 }

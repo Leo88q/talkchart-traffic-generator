@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+    "name": "SIR / SOL",
+    "base_symbol": "SIR",
+    "base_name": "SIR",
+    "base_address": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "dex": "pumpswap",
+    "price_usd": 0.0003867381308213804,
+    "created_at": "2026-12-30T00:28:11Z",
+    "fdv_usd": 353951.194584422,
+    "reserve_usd": 41191.8476,
+    "volume_h24": 1814730.03647294,
+    "change": {
+      "h1": 3.305,
+      "h6": -15.745,
+      "h24": 4471.877
+    },
+    "tx_h1": {
+      "buys": 1935,
+      "sells": 2364
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 479.03,
+        "mult": 161.8,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "7zyowp3j"
+      },
+      {
+        "kind": "sell",
+        "usd": 441.55,
+        "mult": 149.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "6WNiR66a"
+      },
+      {
+        "kind": "buy",
+        "usd": 414.65,
+        "mult": 140.1,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "7zyowp3j"
+      },
+      {
+        "kind": "buy",
+        "usd": 400.2,
+        "mult": 135.2,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "7zyowp3j"
+      },
+      {
+        "kind": "buy",
+        "usd": 394.98,
+        "mult": 133.4,
+        "whale": false,
+        "hours_ago": 0.0,
+        "addr8": "8cXY2aLe"
+      }
+    ],
+    "first_seen": "2026-12-31T16:32:03+00:00",
+    "last_seen": "2026-12-31T16:32:03+00:00"
+  },
+  "narrative": "SIR разрывает: +4471.9% за 24ч. объём $1.81M больше капы в 5.1× — бумага в огне. ликвидность тонкая ($41.2K) — движения будут резкими. пулу 2 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $479.03 (162× медианы, 0ч назад). нетто китов за сутки +$1.2K.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (4 покупок, 1 продаж). Крупнейшая: покупка на $479.03 (162× медианы). Нетто-поток китов: +$1.2K.",
+  "updated_at": "2026-12-31T16:32:03Z"
+}
