@@ -1,17 +1,17 @@
 {
-  "slug": "sir-vs-sam",
+  "slug": "sir-vs-$leanboy",
   "token1": {
     "symbol": "SIR",
-    "change_24h": 4471.877,
+    "change_24h": 6335.553,
     "address": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
-    "volume": 1814730.03647294
+    "volume": 2524885.51922108
   },
   "token2": {
-    "symbol": "SAM",
-    "change_24h": 1537.906,
-    "address": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
-    "volume": 2114757.42247193
+    "symbol": "$LEANBOY",
+    "change_24h": 2287.933,
+    "address": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
+    "volume": 5134664.35763942
   },
-  "verdict": "По ончейн-метрикам TalkChart: SIR опережает по ценовому импульсу (+4471.9% против +1537.9%). Краткосрочный фаворит по совокупности факторов: SIR.",
-  "updated_at": "2026-12-31 16:32 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SIR опережает по ценовому импульсу (+6335.6% против +2287.9%). Краткосрочный фаворит по совокупности факторов: SIR.",
+  "updated_at": "2027-01-01 01:29 UTC"
 }

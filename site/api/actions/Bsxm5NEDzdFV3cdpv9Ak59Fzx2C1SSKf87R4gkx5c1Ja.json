@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/$LEANBOY_+2288.png",
+  "title": "TalkChart: $LEANBOY (+2287.9%) — Solana On-Chain Radar",
+  "description": "$LEANBOY разрывает: +2287.9% за 24ч. объём $5.13M больше капы в 8.3× — бумага в огне. ликвидность тонкая ($61.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $649.85 (100× медианы, 0ч назад). нетто китов за сутки +$320.09.\n\nОбъём: $5.13M · Ликвидность: $61.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп $LEANBOY (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

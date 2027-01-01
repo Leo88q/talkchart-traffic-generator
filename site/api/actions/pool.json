@@ -1,17 +1,17 @@
 {
-  "icon": "https://leo88q.github.io/content-/site/cards/latest/Matrioshka_+5922.png",
-  "title": "TalkChart: Matrioshka (+5922.3%) — Solana On-Chain Radar",
-  "description": "Matrioshka разрывает: +5922.3% за 24ч. покупатели доминируют (66% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $1.32M больше капы в 8.0× — бумага в огне. ликвидность тонкая ($28.6K) — движения будут резкими. крупная сделка на фоне ленты: купил $779.23 (94× медианы, 2ч назад). нетто китов за сутки −$175.71.\n\nОбъём: $1.32M · Ликвидность: $28.6K",
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SIR_+6336.png",
+  "title": "TalkChart: SIR (+6335.6%) — Solana On-Chain Radar",
+  "description": "SIR разрывает: +6335.6% за 24ч. ускорение в последнем часе. объём $2.52M больше капы в 4.0× — бумага в огне. ликвидность тонкая ($57.6K) — движения будут резкими. пулу 2 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $479.03 (162× медианы, 0ч назад). нетто китов за сутки +$1.2K.\n\nОбъём: $2.52M · Ликвидность: $57.6K",
   "label": "Своп через Jupiter",
   "links": {
     "actions": [
       {
-        "label": "⚡ Своп Matrioshka (Jupiter)",
-        "href": "https://jup.ag/swap/SOL-9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump"
+        "label": "⚡ Своп SIR (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump"
       },
       {
         "label": "📈 Живой график + киты",
-        "href": "https://leo88q.github.io/content-/site/index.html#pool=HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq"
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p"
       },
       {
         "label": "🎁 TipLink: вход без сид-фраз",
