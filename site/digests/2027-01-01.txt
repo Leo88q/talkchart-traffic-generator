@@ -1,10 +1,10 @@
 Solana · история дня · 2027-01-01
-1. $LEANBOY +2314.4% — $LEANBOY разрывает: +2314.4% за 24ч. покупатели доминируют (92% сделок за час)
-2. SAM +607.4% — SAM разрывает: +607.4% за 24ч. ускорение в последнем часе
-3. MARGARET +329.0% — MARGARET разрывает: +329.0% за 24ч. объём $1.30M больше капы в 14.0× — бумага в огне
-4. KINS +276.5% — KINS разрывает: +276.5% за 24ч. ликвидность тонкая ($150.4K) — движения будут резкими.
-5. SIR +264.9% — SIR разрывает: +264.9% за 24ч. ускорение в последнем часе
+1. LM +1970.1% — LM разрывает: +1970.1% за 24ч. ускорение в последнем часе
+2. SX3 +651.2% — SX3 разрывает: +651.2% за 24ч. ускорение в последнем часе
+3. KINS +488.0% — KINS разрывает: +488.0% за 24ч. ускорение в последнем часе
+4. SIR +426.7% — SIR разрывает: +426.7% за 24ч. ускорение в последнем часе
+5. MARGARET +201.2% — MARGARET разрывает: +201.2% за 24ч. давление продаж нарастает
 
-⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja.json
+⚡ Интерактивный Blink в X: https://dial.to/?action=solana-action:https://leo88q.github.io/content-/site/api/actions/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84.json
 Графики, которые разговаривают ↓
 https://leo88q.github.io/content-/site

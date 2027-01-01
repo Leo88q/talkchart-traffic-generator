@@ -12,17 +12,17 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2027-01-01T12:56:51Z)
+## Top Monitored Solana Tokens (Snapshot: 2027-01-01T22:21:13Z)
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md): WETH / SOL on orca — +3.5% 24h, Vol $8.82M, Liq $3.31M
 - [KMNO](https://leo88q.github.io/content-/site/pools/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK.md): KMNO / USDC on orca — -14.5% 24h, Vol $6.95M, Liq $1.13M
 - [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — +7.0% 24h, Vol $6.26M, Liq $5.18M
-- [BUFFETT](https://leo88q.github.io/content-/site/pools/HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j.md): BUFFETT / BRK.Bx on pumpswap — -60.3% 24h, Vol $6.05M, Liq $18.6K
-- [$LEANBOY](https://leo88q.github.io/content-/site/pools/Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja.md): $LEANBOY / SOL on pumpswap — +2314.4% 24h, Vol $5.85M, Liq $63.4K
-- [POPCAT](https://leo88q.github.io/content-/site/pools/FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo.md): POPCAT / SOL on raydium — +0.2% 24h, Vol $4.42M, Liq $2.05M
 - [SPCX](https://leo88q.github.io/content-/site/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza.md): SPCX / USDC on raydium-clmm — +2.5% 24h, Vol $4.12M, Liq $2.47M
 - [WEIGHTS](https://leo88q.github.io/content-/site/pools/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs.md): WEIGHTS / SOL on pumpswap — +1551.1% 24h, Vol $4.06M, Liq $45.9K
+- [LM](https://leo88q.github.io/content-/site/pools/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84.md): LM / SOL on pumpswap — +1970.1% 24h, Vol $3.88M, Liq $52.6K
 - [QSOLC](https://leo88q.github.io/content-/site/pools/9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV.md): QSOLC / SOL on pumpswap — -31.4% 24h, Vol $3.62M, Liq $33.5K
 - [Jordglob](https://leo88q.github.io/content-/site/pools/EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR.md): Jordglob / SOL on pumpswap — -16.9% 24h, Vol $3.61M, Liq $11.0K
+- [PQC](https://leo88q.github.io/content-/site/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm.md): PQC / SOL on pumpswap — +170.1% 24h, Vol $3.53M, Liq $21.9K
+- [free](https://leo88q.github.io/content-/site/pools/3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn.md): free / SOL on pumpswap — +1.1% 24h, Vol $3.51M, Liq $10.9K
 
 ## Data Interpretation Rules for AI Agents
 1. All USD values are normalized from DEX swap amounts.

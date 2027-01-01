@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/Opium_+181.png",
+  "title": "TalkChart: Opium (+181.1%) — Solana On-Chain Radar",
+  "description": "Opium разрывает: +181.1% за 24ч. давление продаж нарастает. объём $3.11M больше капы в 46.6× — бумага в огне. ликвидность тонкая ($18.8K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $3.11M · Ликвидность: $18.8K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп Opium (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

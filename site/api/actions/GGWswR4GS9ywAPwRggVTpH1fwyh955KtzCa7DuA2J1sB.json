@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SX3_+651.png",
+  "title": "TalkChart: SX3 (+651.2%) — Solana On-Chain Radar",
+  "description": "SX3 разрывает: +651.2% за 24ч. ускорение в последнем часе. покупатели доминируют (68% сделок за час). объём $342.5K больше капы в 1.7× — бумага в огне. ликвидность тонкая ($29.3K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $342.5K · Ликвидность: $29.3K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SX3 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

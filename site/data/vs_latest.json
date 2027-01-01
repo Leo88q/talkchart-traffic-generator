@@ -1,17 +1,17 @@
 {
-  "slug": "$leanboy-vs-sam",
+  "slug": "lm-vs-sx3",
   "token1": {
-    "symbol": "$LEANBOY",
-    "change_24h": 2314.361,
-    "address": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
-    "volume": 5850270.35156057
+    "symbol": "LM",
+    "change_24h": 1970.057,
+    "address": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+    "volume": 3876964.60390539
   },
   "token2": {
-    "symbol": "SAM",
-    "change_24h": 607.399,
-    "address": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
-    "volume": 3446037.21089361
+    "symbol": "SX3",
+    "change_24h": 651.244,
+    "address": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
+    "volume": 342536.823378352
   },
-  "verdict": "По ончейн-метрикам TalkChart: $LEANBOY опережает по ценовому импульсу (+2314.4% против +607.4%). Краткосрочный фаворит по совокупности факторов: $LEANBOY.",
-  "updated_at": "2027-01-01 12:57 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: LM опережает по ценовому импульсу (+1970.1% против +651.2%). Краткосрочный фаворит по совокупности факторов: LM.",
+  "updated_at": "2027-01-01 22:21 UTC"
 }
