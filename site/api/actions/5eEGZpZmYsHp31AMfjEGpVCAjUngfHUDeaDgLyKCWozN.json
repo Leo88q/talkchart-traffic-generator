@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/AGENT4_+82.png",
+  "title": "TalkChart: AGENT4 (+81.9%) — Solana On-Chain Radar",
+  "description": "AGENT4 разрывает: +81.9% за 24ч. давление продаж нарастает. объём $1.58M больше капы в 37.6× — бумага в огне. ликвидность тонкая ($14.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка.\n\nОбъём: $1.58M · Ликвидность: $14.0K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп AGENT4 (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=5eEGZpZmYsHp31AMfjEGpVCAjUngfHUDeaDgLyKCWozN"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

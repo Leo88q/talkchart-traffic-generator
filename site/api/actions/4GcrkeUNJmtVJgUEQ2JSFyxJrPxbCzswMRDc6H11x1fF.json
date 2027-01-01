@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/SF_+123.png",
+  "title": "TalkChart: SF (+122.8%) — Solana On-Chain Radar",
+  "description": "SF разрывает: +122.8% за 24ч. объём $1.23M больше капы в 3.3× — бумага в огне. ликвидность тонкая ($68.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $1.2K (41× медианы, 1ч назад). нетто китов за сутки −$4.4K.\n\nОбъём: $1.23M · Ликвидность: $68.9K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп SF (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=4GcrkeUNJmtVJgUEQ2JSFyxJrPxbCzswMRDc6H11x1fF"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

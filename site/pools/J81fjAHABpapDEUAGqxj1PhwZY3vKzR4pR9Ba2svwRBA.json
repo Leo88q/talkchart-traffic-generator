@@ -1,0 +1,34 @@
+{
+  "pool": {
+    "address": "J81fjAHABpapDEUAGqxj1PhwZY3vKzR4pR9Ba2svwRBA",
+    "name": "MARGARET / SOL",
+    "base_symbol": "MARGARET",
+    "base_name": "MARGARET",
+    "base_address": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+    "dex": "pumpswap",
+    "price_usd": 9.690116424539079e-05,
+    "created_at": "2027-01-01T06:15:08Z",
+    "fdv_usd": 93015.4440129648,
+    "reserve_usd": 20974.2589,
+    "volume_h24": 1303779.15336803,
+    "change": {
+      "h1": 1.716,
+      "h6": 32.051,
+      "h24": 329.017
+    },
+    "tx_h1": {
+      "buys": 2124,
+      "sells": 2611
+    },
+    "first_seen": "2027-01-01T12:56:51+00:00",
+    "last_seen": "2027-01-01T12:56:51+00:00"
+  },
+  "narrative": "MARGARET разрывает: +329.0% за 24ч. объём $1.30M больше капы в 14.0× — бумага в огне. ликвидность тонкая ($21.0K) — движения будут резкими. пулу 0 дн. — чистая рулетка.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.",
+  "updated_at": "2027-01-01T12:56:51Z"
+}

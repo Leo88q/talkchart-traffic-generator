@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/KINS_+277.png",
+  "title": "TalkChart: KINS (+276.5%) — Solana On-Chain Radar",
+  "description": "KINS разрывает: +276.5% за 24ч. ликвидность тонкая ($150.4K) — движения будут резкими.\n\nОбъём: $623.4K · Ликвидность: $150.4K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп KINS (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}
