@@ -1,17 +1,17 @@
 {
-  "slug": "lm-vs-sx3",
+  "slug": "sx3-vs-lm",
   "token1": {
-    "symbol": "LM",
-    "change_24h": 1970.057,
-    "address": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
-    "volume": 3876964.60390539
+    "symbol": "SX3",
+    "change_24h": 623.958,
+    "address": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
+    "volume": 567363.674437103
   },
   "token2": {
-    "symbol": "SX3",
-    "change_24h": 651.244,
-    "address": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
-    "volume": 342536.823378352
+    "symbol": "LM",
+    "change_24h": 412.162,
+    "address": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+    "volume": 4905424.6856145
   },
-  "verdict": "По ончейн-метрикам TalkChart: LM опережает по ценовому импульсу (+1970.1% против +651.2%). Краткосрочный фаворит по совокупности факторов: LM.",
-  "updated_at": "2027-01-01 22:21 UTC"
+  "verdict": "По ончейн-метрикам TalkChart: SX3 опережает по ценовому импульсу (+624.0% против +412.2%). Краткосрочный фаворит по совокупности факторов: SX3.",
+  "updated_at": "2027-01-02 06:38 UTC"
 }

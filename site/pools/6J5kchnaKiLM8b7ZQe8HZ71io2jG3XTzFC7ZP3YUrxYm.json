@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "address": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
+    "name": "DIABLO / SPCX",
+    "base_symbol": "DIABLO",
+    "base_name": "DIABLO",
+    "base_address": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "dex": "pumpswap",
+    "price_usd": 0.0002279242956499148,
+    "created_at": "2027-01-01T12:31:26Z",
+    "fdv_usd": 228058.83905026,
+    "reserve_usd": 45120.6262,
+    "volume_h24": 2666359.52834713,
+    "change": {
+      "h1": 4.316,
+      "h6": -17.209,
+      "h24": 153.95
+    },
+    "tx_h1": {
+      "buys": 348,
+      "sells": 320
+    },
+    "whales": [
+      {
+        "kind": "buy",
+        "usd": 1216.68,
+        "mult": 106.9,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "C5Fuhpie"
+      },
+      {
+        "kind": "sell",
+        "usd": 456.3,
+        "mult": 40.1,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "6kRg2utx"
+      },
+      {
+        "kind": "sell",
+        "usd": 361.52,
+        "mult": 31.8,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "6LzPCgHp"
+      },
+      {
+        "kind": "sell",
+        "usd": 310.31,
+        "mult": 27.3,
+        "whale": false,
+        "hours_ago": 0.2,
+        "addr8": "6VmHgM8t"
+      },
+      {
+        "kind": "buy",
+        "usd": 295.84,
+        "mult": 26.0,
+        "whale": false,
+        "hours_ago": 0.1,
+        "addr8": "GmjuFoYm"
+      }
+    ],
+    "first_seen": "2027-01-02T06:38:17+00:00",
+    "last_seen": "2027-01-02T06:38:17+00:00"
+  },
+  "narrative": "DIABLO разрывает: +153.9% за 24ч. объём $2.67M больше капы в 11.7× — бумага в огне. ликвидность тонкая ($45.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.2K (107× медианы, 0ч назад). нетто китов за сутки +$384.39.",
+  "flags": [
+    "тонкая ликвидность",
+    "молодой пул",
+    "перегрет за 24ч"
+  ],
+  "whale_summary": "Зафиксировано крупных сделок: 5 (2 покупок, 3 продаж). Крупнейшая: покупка на $1.2K (107× медианы). Нетто-поток китов: +$384.39.",
+  "updated_at": "2027-01-02T06:38:17Z"
+}

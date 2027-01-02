@@ -1,0 +1,22 @@
+{
+  "icon": "https://leo88q.github.io/content-/site/cards/latest/DIABLO_+154.png",
+  "title": "TalkChart: DIABLO (+153.9%) — Solana On-Chain Radar",
+  "description": "DIABLO разрывает: +153.9% за 24ч. объём $2.67M больше капы в 11.7× — бумага в огне. ликвидность тонкая ($45.1K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: купил $1.2K (107× медианы, 0ч назад). нетто китов за сутки +$384.39.\n\nОбъём: $2.67M · Ликвидность: $45.1K",
+  "label": "Своп через Jupiter",
+  "links": {
+    "actions": [
+      {
+        "label": "⚡ Своп DIABLO (Jupiter)",
+        "href": "https://jup.ag/swap/SOL-A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump"
+      },
+      {
+        "label": "📈 Живой график + киты",
+        "href": "https://leo88q.github.io/content-/site/index.html#pool=6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm"
+      },
+      {
+        "label": "🎁 TipLink: вход без сид-фраз",
+        "href": "https://leo88q.github.io/content-/site/index.html#games"
+      }
+    ]
+  }
+}

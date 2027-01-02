@@ -1,23 +1,23 @@
 {
- "generated_at": "2027-01-01T22:21:23+00:00",
+ "generated_at": "2027-01-02T06:38:30+00:00",
  "videos": [
   {
-   "file": "videos/2027-01-01/LM.mp4",
-   "latest_file": "videos/latest/LM.mp4",
-   "symbol": "LM",
-   "chg_h24": 1970.057
-  },
-  {
-   "file": "videos/2027-01-01/SX3.mp4",
+   "file": "videos/2027-01-02/SX3.mp4",
    "latest_file": "videos/latest/SX3.mp4",
    "symbol": "SX3",
-   "chg_h24": 651.244
+   "chg_h24": 623.958
   },
   {
-   "file": "videos/2027-01-01/KINS.mp4",
-   "latest_file": "videos/latest/KINS.mp4",
-   "symbol": "KINS",
-   "chg_h24": 488.03
+   "file": "videos/2027-01-02/LM.mp4",
+   "latest_file": "videos/latest/LM.mp4",
+   "symbol": "LM",
+   "chg_h24": 412.162
+  },
+  {
+   "file": "videos/2027-01-02/Opium.mp4",
+   "latest_file": "videos/latest/Opium.mp4",
+   "symbol": "Opium",
+   "chg_h24": 218.674
   }
  ]
 }

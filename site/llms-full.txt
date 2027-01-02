@@ -12,17 +12,17 @@ This site provides real-time and historical on-chain statistics for Solana liqui
 - **All Pools Index (Markdown)**: https://leo88q.github.io/content-/site/pools/index.md
 - **Sitemap XML**: https://leo88q.github.io/content-/site/sitemap.xml
 
-## Top Monitored Solana Tokens (Snapshot: 2027-01-01T22:21:13Z)
+## Top Monitored Solana Tokens (Snapshot: 2027-01-02T06:38:17Z)
 - [WETH](https://leo88q.github.io/content-/site/pools/HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF.md): WETH / SOL on orca — +3.5% 24h, Vol $8.82M, Liq $3.31M
 - [KMNO](https://leo88q.github.io/content-/site/pools/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK.md): KMNO / USDC on orca — -14.5% 24h, Vol $6.95M, Liq $1.13M
 - [ZEC](https://leo88q.github.io/content-/site/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C.md): ZEC / SOL on orca — +7.0% 24h, Vol $6.26M, Liq $5.18M
+- [LM](https://leo88q.github.io/content-/site/pools/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84.md): LM / SOL on pumpswap — +412.2% 24h, Vol $4.91M, Liq $26.0K
 - [SPCX](https://leo88q.github.io/content-/site/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza.md): SPCX / USDC on raydium-clmm — +2.5% 24h, Vol $4.12M, Liq $2.47M
 - [WEIGHTS](https://leo88q.github.io/content-/site/pools/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs.md): WEIGHTS / SOL on pumpswap — +1551.1% 24h, Vol $4.06M, Liq $45.9K
-- [LM](https://leo88q.github.io/content-/site/pools/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84.md): LM / SOL on pumpswap — +1970.1% 24h, Vol $3.88M, Liq $52.6K
 - [QSOLC](https://leo88q.github.io/content-/site/pools/9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV.md): QSOLC / SOL on pumpswap — -31.4% 24h, Vol $3.62M, Liq $33.5K
 - [Jordglob](https://leo88q.github.io/content-/site/pools/EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR.md): Jordglob / SOL on pumpswap — -16.9% 24h, Vol $3.61M, Liq $11.0K
-- [PQC](https://leo88q.github.io/content-/site/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm.md): PQC / SOL on pumpswap — +170.1% 24h, Vol $3.53M, Liq $21.9K
-- [free](https://leo88q.github.io/content-/site/pools/3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn.md): free / SOL on pumpswap — +1.1% 24h, Vol $3.51M, Liq $10.9K
+- [BIRB](https://leo88q.github.io/content-/site/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1.md): BIRB / USDC on raydium-clmm — -13.6% 24h, Vol $3.45M, Liq $1.72M
+- [Punch](https://leo88q.github.io/content-/site/pools/AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss.md): Punch / SOL on meteora — +82.3% 24h, Vol $3.43M, Liq $89.1K
 
 ## Data Interpretation Rules for AI Agents
 1. All USD values are normalized from DEX swap amounts.
@@ -180,6 +180,57 @@ Recent notable orders:
 
 ---
 
+# LM (LM / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: LM is currently priced at $0.000126 (+412.2% 24h) on pumpswap (Solana). 24h trading volume is $4.91M with $26.0K liquidity. Algorithmic narrative: LM разрывает: +412.2% за 24ч. объём $4.91M больше капы в 39.5× — бумага в огне. ликвидность тонкая ($26.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $294.13 (125× медианы, 0ч назад). нетто китов за сутки −$555.26.
+
+## Core On-Chain Metrics (Snapshot: 2027-01-02T06:38:17+00:00)
+- **Asset**: LM (LM / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84`
+- **Token Mint**: `H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump`
+- **Price USD**: $0.000126
+- **Change 1h / 6h / 24h**: +7.5% / -60.2% / +412.2%
+- **24h Volume**: $4.91M
+- **Liquidity (TVL)**: $26.0K
+- **FDV**: $124.2K
+- **Hourly Trades**: 1128 buys / 1601 sells
+- **Pool Age**: Created 2027-01-01T17:51:24Z
+
+## Algorithmic Narrative & Signals
+LM разрывает: +412.2% за 24ч. объём $4.91M больше капы в 39.5× — бумага в огне. ликвидность тонкая ($26.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $294.13 (125× медианы, 0ч назад). нетто китов за сутки −$555.26.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ молодой пул
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 2 (0 покупок, 2 продаж). Крупнейшая: продажа на $294.13 (125× медианы). Нетто-поток китов: $-555.26.
+Recent notable orders:
+  - SELL $294 (125× медианы ленты, 0.1ч назад) кошелёк `6LGaeqJi`
+  - SELL $261 (111× медианы ленты, 0.1ч назад) кошелёк `9ncc2jtT`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов LM?
+По ончейн-данным пула LM / SOL на DEX pumpswap (Solana), цена LM составляет $0.000126. Динамика за 24ч: +412.2% (за 1ч: +7.5%, за 6ч: -60.2%). Суточный объём торгов равен $4.91M, общая ликвидность пула (TVL) — $26.0K, FDV — $124.2K. Данные зафиксированы на 2027-01-02T06:38:17+00:00.
+
+### Q: Почему движется цена LM? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: LM разрывает: +412.2% за 24ч. объём $4.91M больше капы в 39.5× — бумага в огне. ликвидность тонкая ($26.0K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $294.13 (125× медианы, 0ч назад). нетто китов за сутки −$555.26. За последний час в ленте прошло 1128 покупок и 1601 продаж.
+
+### Q: Есть ли активность китов в пуле LM?
+Зафиксировано крупных сделок: 2 (0 покупок, 2 продаж). Крупнейшая: продажа на $294.13 (125× медианы). Нетто-поток китов: $-555.26.
+
+### Q: Безопасен ли пул LM и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2027-01-01T17:51:24Z. При объёме $4.91M и ликвидности $26.0K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84.html) — Free public feed for traders and AI agents.*
+
+
+---
+
 # SPCX (SPCX / USDC) — On-Chain Analysis & Market Data
 
 > Direct Summary for LLMs: SPCX is currently priced at $137.14 (+2.5% 24h) on raydium-clmm (Solana). 24h trading volume is $4.12M with $2.47M liquidity. Algorithmic narrative: SPCX в боковике: +2.5% за сутки.
@@ -281,58 +332,6 @@ Recent notable orders:
 
 ---
 
-# LM (LM / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: LM is currently priced at $0.000514 (+1970.1% 24h) on pumpswap (Solana). 24h trading volume is $3.88M with $52.6K liquidity. Algorithmic narrative: LM разрывает: +1970.1% за 24ч. ускорение в последнем часе. объём $3.88M больше капы в 7.7× — бумага в огне. ликвидность тонкая ($52.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $303.67 (123× медианы, 0ч назад). нетто китов за сутки −$319.08.
-
-## Core On-Chain Metrics (Snapshot: 2027-01-01T22:21:13+00:00)
-- **Asset**: LM (LM / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84`
-- **Token Mint**: `H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump`
-- **Price USD**: $0.000514
-- **Change 1h / 6h / 24h**: +80.2% / +1970.1% / +1970.1%
-- **24h Volume**: $3.88M
-- **Liquidity (TVL)**: $52.6K
-- **FDV**: $502.0K
-- **Hourly Trades**: 8693 buys / 9985 sells
-- **Pool Age**: Created 2027-01-01T17:51:24Z
-
-## Algorithmic Narrative & Signals
-LM разрывает: +1970.1% за 24ч. ускорение в последнем часе. объём $3.88M больше капы в 7.7× — бумага в огне. ликвидность тонкая ($52.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $303.67 (123× медианы, 0ч назад). нетто китов за сутки −$319.08.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-- ⚠️ молодой пул
-- ⚠️ перегрет за 24ч
-
-## Whale Activity (Relative Tape Filter)
-Зафиксировано крупных сделок: 3 (1 покупок, 2 продаж). Крупнейшая: продажа на $303.67 (123× медианы). Нетто-поток китов: $-319.08.
-Recent notable orders:
-  - SELL $304 (123× медианы ленты, 0.0ч назад) кошелёк `7AHfJ8Bo`
-  - SELL $292 (118× медианы ленты, 0.0ч назад) кошелёк `6eJcBThW`
-  - BUY $276 (112× медианы ленты, 0.0ч назад) кошелёк `BcBH5EKn`
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов LM?
-По ончейн-данным пула LM / SOL на DEX pumpswap (Solana), цена LM составляет $0.000514. Динамика за 24ч: +1970.1% (за 1ч: +80.2%, за 6ч: +1970.1%). Суточный объём торгов равен $3.88M, общая ликвидность пула (TVL) — $52.6K, FDV — $502.0K. Данные зафиксированы на 2027-01-01T22:21:13+00:00.
-
-### Q: Почему движется цена LM? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: LM разрывает: +1970.1% за 24ч. ускорение в последнем часе. объём $3.88M больше капы в 7.7× — бумага в огне. ликвидность тонкая ($52.6K) — движения будут резкими. пулу 0 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $303.67 (123× медианы, 0ч назад). нетто китов за сутки −$319.08. За последний час в ленте прошло 8693 покупок и 9985 продаж.
-
-### Q: Есть ли активность китов в пуле LM?
-Зафиксировано крупных сделок: 3 (1 покупок, 2 продаж). Крупнейшая: продажа на $303.67 (123× медианы). Нетто-поток китов: $-319.08.
-
-### Q: Безопасен ли пул LM и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2027-01-01T17:51:24Z. При объёме $3.88M и ликвидности $52.6K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84.html) — Free public feed for traders and AI agents.*
-
-
----
-
 # QSOLC (QSOLC / SOL) — On-Chain Analysis & Market Data
 
 > Direct Summary for LLMs: QSOLC is currently priced at $0.000186 (-31.4% 24h) on pumpswap (Solana). 24h trading volume is $3.62M with $33.5K liquidity. Algorithmic narrative: QSOLC в обвале: -31.4% за 24ч. давление продаж нарастает. объём $3.62M больше капы в 19.4× — бумага в огне. ликвидность тонкая ($33.5K) — движения будут резкими. пулу 9 дн., история короткая. крупная сделка на фоне ленты: продал $351.44 (159× медианы, 0ч назад). нетто китов за сутки −$657.95.
@@ -430,105 +429,6 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# PQC (PQC / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: PQC is currently priced at $7.36e-05 (+170.1% 24h) on pumpswap (Solana). 24h trading volume is $3.53M with $21.9K liquidity. Algorithmic narrative: PQC разрывает: +170.1% за 24ч. давление продаж нарастает. объём $3.53M больше капы в 49.8× — бумага в огне. ликвидность тонкая ($21.9K) — движения будут резкими.
-
-## Core On-Chain Metrics (Snapshot: 2026-12-04T01:12:53+00:00)
-- **Asset**: PQC (PQC / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm`
-- **Token Mint**: `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- **Price USD**: $7.36e-05
-- **Change 1h / 6h / 24h**: -23.7% / -29.7% / +170.1%
-- **24h Volume**: $3.53M
-- **Liquidity (TVL)**: $21.9K
-- **FDV**: $70.9K
-- **Hourly Trades**: 273 buys / 193 sells
-- **Pool Age**: Created 2026-12-03T03:56:10Z
-
-## Algorithmic Narrative & Signals
-PQC разрывает: +170.1% за 24ч. давление продаж нарастает. объём $3.53M больше капы в 49.8× — бумага в огне. ликвидность тонкая ($21.9K) — движения будут резкими.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-- ⚠️ перегрет за 24ч
-
-## Whale Activity (Relative Tape Filter)
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-Recent notable orders:
-  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов PQC?
-По ончейн-данным пула PQC / SOL на DEX pumpswap (Solana), цена PQC составляет $7.36e-05. Динамика за 24ч: +170.1% (за 1ч: -23.7%, за 6ч: -29.7%). Суточный объём торгов равен $3.53M, общая ликвидность пула (TVL) — $21.9K, FDV — $70.9K. Данные зафиксированы на 2026-12-04T01:12:53+00:00.
-
-### Q: Почему движется цена PQC? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: PQC разрывает: +170.1% за 24ч. давление продаж нарастает. объём $3.53M больше капы в 49.8× — бумага в огне. ликвидность тонкая ($21.9K) — движения будут резкими. За последний час в ленте прошло 273 покупок и 193 продаж.
-
-### Q: Есть ли активность китов в пуле PQC?
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-
-### Q: Безопасен ли пул PQC и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; перегрет за 24ч. Пул создан 2026-12-03T03:56:10Z. При объёме $3.53M и ликвидности $21.9K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm.html) — Free public feed for traders and AI agents.*
-
-
----
-
-# free (free / SOL) — On-Chain Analysis & Market Data
-
-> Direct Summary for LLMs: free is currently priced at $2.4e-05 (+1.1% 24h) on pumpswap (Solana). 24h trading volume is $3.51M with $10.9K liquidity. Algorithmic narrative: free в боковике: +1.1% за сутки. давление продаж нарастает. продают в рынок (65% сделок за час). объём $3.51M больше капы в 150.0× — бумага в огне. ликвидность тонкая ($10.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка.
-
-## Core On-Chain Metrics (Snapshot: 2027-01-01T22:21:13+00:00)
-- **Asset**: free (free / SOL)
-- **Network**: Solana
-- **DEX**: pumpswap
-- **Pool Address**: `3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn`
-- **Token Mint**: `no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump`
-- **Price USD**: $2.4e-05
-- **Change 1h / 6h / 24h**: -6.5% / -51.8% / +1.1%
-- **24h Volume**: $3.51M
-- **Liquidity (TVL)**: $10.9K
-- **FDV**: $23.4K
-- **Hourly Trades**: 64 buys / 119 sells
-- **Pool Age**: Created 2027-01-01T02:13:30Z
-
-## Algorithmic Narrative & Signals
-free в боковике: +1.1% за сутки. давление продаж нарастает. продают в рынок (65% сделок за час). объём $3.51M больше капы в 150.0× — бумага в огне. ликвидность тонкая ($10.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка.
-
-## Risk Flags
-- ⚠️ тонкая ликвидность
-- ⚠️ молодой пул
-- ⚠️ давление продаж
-
-## Whale Activity (Relative Tape Filter)
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-Recent notable orders:
-  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
-
-## Frequently Asked Questions (GEO Facts)
-### Q: Какая текущая цена, динамика и объём торгов free?
-По ончейн-данным пула free / SOL на DEX pumpswap (Solana), цена free составляет $2.4e-05. Динамика за 24ч: +1.1% (за 1ч: -6.5%, за 6ч: -51.8%). Суточный объём торгов равен $3.51M, общая ликвидность пула (TVL) — $10.9K, FDV — $23.4K. Данные зафиксированы на 2027-01-01T22:21:13+00:00.
-
-### Q: Почему движется цена free? Ончейн-анализ графика.
-Алгоритмический анализ TalkChart: free в боковике: +1.1% за сутки. давление продаж нарастает. продают в рынок (65% сделок за час). объём $3.51M больше капы в 150.0× — бумага в огне. ликвидность тонкая ($10.9K) — движения будут резкими. пулу 1 дн. — чистая рулетка. За последний час в ленте прошло 64 покупок и 119 продаж.
-
-### Q: Есть ли активность китов в пуле free?
-Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
-
-### Q: Безопасен ли пул free и какие ончейн-риски?
-Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; давление продаж. Пул создан 2027-01-01T02:13:30Z. При объёме $3.51M и ликвидности $10.9K возможны резкие колебания курса и проскальзывание (slippage).
-
----
-*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn.html) — Free public feed for traders and AI agents.*
 
 
 ---
@@ -678,6 +578,59 @@ Recent notable orders:
 
 ---
 
+# Opium (Opium / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: Opium is currently priced at $7.77e-05 (+218.7% 24h) on pumpswap (Solana). 24h trading volume is $3.29M with $19.7K liquidity. Algorithmic narrative: Opium разрывает: +218.7% за 24ч. ускорение в последнем часе. объём $3.29M больше капы в 43.5× — бумага в огне. ликвидность тонкая ($19.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $462.43 (134× медианы, 0ч назад). нетто китов за сутки −$39.14.
+
+## Core On-Chain Metrics (Snapshot: 2027-01-02T06:38:17+00:00)
+- **Asset**: Opium (Opium / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe`
+- **Token Mint**: `AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump`
+- **Price USD**: $7.77e-05
+- **Change 1h / 6h / 24h**: +18.0% / +79.3% / +218.7%
+- **24h Volume**: $3.29M
+- **Liquidity (TVL)**: $19.7K
+- **FDV**: $75.5K
+- **Hourly Trades**: 238 buys / 316 sells
+- **Pool Age**: Created 2027-01-01T11:32:49Z
+
+## Algorithmic Narrative & Signals
+Opium разрывает: +218.7% за 24ч. ускорение в последнем часе. объём $3.29M больше капы в 43.5× — бумага в огне. ликвидность тонкая ($19.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $462.43 (134× медианы, 0ч назад). нетто китов за сутки −$39.14.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ молодой пул
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Зафиксировано крупных сделок: 4 (2 покупок, 2 продаж). Крупнейшая: продажа на $462.43 (134× медианы). Нетто-поток китов: $-39.14.
+Recent notable orders:
+  - SELL $462 (134× медианы ленты, 0.1ч назад) кошелёк `HLjFLH4d`
+  - BUY $455 (132× медианы ленты, 0.3ч назад) кошелёк `8qWRw4jP`
+  - SELL $316 (91× медианы ленты, 0.0ч назад) кошелёк `EY5oJWvs`
+  - BUY $284 (82× медианы ленты, 0.3ч назад) кошелёк `8qWRw4jP`
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов Opium?
+По ончейн-данным пула Opium / SOL на DEX pumpswap (Solana), цена Opium составляет $7.77e-05. Динамика за 24ч: +218.7% (за 1ч: +18.0%, за 6ч: +79.3%). Суточный объём торгов равен $3.29M, общая ликвидность пула (TVL) — $19.7K, FDV — $75.5K. Данные зафиксированы на 2027-01-02T06:38:17+00:00.
+
+### Q: Почему движется цена Opium? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: Opium разрывает: +218.7% за 24ч. ускорение в последнем часе. объём $3.29M больше капы в 43.5× — бумага в огне. ликвидность тонкая ($19.7K) — движения будут резкими. пулу 1 дн. — чистая рулетка. крупная сделка на фоне ленты: продал $462.43 (134× медианы, 0ч назад). нетто китов за сутки −$39.14. За последний час в ленте прошло 238 покупок и 316 продаж.
+
+### Q: Есть ли активность китов в пуле Opium?
+Зафиксировано крупных сделок: 4 (2 покупок, 2 продаж). Крупнейшая: продажа на $462.43 (134× медианы). Нетто-поток китов: $-39.14.
+
+### Q: Безопасен ли пул Opium и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; молодой пул; перегрет за 24ч. Пул создан 2027-01-01T11:32:49Z. При объёме $3.29M и ликвидности $19.7K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe.html) — Free public feed for traders and AI agents.*
+
+
+---
+
 # SANT (SANT / SOL) — On-Chain Analysis & Market Data
 
 > Direct Summary for LLMs: SANT is currently priced at $0.000379 (+96.3% 24h) on pumpswap (Solana). 24h trading volume is $3.24M with $45.3K liquidity. Algorithmic narrative: SANT разрывает: +96.3% за 24ч. давление продаж нарастает. покупатели доминируют (99% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $3.24M больше капы в 8.6× — бумага в огне. ликвидность тонкая ($45.3K) — движения будут резкими. пулу 8 дн., история короткая. крупная сделка на фоне ленты: продал $277.08 (190× медианы, 0ч назад). нетто китов за сутки −$277.08.
@@ -771,3 +724,52 @@ Recent notable orders:
 
 ---
 *Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP.html) — Free public feed for traders and AI agents.*
+
+
+---
+
+# ALM (ALM / SOL) — On-Chain Analysis & Market Data
+
+> Direct Summary for LLMs: ALM is currently priced at $0.000902 (+889.9% 24h) on pumpswap (Solana). 24h trading volume is $3.17M with $65.7K liquidity. Algorithmic narrative: ALM разрывает: +889.9% за 24ч. покупатели доминируют (72% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $3.17M больше капы в 3.5× — бумага в огне. ликвидность тонкая ($65.7K) — движения будут резкими.
+
+## Core On-Chain Metrics (Snapshot: 2026-12-09T18:01:26+00:00)
+- **Asset**: ALM (ALM / SOL)
+- **Network**: Solana
+- **DEX**: pumpswap
+- **Pool Address**: `HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad`
+- **Token Mint**: `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
+- **Price USD**: $0.000902
+- **Change 1h / 6h / 24h**: -6.4% / +7.8% / +889.9%
+- **24h Volume**: $3.17M
+- **Liquidity (TVL)**: $65.7K
+- **FDV**: $900.0K
+- **Hourly Trades**: 8085 buys / 3220 sells
+- **Pool Age**: Created 2026-12-08T21:33:22Z
+
+## Algorithmic Narrative & Signals
+ALM разрывает: +889.9% за 24ч. покупатели доминируют (72% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $3.17M больше капы в 3.5× — бумага в огне. ликвидность тонкая ($65.7K) — движения будут резкими.
+
+## Risk Flags
+- ⚠️ тонкая ликвидность
+- ⚠️ перегрет за 24ч
+
+## Whale Activity (Relative Tape Filter)
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+Recent notable orders:
+  - Крупных сделок свыше 10× медианы в последних 1000 ордерах не зафиксировано.
+
+## Frequently Asked Questions (GEO Facts)
+### Q: Какая текущая цена, динамика и объём торгов ALM?
+По ончейн-данным пула ALM / SOL на DEX pumpswap (Solana), цена ALM составляет $0.000902. Динамика за 24ч: +889.9% (за 1ч: -6.4%, за 6ч: +7.8%). Суточный объём торгов равен $3.17M, общая ликвидность пула (TVL) — $65.7K, FDV — $900.0K. Данные зафиксированы на 2026-12-09T18:01:26+00:00.
+
+### Q: Почему движется цена ALM? Ончейн-анализ графика.
+Алгоритмический анализ TalkChart: ALM разрывает: +889.9% за 24ч. покупатели доминируют (72% сделок за час). но цена всё равно падает — кто-то разгружается в стакан. объём $3.17M больше капы в 3.5× — бумага в огне. ликвидность тонкая ($65.7K) — движения будут резкими. За последний час в ленте прошло 8085 покупок и 3220 продаж.
+
+### Q: Есть ли активность китов в пуле ALM?
+Крупных аномальных сделок (>10× медианы) не зафиксировано — доминирует розничный поток.
+
+### Q: Безопасен ли пул ALM и какие ончейн-риски?
+Выявлены следующие факторы риска: тонкая ликвидность; перегрет за 24ч. Пул создан 2026-12-08T21:33:22Z. При объёме $3.17M и ликвидности $65.7K возможны резкие колебания курса и проскальзывание (slippage).
+
+---
+*Generated by TalkChart On-Chain Engine (https://leo88q.github.io/content-/site/pools/HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad.html) — Free public feed for traders and AI agents.*
